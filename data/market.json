@@ -1,8 +1,8 @@
 {
  "meta": {
   "brief": "market",
-  "date_kst": "2026-11-30",
-  "collected_at_kst": "2026-11-30T07:17:22+09:00",
+  "date_kst": "2026-12-01",
+  "collected_at_kst": "2026-12-01T07:18:04+09:00",
   "run": "github-actions",
   "ok_sections": 6,
   "total_sections": 7,
@@ -18,12 +18,12 @@
   "series": {
    "SP500": [
     {
-     "date": "2026-11-25",
-     "value": "7182.78"
+     "date": "2026-11-27",
+     "value": "7297.49"
     },
     {
-     "date": "2026-11-24",
-     "value": "7201.09"
+     "date": "2026-11-25",
+     "value": "7182.78"
     }
    ],
    "NASDAQCOM": [
@@ -48,62 +48,62 @@
    ],
    "DGS2": [
     {
-     "date": "2026-11-25",
-     "value": "4.61"
+     "date": "2026-11-27",
+     "value": "4.69"
     },
     {
-     "date": "2026-11-24",
-     "value": "4.63"
+     "date": "2026-11-25",
+     "value": "4.61"
     }
    ],
    "DGS10": [
     {
-     "date": "2026-11-25",
-     "value": "4.85"
+     "date": "2026-11-27",
+     "value": "4.94"
     },
     {
-     "date": "2026-11-24",
-     "value": "4.91"
+     "date": "2026-11-25",
+     "value": "4.85"
     }
    ],
    "DGS30": [
     {
-     "date": "2026-11-25",
-     "value": "5.24"
+     "date": "2026-11-27",
+     "value": "5.33"
     },
     {
-     "date": "2026-11-24",
-     "value": "5.3"
+     "date": "2026-11-25",
+     "value": "5.24"
     }
    ],
    "DFF": [
     {
-     "date": "2026-11-26",
+     "date": "2026-11-27",
      "value": "3.88"
     },
     {
-     "date": "2026-11-25",
+     "date": "2026-11-26",
      "value": "3.88"
     }
    ],
    "DFII30": [
     {
-     "date": "2026-11-25",
-     "value": "3.13"
+     "date": "2026-11-27",
+     "value": "3.19"
     },
     {
-     "date": "2026-11-24",
-     "value": "3.19"
+     "date": "2026-11-25",
+     "value": "3.13"
     }
    ],
    "T10Y2Y": [
     {
-     "date": "2026-11-27",
-     "value": "0.25"
+     "date": "2026-11-30",
+     "value": "0.19"
     },
     {
-     "date": "2026-11-25",
-     "value": "0.24"
+     "date": "2026-11-27",
+     "value": "0.25"
     }
    ]
   }
@@ -114,51 +114,51 @@
   "items": {
    "국고채10년": [
     {
-     "date": "20261126",
-     "value": "3.79"
-    },
-    {
      "date": "20261127",
      "value": "3.832"
+    },
+    {
+     "date": "20261130",
+     "value": "3.841"
     }
    ],
    "국고채3년": [
     {
-     "date": "20261126",
-     "value": "3.622"
-    },
-    {
      "date": "20261127",
      "value": "3.685"
+    },
+    {
+     "date": "20261130",
+     "value": "3.674"
     }
    ],
    "국고채30년": [
     {
-     "date": "20261126",
-     "value": "3.927"
-    },
-    {
      "date": "20261127",
      "value": "3.9"
+    },
+    {
+     "date": "20261130",
+     "value": "3.887"
     }
    ],
    "회사채AA-": [
     {
-     "date": "20261126",
-     "value": "4.294"
-    },
-    {
      "date": "20261127",
      "value": "4.34"
+    },
+    {
+     "date": "20261130",
+     "value": "4.334"
     }
    ],
    "CD91일": [
     {
-     "date": "20261126",
+     "date": "20261127",
      "value": "3.4"
     },
     {
-     "date": "20261127",
+     "date": "20261130",
      "value": "3.4"
     }
    ]
@@ -170,33 +170,33 @@
   "index": {
    "코스피": [
     {
+     "date": "20261130",
+     "close": "5221.17",
+     "chg": "305.49",
+     "chg_pct": "6.21",
+     "volume": null
+    },
+    {
      "date": "20261127",
      "close": "4915.68",
      "chg": "204.47",
      "chg_pct": "4.34",
      "volume": null
-    },
-    {
-     "date": "20261126",
-     "close": "4711.21",
-     "chg": "13.70",
-     "chg_pct": "0.29",
-     "volume": null
     }
    ],
    "코스닥": [
+    {
+     "date": "20261130",
+     "close": "736.55",
+     "chg": "27.56",
+     "chg_pct": "3.89",
+     "volume": null
+    },
     {
      "date": "20261127",
      "close": "708.99",
      "chg": "53.28",
      "chg_pct": "8.13",
-     "volume": null
-    },
-    {
-     "date": "20261126",
-     "close": "655.71",
-     "chg": "5.07",
-     "chg_pct": "0.78",
      "volume": null
     }
    ]
@@ -204,41 +204,41 @@
   "stocks": {
    "삼성전자": [
     {
-     "date": "20261127",
-     "close": "179100",
-     "chg": "7800",
-     "chg_pct": "4.55",
-     "volume": 13595863
+     "date": "20261130",
+     "close": "191700",
+     "chg": "12600",
+     "chg_pct": "7.04",
+     "volume": 21974954
     },
     {
-     "date": "20261126",
-     "close": "171300"
+     "date": "20261127",
+     "close": "179100"
     }
    ],
    "SK하이닉스": [
     {
-     "date": "20261127",
-     "close": "1110000",
-     "chg": "57000",
-     "chg_pct": "5.41",
-     "volume": 2872424
+     "date": "20261130",
+     "close": "1237000",
+     "chg": "127000",
+     "chg_pct": "11.44",
+     "volume": 6069621
     },
     {
-     "date": "20261126",
-     "close": "1053000"
+     "date": "20261127",
+     "close": "1110000"
     }
    ],
    "한미반도체": [
     {
-     "date": "20261127",
-     "close": "161200",
-     "chg": "13500",
-     "chg_pct": "9.14",
-     "volume": 634234
+     "date": "20261130",
+     "close": "167900",
+     "chg": "6700",
+     "chg_pct": "4.16",
+     "volume": 846107
     },
     {
-     "date": "20261126",
-     "close": "147700"
+     "date": "20261127",
+     "close": "161200"
     }
    ]
   },
@@ -248,151 +248,139 @@
  "dart": {
   "status": "ok",
   "source": "DART(OpenDART)",
-  "bgn_de": "20261127",
+  "bgn_de": "20261130",
   "disclosures": {
    "삼성전자": [
     {
-     "date": "20261127",
+     "date": "20261130",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "조용선",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002010"
+     "filer": "이현수",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001730"
     },
     {
-     "date": "20261127",
+     "date": "20261130",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "정창규",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001958"
+     "filer": "김효중",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001662"
     },
     {
-     "date": "20261127",
+     "date": "20261130",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "양효순",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001928"
+     "filer": "장채명",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001648"
     },
     {
-     "date": "20261127",
-     "title": "기타경영사항(자율공시)              ",
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "한상호",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001644"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "최제민",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001637"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "임미정",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001554"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "최준헌",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001537"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "임호철",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001458"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "배일택",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001437"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "최준헌",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001419"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "김홍규",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001409"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "김성은",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001400"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "방은숙",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001390"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "이동복",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000988"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "장종각",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000893"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "문혜경",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000783"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "심지혜",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000607"
+    },
+    {
+     "date": "20261130",
+     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+     "filer": "최명환",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000500"
+    },
+    {
+     "date": "20261130",
+     "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
      "filer": "삼성전자",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800973"
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000285"
     },
     {
-     "date": "20261127",
-     "title": "기타경영사항(자율공시)              ",
-     "filer": "삼성전자",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800969"
-    },
-    {
-     "date": "20261127",
+     "date": "20261130",
      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "조태훈",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001860"
-    },
-    {
-     "date": "20261127",
-     "title": "특수관계인과의보험거래",
-     "filer": "삼성전자",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001858"
-    },
-    {
-     "date": "20261127",
-     "title": "특수관계인과의보험거래",
-     "filer": "삼성전자",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001851"
-    },
-    {
-     "date": "20261127",
-     "title": "[기재정정]특수관계인과의보험거래",
-     "filer": "삼성전자",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001842"
-    },
-    {
-     "date": "20261127",
-     "title": "[기재정정]특수관계인과의보험거래",
-     "filer": "삼성전자",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001820"
-    },
-    {
-     "date": "20261127",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "박승현",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001789"
-    },
-    {
-     "date": "20261127",
-     "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-     "filer": "삼성전자",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001771"
-    },
-    {
-     "date": "20261127",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "하찬효",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001284"
-    },
-    {
-     "date": "20261127",
-     "title": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "이응규",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001233"
-    },
-    {
-     "date": "20261127",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "김현진",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000959"
-    },
-    {
-     "date": "20261127",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "문창성",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000388"
-    },
-    {
-     "date": "20261127",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "이응규",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000031"
-    },
-    {
-     "date": "20261127",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "김봉수",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000021"
-    },
-    {
-     "date": "20261127",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "김지훈",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000008"
-    },
-    {
-     "date": "20261127",
-     "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-     "filer": "이윤수",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000007"
+     "filer": "박상수",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000243"
     }
    ],
-   "SK하이닉스": [
+   "SK하이닉스": [],
+   "한미반도체": [
     {
-     "date": "20261127",
-     "title": "풍문또는보도에대한해명(미확정)              ",
-     "filer": "SK하이닉스",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127801094"
-    },
-    {
-     "date": "20261127",
-     "title": "특수관계인에대한증여",
-     "filer": "SK하이닉스",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000377"
-    },
-    {
-     "date": "20261127",
-     "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-     "filer": "SK하이닉스",
-     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000257"
+     "date": "20261130",
+     "title": "[기재정정]신규시설투자등(자율공시)              ",
+     "filer": "한미반도체",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800418"
     }
-   ],
-   "한미반도체": []
+   ]
   }
  },
  "te": {
@@ -403,10 +391,10 @@
   "status": "ok",
   "source": "네이버페이 증권 리서치 — 목록 날짜가 전일이면 캐시 구식으로 간주. 수집 경로는 lists_via·details[].via",
   "lists": {
-   "daily": "- [**마켓레이더 - 非반도체 온기 확산, KQ 사이드카&20일선 회복(11월 27일)**신한투자증권2026.11.27.조회 1,329](https://m.stock.naver.com/investment/research/daily/38330)\n\n- [**[DS Defense Daily] 2026-11-27**DS투자증권2026.11.27.조회 950](https://m.stock.naver.com/investment/research/daily/38329)\n\n- [**유안타 AI 미국 주식시장 마감 시황 (26.11.27)**유안타증권2026.11.27.조회 5,174](https://m.stock.naver.com/investment/research/daily/38328)\n\n- [**[주식시황 위클리] 주간:知 - 이중 불확실성 속 숨을 곳 찾기 (12월 1주)**유안타증권2026.11.27.조회 852](https://m.stock.naver.com/investment/research/daily/38327)\n\n- [**국내주식 마감 시황 (26.11.26) - 추수감사절 앞두고 방향성 부재**유안타증권2026.11.27.조회 763](https://m.stock.naver.com/investment/research/daily/38326)\n\n- [**유안타 AI 미국 주식시장 마감 시황 (26.11.26)**유안타증권2026.11.27.조회 679](https://m.stock.naver.com/investment/research/daily/38325)\n\n- [**Daily Market Digest (11월 27일)**신한투자증권2026.11.27.조회 705](https://m.stock.naver.com/investment/research/daily/38324)\n\n- [**Global Platform Weekly(11월 4주차); 가중되는 AI 신용 문제와 보안 최대 인수 거래**신한투자증권2026.11.27.조회 4,892](https://m.stock.naver.com/investment/research/daily/38323)\n\n- [**Daily 신한생각 (11월 27일)**신한투자증권2026.11.27.조회 4,924](https://m.stock.naver.com/investment/research/daily/38322)\n\n- [**Daily Morning Brief(2026.11.27)**다올투자증권2026.11.27.조회 4,912](https://m.stock.naver.com/investment/research/daily/38321)\n\n- [**[Market Time] 미 증시 휴장 속 수급 점검**iM증권2026.11.27.조회 819](https://m.stock.naver.com/investment/research/daily/38320)\n\n- [**12월 해외주식 탑픽 10선**신한투자증권2026.11.27.조회 837](https://m.stock.naver.com/investment/research/daily/38318)\n\n- [**Global 에너지 Weekly(11월 4주차); 견조한 BESS 수요, BAAJA 30일 하원 회의**신한투자증권2026.11.27.조회 4,956](https://m.stock.naver.com/investment/research/daily/38317)\n\n- [**Global IT HW Weekly(11월 4주차)**신한투자증권2026.11.27.조회 686](https://m.stock.naver.com/investment/research/daily/38316)\n\n- [**SK증권 아침에 슥_2026.11.27**SK증권2026.11.27.조회 981](https://m.stock.naver.com/investment/research/daily/38315)\n\n- [**Global 헬스케어 Weekly(11월 4주차); 바이오텍 반등 및 대형제약사 상승세 둔화**신한투자증권2026.11.27.조회 679](https://m.stock.naver.com/investment/research/daily/38314)\n\n- [**[IBKS Daily] Morning Brief(261127)**IBK투자증권2026.11.27.조회 4,977](https://m.stock.naver.com/investment/research/daily/38313)\n\n- [**SK증권 Global Carbon Market Daily_261127**SK증권2026.11.27.조회 924](https://m.stock.naver.com/investment/research/daily/38312)\n\n- [**11/27 KB 리서치 모닝코멘트**KB증권2026.11.27.조회 5,989](https://m.stock.naver.com/investment/research/daily/38311)\n\n- [**11/26 KB 리서치 장마감코멘트**KB증권2026.11.27.조회 5,114](https://m.stock.naver.com/investment/research/daily/38310)\n\n- [**마켓레이더 - 반도체 급락 딛고 반등, 저가 매수세가 지킨 시장 (11월 26일)**신한투자증권2026.11.26.조회 1,383](https://m.stock.naver.com/investment/research/daily/38309)\n\n- [**[DS Defense Daily] 2026-11-26**DS투자증권2026.11.26.조회 940](https://m.stock.naver.com/investment/research/daily/38308)\n\n- [**국내주식 마감 시황 (26.11.25) - 외국인 어제 순매수 1조, 오늘 순매도 2조**유안타증권2026.11.26.조회 1,063](https://m.stock.naver.com/investment/research/daily/38307)\n\n- [**Daily 신한생각 (11월 26일)**신한투자증권2026.11.26.조회 812](https://m.stock.naver.com/investment/research/daily/38306)\n\n- [**Daily Morning Brief(2026.11.26)**다올투자증권2026.11.26.조회 6,353](https://m.stock.naver.com/investment/research/daily/38305)\n\n- [**Eugene Daily Snapshot - 되풀이되는 급등 후 신저점 패턴**유진투자증권2026.11.26.조회 822](https://m.stock.naver.com/investment/research/daily/38304)\n\n- [**[Market Time] 국내 증시 반등 시도, 추가 긴축은 경계**iM증권2026.11.26.조회 831](https://m.stock.naver.com/investment/research/daily/38303)\n\n- [**SK증권 아침에 슥_2026.11.26**SK증권2026.11.26.조회 954](https://m.stock.naver.com/investment/research/daily/38302)\n\n- [**SK증권 Global Carbon Market Daily_261126**SK증권2026.11.26.조회 884](https://m.stock.naver.com/investment/research/daily/38301)\n\n- [**[IBKS Daily] Morning Brief(261126)**IBK투자증권2026.11.26.조회 6,308](https://m.stock.naver.com/investment/research/daily/38300)\n\n- [**11/26 KB 리서치 모닝코멘트**KB증권2026.11.26.조회 3,092](https://m.stock.naver.com/investment/research/daily/38299)\n\n- [**국내 주식 마감 시황 - 전날 급등분 반납, 풀리지 않은 실마리(11월 25일)**신한투자증권2026.11.26.조회 706](https://m.stock.naver.com/investment/research/daily/38298)\n\n- [**11/25 KB 리서치 장마감코멘트**KB증권2026.11.26.조회 2,358](https://m.stock.naver.com/investment/research/daily/38297)\n\n- [**마켓레이더 - 수급 발 반등은 지속 의문, 관세+AI 노이즈에 사이드카 (11월 25일)**신한투자증권2026.11.25.조회 1,299](https://m.stock.naver.com/investment/research/daily/38296)\n\n- [**유안타 AI 미국 주식시장 마감 시황 (26.11.25)**유안타증권2026.11.25.조회 3,991](https://m.stock.naver.com/investment/research/daily/38295)\n\n- [**국내주식 마감 시황 (26.11.24) - 황어게인!**유안타증권2026.11.25.조회 959](https://m.stock.naver.com/investment/research/daily/38294)\n\n- [**[DS Defense Daily] 2026-11-25**DS투자증권2026.11.25.조회 664](https://m.stock.naver.com/investment/research/daily/38293)\n\n- [**Daily Market Digest (11월 25일)**신한투자증권2026.11.25.조회 3,532](https://m.stock.naver.com/investment/research/daily/38292)\n\n- [**Daily Morning Brief(2026.11.25)**다올투자증권2026.11.25.조회 3,517](https://m.stock.naver.com/investment/research/daily/38291)\n\n- [**Daily 신한생각 (11월25일)**신한투자증권2026.11.25.조회 3,548](https://m.stock.naver.com/investment/research/daily/38290)\n\n- [**Eugene Daily Snapshot - 좋아질 만하면 관세, 풀릴 만하면 젠슨 황 조사**유진투자증권2026.11.25.조회 785](https://m.stock.naver.com/investment/research/daily/38289)\n\n- [**[Market Time] 기술주 약세와 과잉생산 관세 우려 확대**iM증권2026.11.25.조회 776](https://m.stock.naver.com/investment/research/daily/38288)\n\n- [**SK증권 Global Carbon Market Daily_261125**SK증권2026.11.25.조회 934](https://m.stock.naver.com/investment/research/daily/38287)\n\n- [**[IBKS Daily] Morning Brief(261125)**IBK투자증권2026.11.25.조회 3,463](https://m.stock.naver.com/investment/research/daily/38286)\n\n- [**11/25 KB 리서치 모닝코멘트**KB증권2026.11.25.조회 4,455](https://m.stock.naver.com/investment/research/daily/38285)\n\n- [**SK증권 아침에 슥_2026.11.25**SK증권2026.11.25.조회 912](https://m.stock.naver.com/investment/research/daily/38284)\n\n- [**성장성 검증 국면: 2018 년이 남긴 단서**메리츠증권2026.11.25.조회 785](https://m.stock.naver.com/investment/research/daily/38283)\n\n- [**국내 주식 마감 시황 - AI를 보증한 Jensen Huang을 보증한 Trump(11월 24일)**신한투자증권2026.11.25.조회 573](https://m.stock.naver.com/investment/research/daily/38282)\n\n- [**11/24 KB 리서치 장마감코멘트**KB증권2026.11.25.조회 3,597](https://m.stock.naver.com/investment/research/daily/38281)\n\n- [**Daily Morning Brief(2026.11.24)**다올투자증권2026.11.24.조회 4,846](https://m.stock.naver.com/investment/research/daily/38280)",
-   "invest": "- [**인도 증시, 대외여건 개선에 돌아온 외국인**하나증권2026.11.27.조회 960](https://m.stock.naver.com/investment/research/invest/40978)\n\n- [**[주간 파생시황] 2026년 11월 23일~26일**한화투자증권2026.11.27.조회 750](https://m.stock.naver.com/investment/research/invest/40977)\n\n- [**[QWER] 11월 4주차 - 사이클 하락기 대응 스크리닝**유안타증권2026.11.27.조회 841](https://m.stock.naver.com/investment/research/invest/40976)\n\n- [**THE GLOBAL 주간 증시 전략**대신증권2026.11.27.조회 952](https://m.stock.naver.com/investment/research/invest/40975)\n\n- [**과잉생산 관세, 간판만 바뀐 15%. 남아있는 변수에 대한 판단**대신증권2026.11.27.조회 751](https://m.stock.naver.com/investment/research/invest/40973)\n\n- [**저가매수세 유입에도 AI 불확실성과 긴축 부담에 반등 탄력 제한**대신증권2026.11.27.조회 771](https://m.stock.naver.com/investment/research/invest/40972)\n\n- [**[다음주 시장은?] 젠슨 황 청문회와 미국 고용지표가 반전의 분기점**대신증권2026.11.27.조회 842](https://m.stock.naver.com/investment/research/invest/40971)\n\n- [**신한 M.R.I: 과매도 이후, 반등을 위해 확인해야 할 것들**신한투자증권2026.11.27.조회 4,995](https://m.stock.naver.com/investment/research/invest/40970)\n\n- [**[IBKS Daily] Start with IBKS(2026.11.27) 한은, 기준금리 3.25%로 인상**IBK투자증권2026.11.27.조회 691](https://m.stock.naver.com/investment/research/invest/40969)\n\n- [**ESG snapshot**SK증권2026.11.27.조회 759](https://m.stock.naver.com/investment/research/invest/40968)\n\n- [**11/27, 미 증시 휴장 속 관세 안도감, 여전한 수급 부담**키움증권2026.11.27.조회 745](https://m.stock.naver.com/investment/research/invest/40967)\n\n- [**11/27 유로화, 약보합권 등락**키움증권2026.11.27.조회 650](https://m.stock.naver.com/investment/research/invest/40966)\n\n- [**3Q 네오클라우드 실적 Review: 젠슨 황 효과의 이면**키움증권2026.11.27.조회 756](https://m.stock.naver.com/investment/research/invest/40965)\n\n- [**[EPS LIVE #238] 엔터주들, 내년 연간 실적 예상치 상단 돌파**한화투자증권2026.11.26.조회 1,299](https://m.stock.naver.com/investment/research/invest/40964)\n\n- [**[전략 COMMENT] 약세장인지 조정인지, 신용잔고가 뒤늦게 답한다**SK증권2026.11.26.조회 1,539](https://m.stock.naver.com/investment/research/invest/40963)\n\n- [**[Digital Issue Focus] 디지털자산법 정부안 공개, 금융시장은 어떻게 달라질까?**키움증권2026.11.26.조회 855](https://m.stock.naver.com/investment/research/invest/40962)\n\n- [**ETF 수급 Weekly; 인도 ETF로 자금이 몰리는 이유**신한투자증권2026.11.26.조회 905](https://m.stock.naver.com/investment/research/invest/40961)\n\n- [**[IBKS Daily] Start with IBKS(2026.11.26) 미국 10월 PCE 물가 3.8% 상승**IBK투자증권2026.11.26.조회 810](https://m.stock.naver.com/investment/research/invest/40960)\n\n- [**11/26, AI주 투매는 일단 진정, 그럼에도 필요한 단기 처방전**키움증권2026.11.26.조회 946](https://m.stock.naver.com/investment/research/invest/40959)\n\n- [**11/26 달러, 물가 우려에도 약보합**키움증권2026.11.26.조회 797](https://m.stock.naver.com/investment/research/invest/40958)\n\n- [**[디지털자산] 트럼프가 띄운 가상자산, 블루웨이브를 만나다**iM증권2026.11.26.조회 579](https://m.stock.naver.com/investment/research/invest/40957)\n\n- [**어닝서프라이즈 전략과 3Q26 실적리뷰**유진투자증권2026.11.26.조회 855](https://m.stock.naver.com/investment/research/invest/40956)\n\n- [**Spot Comment: 결산 배당 예상, 배당수익률 상위 종목**유진투자증권2026.11.25.조회 1,212](https://m.stock.naver.com/investment/research/invest/40955)\n\n- [**디지털자산 - 디지털자산업의 탄생, 업권화의 역설**유진투자증권2026.11.25.조회 1,063](https://m.stock.naver.com/investment/research/invest/40954)\n\n- [**[주황전략] 덜 반영된 환원, 더 반영된 공포. 바닥은 지났다**한화투자증권2026.11.25.조회 8,033](https://m.stock.naver.com/investment/research/invest/40953)\n\n- [**현 미국 증시, 끝이 아니라 끝을 향해 나아가는 과정 - 막바지 진통 구간. 견뎌내야 한다**대신증권2026.11.25.조회 8,068](https://m.stock.naver.com/investment/research/invest/40952)\n\n- [**11월 MARKET INSIGHT LIVE 세미나 2027년 연간 전망 / 글로벌 투자환경 및 투자전략 피날레(Finale)**대신증권2026.11.25.조회 769](https://m.stock.naver.com/investment/research/invest/40951)\n\n- [**[실전 퀀트(Quant MP)] 변동성 끝자락 시그널, VIX 고점 대비 - 25%**하나증권2026.11.25.조회 733](https://m.stock.naver.com/investment/research/invest/40950)\n\n- [**젠슨 황의 귀환, 불안이 기대로 바뀌는 변곡점**대신증권2026.11.25.조회 670](https://m.stock.naver.com/investment/research/invest/40949)\n\n- [**Welcome Back, Jensen Huang!**대신증권2026.11.25.조회 616](https://m.stock.naver.com/investment/research/invest/40948)\n\n- [**이번 주 포커 s**대신증권2026.11.25.조회 3,509](https://m.stock.naver.com/investment/research/invest/40947)\n\n- [**[IBKS Daily] Start with IBKS(2026.11.25) 젠슨황 복귀 효과 하루만에 소멸, AI 주 차익실현 확산**IBK투자증권2026.11.25.조회 649](https://m.stock.naver.com/investment/research/invest/40946)\n\n- [**신한 Earnings Guide - 3Q26 Review: 쇼크 너머의 이익**신한투자증권2026.11.25.조회 667](https://m.stock.naver.com/investment/research/invest/40945)\n\n- [**냉탕과 온탕을 오가는 대만 주식시장 대응 전략**신한투자증권2026.11.25.조회 623](https://m.stock.naver.com/investment/research/invest/40944)\n\n- [**11/25 달러, 숨고르기**키움증권2026.11.25.조회 538](https://m.stock.naver.com/investment/research/invest/40943)\n\n- [**11/25, 하루짜리에 그쳤던 젠슨황 복귀 효과, 그 이후에 주목할 것은?**키움증권2026.11.25.조회 604](https://m.stock.naver.com/investment/research/invest/40942)\n\n- [**[IBKS 2027년 증시 전망] 상고하저 그리고 BBB**IBK투자증권2026.11.25.조회 690](https://m.stock.naver.com/investment/research/invest/40941)\n\n- [**[미국은 지금] 증시는 왜 과민해졌나: 수급의 공백**키움증권2026.11.25.조회 665](https://m.stock.naver.com/investment/research/invest/40940)\n\n- [**주간 금리·환율 전망**대신증권2026.11.24.조회 5,077](https://m.stock.naver.com/investment/research/invest/40939)\n\n- [**AI 발 충격 지속, 금융위기급 낙폭 소화 중**대신증권2026.11.24.조회 837](https://m.stock.naver.com/investment/research/invest/40938)\n\n- [**[Global ETF] ETF 트렌드 & 포트폴리오: AI와 긴축의 딜레마**하나증권2026.11.24.조회 5,095](https://m.stock.naver.com/investment/research/invest/40937)\n\n- [**[급락 코멘트] 여진 마무리 국면. 가격만 공포인 국면**한화투자증권2026.11.24.조회 792](https://m.stock.naver.com/investment/research/invest/40936)\n\n- [**디지털 자산 Daily**유안타증권2026.11.24.조회 4,831](https://m.stock.naver.com/investment/research/invest/40935)\n\n- [**글로벌 테크 - 시장을 구원하러 돌아오다**유진투자증권2026.11.24.조회 783](https://m.stock.naver.com/investment/research/invest/40934)\n\n- [**반도체 쏠림에서 내수, 한류로 피난(26.11.24)**유진투자증권2026.11.24.조회 776](https://m.stock.naver.com/investment/research/invest/40933)\n\n- [**기술적 반등 지점 도달, 다음 관문은 추세 반등 근거 확보**신한투자증권2026.11.24.조회 661](https://m.stock.naver.com/investment/research/invest/40932)\n\n- [**2027 China - 한 박자 쉬고 다시 앞으로**유진투자증권2026.11.24.조회 778](https://m.stock.naver.com/investment/research/invest/40931)\n\n- [**[IBKS Daily] Start with IBKS(2026.11.24) 젠슨 황 복귀에 AI 반도체 투자심리 회복 기대**IBK투자증권2026.11.24.조회 561](https://m.stock.naver.com/investment/research/invest/40930)\n\n- [**뉴 ETF 라인 업 : 글로벌 AI병목 인프라, 글로벌LLM 등 ETF 2종 상장**키움증권2026.11.24.조회 634](https://m.stock.naver.com/investment/research/invest/40929)\n\n- [**11/24, 실로 대단했던 젠슨황의 엔비디아 CEO 복귀 효과**키움증권2026.11.24.조회 676](https://m.stock.naver.com/investment/research/invest/40928)",
-   "industry": "- [보험**자본의 양보다 질이 중요해지는 시점**하나증권2026.11.27.조회 1,871](https://m.stock.naver.com/investment/research/industry/47265)\n\n- [항공운송**미국 중간 선거 이후의 해상 운임**하나증권2026.11.27.조회 1,720](https://m.stock.naver.com/investment/research/industry/47264)\n\n- [유틸리티**유틸리티 Weekly: 한국가스공사의 LNG 트레이딩 확대**하나증권2026.11.27.조회 1,577](https://m.stock.naver.com/investment/research/industry/47263)\n\n- [통신**SKT/KMW 적극 매수하세요**하나증권2026.11.27.조회 2,164](https://m.stock.naver.com/investment/research/industry/47262)\n\n- [기타**디지털 자산 Daily**유안타증권2026.11.27.조회 5,722](https://m.stock.naver.com/investment/research/industry/47261)\n\n- [기타**「디지털자산기본법」 3가지 관전 포인트**유진투자증권2026.11.27.조회 1,802](https://m.stock.naver.com/investment/research/industry/47260)\n\n- [기타**FCC, 스페이스X 궤도 데이터센터 100만 기 승인**유진투자증권2026.11.27.조회 1,998](https://m.stock.naver.com/investment/research/industry/47259)\n\n- [기타**안녕하세요 데일리에요 (로봇/방산/조선)**유진투자증권2026.11.27.조회 1,921](https://m.stock.naver.com/investment/research/industry/47258)\n\n- [기타**디지털자산기본법과 블랙록의 토큰화 MMF**신한투자증권2026.11.27.조회 1,466](https://m.stock.naver.com/investment/research/industry/47257)\n\n- [기타**로봇 인뎁스 해설 ④ – 휴머노이드 시장 전망**유진투자증권2026.11.27.조회 1,981](https://m.stock.naver.com/investment/research/industry/47256)\n\n- [자동차**쉽지 않음에도, 다시 한번**iM증권2026.11.27.조회 1,571](https://m.stock.naver.com/investment/research/industry/47255)\n\n- [조선**녹록지 않은 업황, 만만치 않은 경쟁**iM증권2026.11.27.조회 1,768](https://m.stock.naver.com/investment/research/industry/47254)\n\n- [자동차**공급과잉의 Deja Vu**신한투자증권2026.11.27.조회 1,417](https://m.stock.naver.com/investment/research/industry/47253)\n\n- [화장품**역대급 블프, K뷰티 존재감 Up**신한투자증권2026.11.27.조회 1,549](https://m.stock.naver.com/investment/research/industry/47252)\n\n- [유통**4분기 매출 전망 하향 조정 불가피**키움증권2026.11.27.조회 1,365](https://m.stock.naver.com/investment/research/industry/47251)\n\n- [게임**[IBKS Daily] 인터넷/게임**IBK투자증권2026.11.27.조회 5,500](https://m.stock.naver.com/investment/research/industry/47250)\n\n- [전기전자**선별적 접근, 진짜를 골라낼 시간**키움증권2026.11.27.조회 1,642](https://m.stock.naver.com/investment/research/industry/47249)\n\n- [보험**배당지원금 신청하세요**키움증권2026.11.27.조회 1,375](https://m.stock.naver.com/investment/research/industry/47248)\n\n- [유통**[유통업체 매출 동향] 10월: 시점 차이일까?**IBK투자증권2026.11.27.조회 5,613](https://m.stock.naver.com/investment/research/industry/47247)\n\n- [건설**AIDC 기대감이 현실화되는 순간**DS투자증권2026.11.26.조회 8,287](https://m.stock.naver.com/investment/research/industry/47246)\n\n- [기타**[ESG] 꺾이지 않는 유럽의 바람**DS투자증권2026.11.26.조회 7,398](https://m.stock.naver.com/investment/research/industry/47245)\n\n- [유통**2026년 10월 주요 유통업체 및 면세점 매출 동향**교보증권2026.11.26.조회 7,115](https://m.stock.naver.com/investment/research/industry/47244)\n\n- [화장품**K뷰티 Scale Up / 가계소득 모멘텀을 기다리며**하나증권2026.11.26.조회 1,663](https://m.stock.naver.com/investment/research/industry/47243)\n\n- [자동차**10월 유럽 내 중국차 판매 +71%, 세이프가드 앞둔 질주**하나증권2026.11.26.조회 1,385](https://m.stock.naver.com/investment/research/industry/47242)\n\n- [유통**10월 주요 유통업체 매출 동향 – 그럼에도 증익**한화투자증권2026.11.26.조회 1,284](https://m.stock.naver.com/investment/research/industry/47241)\n\n- [기타**[ESG] 저PBR 이사회, 달랐던 것은 독립이사가 아니라 의장석**한화투자증권2026.11.26.조회 6,765](https://m.stock.naver.com/investment/research/industry/47240)\n\n- [기타**디지털 자산 Daily**유안타증권2026.11.26.조회 6,694](https://m.stock.naver.com/investment/research/industry/47239)\n\n- [반도체**중국 리스크 소화 기간**유진투자증권2026.11.26.조회 7,609](https://m.stock.naver.com/investment/research/industry/47238)\n\n- [기타**소형 로켓, 다시 오는 기회**유진투자증권2026.11.26.조회 7,257](https://m.stock.naver.com/investment/research/industry/47237)\n\n- [기타**2027년 증시 및 산업 전망**iM증권2026.11.26.조회 1,834](https://m.stock.naver.com/investment/research/industry/47236)\n\n- [항공운송**고유가 터널 끝, 이륙 준비 완료**유진투자증권2026.11.26.조회 2,658](https://m.stock.naver.com/investment/research/industry/47235)\n\n- [기타**로봇 인뎁스 해설 ③ – 미·중의 정체, 한국의 기회**유진투자증권2026.11.26.조회 2,793](https://m.stock.naver.com/investment/research/industry/47234)\n\n- [기타**안녕하세요 데일리에요 (로봇/방산/조선)**유진투자증권2026.11.26.조회 2,521](https://m.stock.naver.com/investment/research/industry/47233)\n\n- [자동차**[Europe Tracker] 유럽 자동차 10월: BEV YoY +61.4%, YTD 점유율 23.4%로 확대**IBK투자증권2026.11.26.조회 2,557](https://m.stock.naver.com/investment/research/industry/47232)\n\n- [게임**[IBKS Daily] 인터넷/게임**IBK투자증권2026.11.26.조회 2,482](https://m.stock.naver.com/investment/research/industry/47231)\n\n- [제약**27년 전망: 가능성을 팔던 시대, 경쟁력을 파는 시대**키움증권2026.11.26.조회 1,362](https://m.stock.naver.com/investment/research/industry/47230)\n\n- [제약**비만학회 출장보고서: 비만치료제 2차 전쟁**키움증권2026.11.26.조회 2,847](https://m.stock.naver.com/investment/research/industry/47229)\n\n- [미디어**27년 홀수 해가 더욱 특별해지는 중**신한투자증권2026.11.26.조회 1,148](https://m.stock.naver.com/investment/research/industry/47228)\n\n- [자동차**EU 하이브리드 쿼터 관련 코멘트**한화투자증권2026.11.25.조회 4,631](https://m.stock.naver.com/investment/research/industry/47227)\n\n- [기타**디지털 자산 Daily**유안타증권2026.11.25.조회 4,095](https://m.stock.naver.com/investment/research/industry/47226)\n\n- [반도체**반도체 소부장: 첫번째 메가팹, Y1**한화투자증권2026.11.25.조회 5,211](https://m.stock.naver.com/investment/research/industry/47225)\n\n- [기타**[ESG] 증안펀드가 나오면 바닥일까**한화투자증권2026.11.25.조회 4,135](https://m.stock.naver.com/investment/research/industry/47224)\n\n- [통신**통신 Weekly - 앤트로픽 지분가치 반영 필요성 부각**유안타증권2026.11.25.조회 3,984](https://m.stock.naver.com/investment/research/industry/47223)\n\n- [기타**[유안타이슈테마] 삼성전자 휴머노이드 로봇**유안타증권2026.11.25.조회 4,352](https://m.stock.naver.com/investment/research/industry/47222)\n\n- [반도체**반도체 업종 Update**유안타증권2026.11.25.조회 4,475](https://m.stock.naver.com/investment/research/industry/47221)\n\n- [전기전자**2027년에도 PCB가 주도한다**하나증권2026.11.25.조회 1,534](https://m.stock.naver.com/investment/research/industry/47220)\n\n- [화장품**바닥 잡기 3선**하나증권2026.11.25.조회 1,382](https://m.stock.naver.com/investment/research/industry/47219)\n\n- [통신**기지국 DU엔 GPU, RU엔 Massive MIMO 들어갈 것**하나증권2026.11.25.조회 1,200](https://m.stock.naver.com/investment/research/industry/47218)\n\n- [은행**최근 6개월동안 가장 선전 중인 섹터**대신증권2026.11.25.조회 1,150](https://m.stock.naver.com/investment/research/industry/47217)\n\n- [타이어**글로벌 타이어 판매 동향(2026년 10월): 물량 저성장 지속, 판가-원가 Spread가 실적 좌우하는 구간**하나증권2026.11.25.조회 2,390](https://m.stock.naver.com/investment/research/industry/47216)",
-   "economy": "- [**Market Weekly Check ME up!**다올투자증권2026.11.27.조회 1,511](https://m.stock.naver.com/investment/research/economy/14068)\n\n- [**11/27, Kiwoom Morning Letter**키움증권2026.11.27.조회 1,357](https://m.stock.naver.com/investment/research/economy/14067)\n\n- [**11/27 Weekly Macro : 양호한 경기 흐름과 금융시장 간 괴리**키움증권2026.11.27.조회 1,475](https://m.stock.naver.com/investment/research/economy/14066)\n\n- [**[Global Markets Monitor] VIX로 살펴본 매수 타이밍**IBK투자증권2026.11.26.조회 2,400](https://m.stock.naver.com/investment/research/economy/14065)\n\n- [**11/26, Kiwoom Morning Letter**키움증권2026.11.26.조회 1,824](https://m.stock.naver.com/investment/research/economy/14064)\n\n- [**물가도 투자도 여전히 뜨겁다**iM증권2026.11.26.조회 1,836](https://m.stock.naver.com/investment/research/economy/14063)\n\n- [**[2027년 환율 전망] 흑자는 쌓여도, 원화를 움직이는 건 자금의 방향**하나증권2026.11.25.조회 2,757](https://m.stock.naver.com/investment/research/economy/14062)\n\n- [**11/25, Kiwoom Morning Letter**키움증권2026.11.25.조회 2,023](https://m.stock.naver.com/investment/research/economy/14061)\n\n- [**현 주가 급락 장세, 위기 혹은 경기침체를 의미하나?**iM증권2026.11.25.조회 2,437](https://m.stock.naver.com/investment/research/economy/14060)\n\n- [**11/24, Kiwoom Morning Letter**키움증권2026.11.24.조회 2,232](https://m.stock.naver.com/investment/research/economy/14059)\n\n- [**AI 중앙은행 의장의 복귀**iM증권2026.11.24.조회 2,053](https://m.stock.naver.com/investment/research/economy/14058)\n\n- [**[11월 3주차] 경제의 판도를 움직이는 변수들: 성장률 상향 조정에도 금리와 환율의 경로는 바뀌지 않는다**유안타증권2026.11.23.조회 12,456](https://m.stock.naver.com/investment/research/economy/14057)\n\n- [**신한 FX Check-up**신한투자증권2026.11.23.조회 12,003](https://m.stock.naver.com/investment/research/economy/14056)\n\n- [**신한 Econ Check-up**신한투자증권2026.11.23.조회 11,735](https://m.stock.naver.com/investment/research/economy/14055)\n\n- [**12월 Econ Signal; 꺾인 AI 심리, 정점 지나는 물가**신한투자증권2026.11.23.조회 1,911](https://m.stock.naver.com/investment/research/economy/14054)\n\n- [**11/23, Kiwoom Morning Letter**키움증권2026.11.23.조회 11,682](https://m.stock.naver.com/investment/research/economy/14053)\n\n- [**주식시장이 외환시장을 흔든다**iM증권2026.11.23.조회 1,692](https://m.stock.naver.com/investment/research/economy/14052)\n\n- [**Everything Fall: 주요 자산가격 동반 급락**iM증권2026.11.23.조회 1,589](https://m.stock.naver.com/investment/research/economy/14051)\n\n- [**Market Weekly Check ME up!**다올투자증권2026.11.20.조회 17,841](https://m.stock.naver.com/investment/research/economy/14050)\n\n- [**11/23, Kiwoom Morning Letter**키움증권2026.11.20.조회 2,950](https://m.stock.naver.com/investment/research/economy/14049)\n\n- [**11/20 Weekly Macro : 미국 물가와 한국 금통위에 주목**키움증권2026.11.20.조회 2,972](https://m.stock.naver.com/investment/research/economy/14048)\n\n- [**11/19, Kiwoom Morning Letter**키움증권2026.11.19.조회 2,471](https://m.stock.naver.com/investment/research/economy/14047)\n\n- [**27년 성장률 3.9%: 파격적인 KDI 전망**iM증권2026.11.18.조회 3,209](https://m.stock.naver.com/investment/research/economy/14046)\n\n- [**10월 미국 소매판매: 선별적인 소비와 신중한 회복**한화투자증권2026.11.18.조회 20,007](https://m.stock.naver.com/investment/research/economy/14045)\n\n- [**ESG 공시에 대한 연구 동향과 시사점**유안타증권2026.11.18.조회 2,057](https://m.stock.naver.com/investment/research/economy/14044)\n\n- [**혼란의 금융시장, 아직은 질서있는 혼란**iM증권2026.11.18.조회 2,314](https://m.stock.naver.com/investment/research/economy/14043)\n\n- [**11/18, Kiwoom Morning Letter**키움증권2026.11.18.조회 1,883](https://m.stock.naver.com/investment/research/economy/14042)\n\n- [**(Macro Snapshot) AI 투자 우려에도 한국 성장률 상향**키움증권2026.11.18.조회 1,990](https://m.stock.naver.com/investment/research/economy/14041)\n\n- [**2027 Outlook #3 (해설판) Asymmetry**메리츠증권2026.11.17.조회 2,065](https://m.stock.naver.com/investment/research/economy/14040)\n\n- [**10월 중국 실물지표: 첨단 산업만 버티고 있다**한화투자증권2026.11.17.조회 1,913](https://m.stock.naver.com/investment/research/economy/14039)\n\n- [**11/17, Kiwoom Morning Letter**키움증권2026.11.17.조회 1,709](https://m.stock.naver.com/investment/research/economy/14038)\n\n- [**AI 의존도와 Non-AI**한화투자증권2026.11.16.조회 2,405](https://m.stock.naver.com/investment/research/economy/14037)\n\n- [**경제의 판도를 움직이는 변수들: 공급 병목이 만든 가격에 보폭을 키울 필요는 없다**유안타증권2026.11.16.조회 1,909](https://m.stock.naver.com/investment/research/economy/14036)\n\n- [**11/16, Kiwoom Morning Letter**키움증권2026.11.16.조회 1,609](https://m.stock.naver.com/investment/research/economy/14035)\n\n- [**다시 강화된 달러와 미 국채 금리간 상관관계**iM증권2026.11.16.조회 1,973](https://m.stock.naver.com/investment/research/economy/14034)\n\n- [**불편한 두개의 차트 : 엔비디아 및 코스피**iM증권2026.11.16.조회 1,995](https://m.stock.naver.com/investment/research/economy/14033)\n\n- [**신한 Econ Check-up**신한투자증권2026.11.16.조회 1,484](https://m.stock.naver.com/investment/research/economy/14032)\n\n- [**신한 FX Check-up**신한투자증권2026.11.16.조회 1,459](https://m.stock.naver.com/investment/research/economy/14031)\n\n- [**Market Weekly Check ME up!**다올투자증권2026.11.13.조회 2,226](https://m.stock.naver.com/investment/research/economy/14030)\n\n- [**(매크로 따라잡기) 금융여건 변화, 연준의 긴축 속도를 결정**키움증권2026.11.13.조회 2,548](https://m.stock.naver.com/investment/research/economy/14029)\n\n- [**11/13, Kiwoom Morning Letter**키움증권2026.11.13.조회 1,910](https://m.stock.naver.com/investment/research/economy/14028)\n\n- [**[IBKS Economy Monitor] Focus on Week: 상향되는 성장률 전망치와 높아지는 소음, 2027년 경제를 어떻게 봐야 할까?**IBK투자증권2026.11.13.조회 1,835](https://m.stock.naver.com/investment/research/economy/14027)\n\n- [**11/13 Weekly Macro : 소비 둔화와 연준 긴축 경계감의 공존**키움증권2026.11.13.조회 1,872](https://m.stock.naver.com/investment/research/economy/14026)\n\n- [**11/12, Kiwoom Morning Letter**키움증권2026.11.12.조회 2,016](https://m.stock.naver.com/investment/research/economy/14025)\n\n- [**AI 투자 사이클 우려와 현실(=한국 반도체 수출 폭증)**iM증권2026.11.12.조회 2,638](https://m.stock.naver.com/investment/research/economy/14024)\n\n- [**10월 미국 CPI: 여전히 더딘 발걸음**한화투자증권2026.11.11.조회 21,024](https://m.stock.naver.com/investment/research/economy/14023)\n\n- [**미국 CPI: 뒤늦은 전쟁의 대가**대신증권2026.11.11.조회 3,005](https://m.stock.naver.com/investment/research/economy/14022)\n\n- [**[매크로 COMMENT] 미국 10월 CPI: 넓어진 물가 압력, 12월 인상 근거 강화**SK증권2026.11.11.조회 2,523](https://m.stock.naver.com/investment/research/economy/14021)\n\n- [**10월 물가: 근원 +0.3%, 12월 인상 확률 100%**유진투자증권2026.11.11.조회 2,087](https://m.stock.naver.com/investment/research/economy/14020)\n\n- [**11/11, Kiwoom Morning Letter**키움증권2026.11.11.조회 1,726](https://m.stock.naver.com/investment/research/economy/14019)"
+   "daily": "- [**마켓레이더 - 유동성 온기 지속, KOSPI 5,000p 재돌파(11월 30일)**신한투자증권2026.11.30.조회 711](https://m.stock.naver.com/investment/research/daily/38348)\n\n- [**유안타 AI 미국 주식시장 주간 시황 (26.11.30)**유안타증권2026.11.30.조회 576](https://m.stock.naver.com/investment/research/daily/38347)\n\n- [**국내주식 마감 시황 (26.11.27) - 기쁘다 외국인 오셨네**유안타증권2026.11.30.조회 561](https://m.stock.naver.com/investment/research/daily/38346)\n\n- [**컨텐츠에 찾아온 봄**대신증권2026.11.30.조회 446](https://m.stock.naver.com/investment/research/daily/38345)\n\n- [**이번 주는 다같이 부진**대신증권2026.11.30.조회 437](https://m.stock.naver.com/investment/research/daily/38344)\n\n- [**Daily 신한생각(11월 30일)**신한투자증권2026.11.30.조회 1,749](https://m.stock.naver.com/investment/research/daily/38343)\n\n- [**Daily Morning Brief(2026.11.30)**다올투자증권2026.11.30.조회 1,733](https://m.stock.naver.com/investment/research/daily/38342)\n\n- [**Daily Market Digest (11월 30일)**신한투자증권2026.11.30.조회 1,755](https://m.stock.naver.com/investment/research/daily/38341)\n\n- [**[IBKS Daily] Morning Brief(261130)**IBK투자증권2026.11.30.조회 1,728](https://m.stock.naver.com/investment/research/daily/38340)\n\n- [**[Market Time] SK하이닉스 자사주 매입 확대와 증안펀드 기대**iM증권2026.11.30.조회 529](https://m.stock.naver.com/investment/research/daily/38339)\n\n- [**SK증권 아침에 슥_2026.11.30**SK증권2026.11.30.조회 572](https://m.stock.naver.com/investment/research/daily/38337)\n\n- [**11/30 KB 리서치 모닝코멘트**KB증권2026.11.30.조회 2,394](https://m.stock.naver.com/investment/research/daily/38336)\n\n- [**SK증권 Global Carbon Market Daily_261130**SK증권2026.11.30.조회 517](https://m.stock.naver.com/investment/research/daily/38335)\n\n- [**주간 증시 브리핑**유진투자증권2026.11.30.조회 544](https://m.stock.naver.com/investment/research/daily/38334)\n\n- [**[Market Nowcast] 반등의 지속성**SK증권2026.11.30.조회 571](https://m.stock.naver.com/investment/research/daily/38333)\n\n- [**국내 주식 마감 시황 - 막혔던 유동성 숨통 트이며 온기 확산(11월 27일)**신한투자증권2026.11.30.조회 491](https://m.stock.naver.com/investment/research/daily/38332)\n\n- [**11/27 KB 리서치 장마감코멘트**KB증권2026.11.30.조회 2,109](https://m.stock.naver.com/investment/research/daily/38331)\n\n- [**마켓레이더 - 非반도체 온기 확산, KQ 사이드카&20일선 회복(11월 27일)**신한투자증권2026.11.27.조회 1,527](https://m.stock.naver.com/investment/research/daily/38330)\n\n- [**[DS Defense Daily] 2026-11-27**DS투자증권2026.11.27.조회 1,111](https://m.stock.naver.com/investment/research/daily/38329)\n\n- [**유안타 AI 미국 주식시장 마감 시황 (26.11.27)**유안타증권2026.11.27.조회 6,797](https://m.stock.naver.com/investment/research/daily/38328)\n\n- [**[주식시황 위클리] 주간:知 - 이중 불확실성 속 숨을 곳 찾기 (12월 1주)**유안타증권2026.11.27.조회 957](https://m.stock.naver.com/investment/research/daily/38327)\n\n- [**국내주식 마감 시황 (26.11.26) - 추수감사절 앞두고 방향성 부재**유안타증권2026.11.27.조회 852](https://m.stock.naver.com/investment/research/daily/38326)\n\n- [**유안타 AI 미국 주식시장 마감 시황 (26.11.26)**유안타증권2026.11.27.조회 763](https://m.stock.naver.com/investment/research/daily/38325)\n\n- [**Daily Market Digest (11월 27일)**신한투자증권2026.11.27.조회 787](https://m.stock.naver.com/investment/research/daily/38324)\n\n- [**Global Platform Weekly(11월 4주차); 가중되는 AI 신용 문제와 보안 최대 인수 거래**신한투자증권2026.11.27.조회 6,423](https://m.stock.naver.com/investment/research/daily/38323)\n\n- [**Daily 신한생각 (11월 27일)**신한투자증권2026.11.27.조회 6,446](https://m.stock.naver.com/investment/research/daily/38322)\n\n- [**Daily Morning Brief(2026.11.27)**다올투자증권2026.11.27.조회 6,427](https://m.stock.naver.com/investment/research/daily/38321)\n\n- [**[Market Time] 미 증시 휴장 속 수급 점검**iM증권2026.11.27.조회 948](https://m.stock.naver.com/investment/research/daily/38320)\n\n- [**12월 해외주식 탑픽 10선**신한투자증권2026.11.27.조회 910](https://m.stock.naver.com/investment/research/daily/38318)\n\n- [**Global 에너지 Weekly(11월 4주차); 견조한 BESS 수요, BAAJA 30일 하원 회의**신한투자증권2026.11.27.조회 6,477](https://m.stock.naver.com/investment/research/daily/38317)\n\n- [**Global IT HW Weekly(11월 4주차)**신한투자증권2026.11.27.조회 751](https://m.stock.naver.com/investment/research/daily/38316)\n\n- [**SK증권 아침에 슥_2026.11.27**SK증권2026.11.27.조회 1,175](https://m.stock.naver.com/investment/research/daily/38315)\n\n- [**Global 헬스케어 Weekly(11월 4주차); 바이오텍 반등 및 대형제약사 상승세 둔화**신한투자증권2026.11.27.조회 745](https://m.stock.naver.com/investment/research/daily/38314)\n\n- [**[IBKS Daily] Morning Brief(261127)**IBK투자증권2026.11.27.조회 5,237](https://m.stock.naver.com/investment/research/daily/38313)\n\n- [**SK증권 Global Carbon Market Daily_261127**SK증권2026.11.27.조회 1,114](https://m.stock.naver.com/investment/research/daily/38312)\n\n- [**11/27 KB 리서치 모닝코멘트**KB증권2026.11.27.조회 6,332](https://m.stock.naver.com/investment/research/daily/38311)\n\n- [**11/26 KB 리서치 장마감코멘트**KB증권2026.11.27.조회 5,346](https://m.stock.naver.com/investment/research/daily/38310)\n\n- [**마켓레이더 - 반도체 급락 딛고 반등, 저가 매수세가 지킨 시장 (11월 26일)**신한투자증권2026.11.26.조회 1,419](https://m.stock.naver.com/investment/research/daily/38309)\n\n- [**[DS Defense Daily] 2026-11-26**DS투자증권2026.11.26.조회 969](https://m.stock.naver.com/investment/research/daily/38308)\n\n- [**국내주식 마감 시황 (26.11.25) - 외국인 어제 순매수 1조, 오늘 순매도 2조**유안타증권2026.11.26.조회 1,093](https://m.stock.naver.com/investment/research/daily/38307)\n\n- [**Daily 신한생각 (11월 26일)**신한투자증권2026.11.26.조회 840](https://m.stock.naver.com/investment/research/daily/38306)\n\n- [**Daily Morning Brief(2026.11.26)**다올투자증권2026.11.26.조회 6,502](https://m.stock.naver.com/investment/research/daily/38305)\n\n- [**Eugene Daily Snapshot - 되풀이되는 급등 후 신저점 패턴**유진투자증권2026.11.26.조회 851](https://m.stock.naver.com/investment/research/daily/38304)\n\n- [**[Market Time] 국내 증시 반등 시도, 추가 긴축은 경계**iM증권2026.11.26.조회 859](https://m.stock.naver.com/investment/research/daily/38303)\n\n- [**SK증권 아침에 슥_2026.11.26**SK증권2026.11.26.조회 981](https://m.stock.naver.com/investment/research/daily/38302)\n\n- [**SK증권 Global Carbon Market Daily_261126**SK증권2026.11.26.조회 910](https://m.stock.naver.com/investment/research/daily/38301)\n\n- [**[IBKS Daily] Morning Brief(261126)**IBK투자증권2026.11.26.조회 6,379](https://m.stock.naver.com/investment/research/daily/38300)\n\n- [**11/26 KB 리서치 모닝코멘트**KB증권2026.11.26.조회 3,139](https://m.stock.naver.com/investment/research/daily/38299)\n\n- [**국내 주식 마감 시황 - 전날 급등분 반납, 풀리지 않은 실마리(11월 25일)**신한투자증권2026.11.26.조회 732](https://m.stock.naver.com/investment/research/daily/38298)\n\n- [**11/25 KB 리서치 장마감코멘트**KB증권2026.11.26.조회 2,390](https://m.stock.naver.com/investment/research/daily/38297)",
+   "invest": "- [**Kiwoom ETF Weekly (11/30)**키움증권2026.11.30.조회 512](https://m.stock.naver.com/investment/research/invest/41007)\n\n- [**[펀드 플로우 Weekly] 주식형 액티브 순유출 - 패시브 순유입, 채권형 펀드 순유출 지속**유안타증권2026.11.30.조회 451](https://m.stock.naver.com/investment/research/invest/41006)\n\n- [**Quant Playbook 12월호 - 상처를 치료해 줄 사람 어디 없나**유안타증권2026.11.30.조회 516](https://m.stock.naver.com/investment/research/invest/41005)\n\n- [**[주황전략] 증안펀드보다 반가운 것, 돌아오기 시작한 컨센서스 신뢰**한화투자증권2026.11.30.조회 588](https://m.stock.naver.com/investment/research/invest/41004)\n\n- [**대외 악재 진정과 증안펀드 기대, KOSPI·KOSDAQ 되돌림 장세**대신증권2026.11.30.조회 1,690](https://m.stock.naver.com/investment/research/invest/41003)\n\n- [**조정의 끝자락! 젠슨 황, FOMC, 마이크론을 넘어 정상화로... 27년 KOSPI Band 4,300 ~ 7,500p로 하향, 상고하저 유지**대신증권2026.11.30.조회 509](https://m.stock.naver.com/investment/research/invest/41002)\n\n- [**대외 악재 진정과 증안펀드 기대, KOSPI·KOSDAQ 되돌림 장세**대신증권2026.11.30.조회 370](https://m.stock.naver.com/investment/research/invest/41001)\n\n- [**국면 전환 시대의 새로운 표준, TPA : 자산에서 리스크의 배분으로**유진투자증권2026.11.30.조회 480](https://m.stock.naver.com/investment/research/invest/41000)\n\n- [**[Quant Comment] 국내외 주간 이익 동향 체크**하나증권2026.11.30.조회 399](https://m.stock.naver.com/investment/research/invest/40999)\n\n- [**[12월 주식시장 전망과 전략] 지수의 바닥과 주도주의 변화**하나증권2026.11.30.조회 532](https://m.stock.naver.com/investment/research/invest/40998)\n\n- [**[New K-ETF] S&P500 + NASDAQ100 + 배당다우존스 액티브**하나증권2026.11.30.조회 396](https://m.stock.naver.com/investment/research/invest/40997)\n\n- [**[New K-ETF] 미국AI TOP6+**하나증권2026.11.30.조회 388](https://m.stock.naver.com/investment/research/invest/40996)\n\n- [**[New K-ETF] K-AI반도체TOP3+채권혼합**하나증권2026.11.30.조회 367](https://m.stock.naver.com/investment/research/invest/40995)\n\n- [**[Hana China Weekly] 대중 강경론 부상과 함께 다시 강화되는 반도체 규제**하나증권2026.11.30.조회 391](https://m.stock.naver.com/investment/research/invest/40994)\n\n- [**Tech&Stock Weekly: 미중 프론티어 모델 격차 확대**하나증권2026.11.30.조회 392](https://m.stock.naver.com/investment/research/invest/40993)\n\n- [**학계와 업계가 만나는 금융 AI 최전선**DS투자증권2026.11.30.조회 417](https://m.stock.naver.com/investment/research/invest/40992)\n\n- [**Beijing Put: 테크의 반격**신한투자증권2026.11.30.조회 396](https://m.stock.naver.com/investment/research/invest/40991)\n\n- [**[마켓 준클리] 반도체를 이을 다음 주도주 찾기: 피지컬 AI & 바이오**iM증권2026.11.30.조회 500](https://m.stock.naver.com/investment/research/invest/40990)\n\n- [**[IBKS Daily] Start with IBKS(2026.11.30) AI 투자 수익성 우려 완화와 반도체주 반등에 글로벌 증시 상승**IBK투자증권2026.11.30.조회 381](https://m.stock.naver.com/investment/research/invest/40989)\n\n- [**11/30, Kiwoom Weekly_수급 악순환 국면에서 벗어나는 구간**키움증권2026.11.30.조회 412](https://m.stock.naver.com/investment/research/invest/40988)\n\n- [**글로벌 전략 - 혼돈의 AI 시대 제2 막**유진투자증권2026.11.30.조회 451](https://m.stock.naver.com/investment/research/invest/40987)\n\n- [**11/30 달러, 긴축 우려 등에 상승**키움증권2026.11.30.조회 275](https://m.stock.naver.com/investment/research/invest/40985)\n\n- [**OPEC+의 산유량 결정보다 결속력 변화에 주목**키움증권2026.11.30.조회 285](https://m.stock.naver.com/investment/research/invest/40984)\n\n- [**11/30 Commodity Weekly**키움증권2026.11.30.조회 264](https://m.stock.naver.com/investment/research/invest/40983)\n\n- [**12월 자산배분 전략: 조정 이후, 연말 반등과 반도체 이익 모멘텀**현대차증권2026.11.30.조회 424](https://m.stock.naver.com/investment/research/invest/40982)\n\n- [**참신한 자산전략 (12월호); 서두르지 않을 이유**신한투자증권2026.11.30.조회 382](https://m.stock.naver.com/investment/research/invest/40981)\n\n- [**키움 글로벌 키차트(11월 4주)**키움증권2026.11.30.조회 315](https://m.stock.naver.com/investment/research/invest/40980)\n\n- [**Shinhan China Weekly(11월 4주차)**신한투자증권2026.11.30.조회 332](https://m.stock.naver.com/investment/research/invest/40979)\n\n- [**인도 증시, 대외여건 개선에 돌아온 외국인**하나증권2026.11.27.조회 1,073](https://m.stock.naver.com/investment/research/invest/40978)\n\n- [**[주간 파생시황] 2026년 11월 23일~26일**한화투자증권2026.11.27.조회 847](https://m.stock.naver.com/investment/research/invest/40977)\n\n- [**[QWER] 11월 4주차 - 사이클 하락기 대응 스크리닝**유안타증권2026.11.27.조회 940](https://m.stock.naver.com/investment/research/invest/40976)\n\n- [**THE GLOBAL 주간 증시 전략**대신증권2026.11.27.조회 1,116](https://m.stock.naver.com/investment/research/invest/40975)\n\n- [**과잉생산 관세, 간판만 바뀐 15%. 남아있는 변수에 대한 판단**대신증권2026.11.27.조회 842](https://m.stock.naver.com/investment/research/invest/40973)\n\n- [**저가매수세 유입에도 AI 불확실성과 긴축 부담에 반등 탄력 제한**대신증권2026.11.27.조회 863](https://m.stock.naver.com/investment/research/invest/40972)\n\n- [**[다음주 시장은?] 젠슨 황 청문회와 미국 고용지표가 반전의 분기점**대신증권2026.11.27.조회 945](https://m.stock.naver.com/investment/research/invest/40971)\n\n- [**신한 M.R.I: 과매도 이후, 반등을 위해 확인해야 할 것들**신한투자증권2026.11.27.조회 5,283](https://m.stock.naver.com/investment/research/invest/40970)\n\n- [**[IBKS Daily] Start with IBKS(2026.11.27) 한은, 기준금리 3.25%로 인상**IBK투자증권2026.11.27.조회 767](https://m.stock.naver.com/investment/research/invest/40969)\n\n- [**ESG snapshot**SK증권2026.11.27.조회 902](https://m.stock.naver.com/investment/research/invest/40968)\n\n- [**11/27, 미 증시 휴장 속 관세 안도감, 여전한 수급 부담**키움증권2026.11.27.조회 826](https://m.stock.naver.com/investment/research/invest/40967)\n\n- [**11/27 유로화, 약보합권 등락**키움증권2026.11.27.조회 720](https://m.stock.naver.com/investment/research/invest/40966)\n\n- [**3Q 네오클라우드 실적 Review: 젠슨 황 효과의 이면**키움증권2026.11.27.조회 829](https://m.stock.naver.com/investment/research/invest/40965)\n\n- [**[EPS LIVE #238] 엔터주들, 내년 연간 실적 예상치 상단 돌파**한화투자증권2026.11.26.조회 1,353](https://m.stock.naver.com/investment/research/invest/40964)\n\n- [**[전략 COMMENT] 약세장인지 조정인지, 신용잔고가 뒤늦게 답한다**SK증권2026.11.26.조회 1,592](https://m.stock.naver.com/investment/research/invest/40963)\n\n- [**[Digital Issue Focus] 디지털자산법 정부안 공개, 금융시장은 어떻게 달라질까?**키움증권2026.11.26.조회 903](https://m.stock.naver.com/investment/research/invest/40962)\n\n- [**ETF 수급 Weekly; 인도 ETF로 자금이 몰리는 이유**신한투자증권2026.11.26.조회 960](https://m.stock.naver.com/investment/research/invest/40961)\n\n- [**[IBKS Daily] Start with IBKS(2026.11.26) 미국 10월 PCE 물가 3.8% 상승**IBK투자증권2026.11.26.조회 853](https://m.stock.naver.com/investment/research/invest/40960)\n\n- [**11/26, AI주 투매는 일단 진정, 그럼에도 필요한 단기 처방전**키움증권2026.11.26.조회 988](https://m.stock.naver.com/investment/research/invest/40959)\n\n- [**11/26 달러, 물가 우려에도 약보합**키움증권2026.11.26.조회 838](https://m.stock.naver.com/investment/research/invest/40958)\n\n- [**[디지털자산] 트럼프가 띄운 가상자산, 블루웨이브를 만나다**iM증권2026.11.26.조회 618](https://m.stock.naver.com/investment/research/invest/40957)\n\n- [**어닝서프라이즈 전략과 3Q26 실적리뷰**유진투자증권2026.11.26.조회 897](https://m.stock.naver.com/investment/research/invest/40956)",
+   "industry": "- [기타**디지털 자산 : 디지털 자산 Daily**유안타증권2026.11.30.조회 2,263](https://m.stock.naver.com/investment/research/industry/47314)\n\n- [기타**라인메탈 Capital Market Day 리뷰: 실적 목표 현실화, 추가 디레이팅 제한**한화투자증권2026.11.30.조회 2,199](https://m.stock.naver.com/investment/research/industry/47313)\n\n- [은행**10월 은행 금리: 4분기 소폭의 마진 상승을 전망**한화투자증권2026.11.30.조회 2,089](https://m.stock.naver.com/investment/research/industry/47312)\n\n- [기타**라인메탈 CMD - 2030 목표 하향이 말해주는 것**유진투자증권2026.11.30.조회 882](https://m.stock.naver.com/investment/research/industry/47311)\n\n- [기타**[디지털자산] 디지털자산 Weekly 2026.11.27**한화투자증권2026.11.30.조회 1,986](https://m.stock.naver.com/investment/research/industry/47310)\n\n- [기타**AI 수익화, 진실의 순간**신한투자증권2026.11.30.조회 1,295](https://m.stock.naver.com/investment/research/industry/47309)\n\n- [기타**[ESG] 중복상장 대신 교환사채? 교환가 넘은 뒤 석 달은 시장보다 약세**한화투자증권2026.11.30.조회 2,058](https://m.stock.naver.com/investment/research/industry/47308)\n\n- [기타**AI 헬스케어 Vol.1: AI 신약개발 A to Z**대신증권2026.11.30.조회 1,062](https://m.stock.naver.com/investment/research/industry/47307)\n\n- [화장품**Weekly Retail-Cos.Letter: 4분기 실적 기대감 높이는 블랙프라이데이 성과**하나증권2026.11.30.조회 2,149](https://m.stock.naver.com/investment/research/industry/47306)\n\n- [에너지**미국의 다음 타겟은 OPEC이다**하나증권2026.11.30.조회 956](https://m.stock.naver.com/investment/research/industry/47305)\n\n- [반도체**악재를 적극 반영한 주가**하나증권2026.11.30.조회 1,169](https://m.stock.naver.com/investment/research/industry/47304)\n\n- [철강금속**수입 규제, 내수 호조로 미국과 유럽 철강가격 강세 지속**하나증권2026.11.30.조회 773](https://m.stock.naver.com/investment/research/industry/47303)\n\n- [은행**불확실성 불가피하지만 과도한 우려도 경계할 필요**하나증권2026.11.30.조회 785](https://m.stock.naver.com/investment/research/industry/47302)\n\n- [기타**우려와 달리 강한 시장 수요 확인**하나증권2026.11.30.조회 894](https://m.stock.naver.com/investment/research/industry/47301)\n\n- [기타**알아두면 쓸모있는 콘텐츠 캘린더**하나증권2026.11.30.조회 754](https://m.stock.naver.com/investment/research/industry/47300)\n\n- [기타**AI 2막, 독주에서 확산으로**신한투자증권2026.11.30.조회 1,000](https://m.stock.naver.com/investment/research/industry/47299)\n\n- [미디어**신한 플랫폼팀 Weekly; 돈이 되는 오지랖(11월 5주차)**신한투자증권2026.11.30.조회 728](https://m.stock.naver.com/investment/research/industry/47298)\n\n- [항공운송**신한 운송 Weekly T.M.I; EU 하이브리드차 쿼터 설정, 중국차 수출은 비EU 시장이 변수**신한투자증권2026.11.30.조회 732](https://m.stock.naver.com/investment/research/industry/47297)\n\n- [에너지**Re-NEWable Weekly [12월 1주차]**교보증권2026.11.30.조회 786](https://m.stock.naver.com/investment/research/industry/47296)\n\n- [IT**불안의 벽을 타고 오르는 시장, FOMC가 반등의 속도를 가를 전망**교보증권2026.11.30.조회 913](https://m.stock.naver.com/investment/research/industry/47295)\n\n- [자동차**10월 Auto Sales DataBook**유진투자증권2026.11.30.조회 705](https://m.stock.naver.com/investment/research/industry/47294)\n\n- [기타**러우전쟁 전장 확대, 가볍게 넘길 일 아닙니다**DS투자증권2026.11.30.조회 2,213](https://m.stock.naver.com/investment/research/industry/47293)\n\n- [에너지**인허가법 통과 전망과 기대효과에 대한 고찰**DS투자증권2026.11.30.조회 2,079](https://m.stock.naver.com/investment/research/industry/47292)\n\n- [기타**로봇 인뎁스 해설 ⑤ – 상용화의 조건, 그리고 SI**유진투자증권2026.11.30.조회 967](https://m.stock.naver.com/investment/research/industry/47291)\n\n- [기타**안녕하세요 위클리에요(로봇/방산/조선/항공/해운) - 2026/11/23~2026/11/29**유진투자증권2026.11.30.조회 2,069](https://m.stock.naver.com/investment/research/industry/47290)\n\n- [IT**27년 확신과 28년 불확실성 사이**SK증권2026.11.30.조회 919](https://m.stock.naver.com/investment/research/industry/47289)\n\n- [기타**삼성 휴머노이드 CES 데뷔 선포**유진투자증권2026.11.30.조회 928](https://m.stock.naver.com/investment/research/industry/47288)\n\n- [기타**SpaceX, 재생에너지+BESS로 AIDC 건설 계획**유진투자증권2026.11.30.조회 2,240](https://m.stock.naver.com/investment/research/industry/47287)\n\n- [유틸리티**유틸리티/신재생 Weekly Power Up(11월 5주차)**신한투자증권2026.11.30.조회 2,001](https://m.stock.naver.com/investment/research/industry/47286)\n\n- [건설**건설/부동산 Weekly - 다시 주목할 저탄소 플랜트 발주시장**유진투자증권2026.11.30.조회 687](https://m.stock.naver.com/investment/research/industry/47285)\n\n- [에너지**Next Energy(Power & Battery Weekly) - RPS 일몰과 국내 전력시장의 구조적 변화**유진투자증권2026.11.30.조회 641](https://m.stock.naver.com/investment/research/industry/47284)\n\n- [통신**[Telecom Weekly] 국내 3사, 5G SA 전국망 서비스 제공 본격화**iM증권2026.11.30.조회 662](https://m.stock.naver.com/investment/research/industry/47283)\n\n- [기타**중소형주 - 바닥 낮아진 코스닥 거래대금**SK증권2026.11.30.조회 717](https://m.stock.naver.com/investment/research/industry/47282)\n\n- [인터넷포탈**[IBKS Daily] 인터넷/게임**IBK투자증권2026.11.30.조회 515](https://m.stock.naver.com/investment/research/industry/47281)\n\n- [자동차**삼성 휴머노이드에 대한 기대, 공급망에 대한 선별 접근과 ETF 수급 체크**iM증권2026.11.30.조회 622](https://m.stock.naver.com/investment/research/industry/47280)\n\n- [전기전자**PCB Tracker #3 수주가 공급을 앞서는 국면**iM증권2026.11.30.조회 625](https://m.stock.naver.com/investment/research/industry/47279)\n\n- [음식료**키움 음식료 Weekly (11/30)**키움증권2026.11.30.조회 566](https://m.stock.naver.com/investment/research/industry/47278)\n\n- [제약**Kiwoom Healthcare 종합정리 (11/30)**키움증권2026.11.30.조회 530](https://m.stock.naver.com/investment/research/industry/47277)\n\n- [조선**한수위: MEPC 85는 엔진주에 하방이 제한적인 이벤트**SK증권2026.11.30.조회 783](https://m.stock.naver.com/investment/research/industry/47276)\n\n- [인터넷포탈**불확실성의 바다에서 항해하는 법**현대차증권2026.11.30.조회 573](https://m.stock.naver.com/investment/research/industry/47275)\n\n- [조선**기다림 속에서 봐야할 것들 : (1) 밸류와 환율**현대차증권2026.11.30.조회 622](https://m.stock.naver.com/investment/research/industry/47274)\n\n- [제약**비전공자의 바이오 독학 노트 Vol 1. 고형암편**현대차증권2026.11.30.조회 575](https://m.stock.naver.com/investment/research/industry/47273)\n\n- [화장품**성장은 계속, 선택은 더 정교하게**현대차증권2026.11.30.조회 619](https://m.stock.naver.com/investment/research/industry/47272)\n\n- [통신**오래된 잣대로는 설명되지 않는 것들**현대차증권2026.11.30.조회 582](https://m.stock.naver.com/investment/research/industry/47271)\n\n- [전기전자**딥밸류에서 고민해봐야 할 것들**현대차증권2026.11.30.조회 636](https://m.stock.naver.com/investment/research/industry/47270)\n\n- [자동차**When is the ‘HYUNDAI Moment’? 글로벌 기업의 미래 경쟁전략 분석과 한국 자동차 주가 상승 모멘텀 점검**현대차증권2026.11.30.조회 590](https://m.stock.naver.com/investment/research/industry/47269)\n\n- [기타**[IBKS Monthly] 2026 IBKS Insight Monthly (12)**IBK투자증권2026.11.30.조회 688](https://m.stock.naver.com/investment/research/industry/47268)\n\n- [석유화학**기름뿜뿜 Weekly: Tesla의 폴리실리콘 생산설비 투자 실효성에 대한 소고**iM증권2026.11.30.조회 606](https://m.stock.naver.com/investment/research/industry/47267)\n\n- [자동차**성장의 시대에서 자본효율의 시대로**신한투자증권2026.11.30.조회 656](https://m.stock.naver.com/investment/research/industry/47266)\n\n- [보험**자본의 양보다 질이 중요해지는 시점**하나증권2026.11.27.조회 2,042](https://m.stock.naver.com/investment/research/industry/47265)",
+   "economy": "- [**[11월 4주차] 경제의 판도를 움직이는 변수들: 강한 숫자, 약한 수요**유안타증권2026.11.30.조회 839](https://m.stock.naver.com/investment/research/economy/14078)\n\n- [**정점을 향해가는 강한 경제의 역설**대신증권2026.11.30.조회 880](https://m.stock.naver.com/investment/research/economy/14077)\n\n- [**2027년 AI, 선순환을 완성할까**DS투자증권2026.11.30.조회 845](https://m.stock.naver.com/investment/research/economy/14076)\n\n- [**11/30, Kiwoom Morning Letter**키움증권2026.11.30.조회 646](https://m.stock.naver.com/investment/research/economy/14075)\n\n- [**안전자산 선호 현상 완화**iM증권2026.11.30.조회 735](https://m.stock.naver.com/investment/research/economy/14074)\n\n- [**두개의 이벤트가 연말 랠리를 좌우**iM증권2026.11.30.조회 773](https://m.stock.naver.com/investment/research/economy/14073)\n\n- [**11월 금통위 REVIEW 성장률 따라 올라 갈 수 없는 최종금리**현대차증권2026.11.30.조회 682](https://m.stock.naver.com/investment/research/economy/14072)\n\n- [**신한 Econ Check-up**신한투자증권2026.11.30.조회 608](https://m.stock.naver.com/investment/research/economy/14071)\n\n- [**신한 FX Check-up**신한투자증권2026.11.30.조회 601](https://m.stock.naver.com/investment/research/economy/14070)\n\n- [**관세 복원에도 불확실성은 정점 통과**신한투자증권2026.11.30.조회 691](https://m.stock.naver.com/investment/research/economy/14069)\n\n- [**Market Weekly Check ME up!**다올투자증권2026.11.27.조회 1,720](https://m.stock.naver.com/investment/research/economy/14068)\n\n- [**11/27, Kiwoom Morning Letter**키움증권2026.11.27.조회 1,536](https://m.stock.naver.com/investment/research/economy/14067)\n\n- [**11/27 Weekly Macro : 양호한 경기 흐름과 금융시장 간 괴리**키움증권2026.11.27.조회 1,658](https://m.stock.naver.com/investment/research/economy/14066)\n\n- [**[Global Markets Monitor] VIX로 살펴본 매수 타이밍**IBK투자증권2026.11.26.조회 2,563](https://m.stock.naver.com/investment/research/economy/14065)\n\n- [**11/26, Kiwoom Morning Letter**키움증권2026.11.26.조회 1,949](https://m.stock.naver.com/investment/research/economy/14064)\n\n- [**물가도 투자도 여전히 뜨겁다**iM증권2026.11.26.조회 1,977](https://m.stock.naver.com/investment/research/economy/14063)\n\n- [**[2027년 환율 전망] 흑자는 쌓여도, 원화를 움직이는 건 자금의 방향**하나증권2026.11.25.조회 2,911](https://m.stock.naver.com/investment/research/economy/14062)\n\n- [**11/25, Kiwoom Morning Letter**키움증권2026.11.25.조회 2,143](https://m.stock.naver.com/investment/research/economy/14061)\n\n- [**현 주가 급락 장세, 위기 혹은 경기침체를 의미하나?**iM증권2026.11.25.조회 2,566](https://m.stock.naver.com/investment/research/economy/14060)\n\n- [**11/24, Kiwoom Morning Letter**키움증권2026.11.24.조회 2,348](https://m.stock.naver.com/investment/research/economy/14059)\n\n- [**AI 중앙은행 의장의 복귀**iM증권2026.11.24.조회 2,105](https://m.stock.naver.com/investment/research/economy/14058)\n\n- [**[11월 3주차] 경제의 판도를 움직이는 변수들: 성장률 상향 조정에도 금리와 환율의 경로는 바뀌지 않는다**유안타증권2026.11.23.조회 14,007](https://m.stock.naver.com/investment/research/economy/14057)\n\n- [**신한 FX Check-up**신한투자증권2026.11.23.조회 13,543](https://m.stock.naver.com/investment/research/economy/14056)\n\n- [**신한 Econ Check-up**신한투자증권2026.11.23.조회 13,270](https://m.stock.naver.com/investment/research/economy/14055)\n\n- [**12월 Econ Signal; 꺾인 AI 심리, 정점 지나는 물가**신한투자증권2026.11.23.조회 1,960](https://m.stock.naver.com/investment/research/economy/14054)\n\n- [**11/23, Kiwoom Morning Letter**키움증권2026.11.23.조회 13,209](https://m.stock.naver.com/investment/research/economy/14053)\n\n- [**주식시장이 외환시장을 흔든다**iM증권2026.11.23.조회 1,734](https://m.stock.naver.com/investment/research/economy/14052)\n\n- [**Everything Fall: 주요 자산가격 동반 급락**iM증권2026.11.23.조회 1,629](https://m.stock.naver.com/investment/research/economy/14051)\n\n- [**Market Weekly Check ME up!**다올투자증권2026.11.20.조회 19,373](https://m.stock.naver.com/investment/research/economy/14050)\n\n- [**11/23, Kiwoom Morning Letter**키움증권2026.11.20.조회 2,975](https://m.stock.naver.com/investment/research/economy/14049)\n\n- [**11/20 Weekly Macro : 미국 물가와 한국 금통위에 주목**키움증권2026.11.20.조회 3,004](https://m.stock.naver.com/investment/research/economy/14048)\n\n- [**11/19, Kiwoom Morning Letter**키움증권2026.11.19.조회 2,494](https://m.stock.naver.com/investment/research/economy/14047)\n\n- [**27년 성장률 3.9%: 파격적인 KDI 전망**iM증권2026.11.18.조회 3,231](https://m.stock.naver.com/investment/research/economy/14046)\n\n- [**10월 미국 소매판매: 선별적인 소비와 신중한 회복**한화투자증권2026.11.18.조회 20,224](https://m.stock.naver.com/investment/research/economy/14045)\n\n- [**ESG 공시에 대한 연구 동향과 시사점**유안타증권2026.11.18.조회 2,080](https://m.stock.naver.com/investment/research/economy/14044)\n\n- [**혼란의 금융시장, 아직은 질서있는 혼란**iM증권2026.11.18.조회 2,334](https://m.stock.naver.com/investment/research/economy/14043)\n\n- [**11/18, Kiwoom Morning Letter**키움증권2026.11.18.조회 1,904](https://m.stock.naver.com/investment/research/economy/14042)\n\n- [**(Macro Snapshot) AI 투자 우려에도 한국 성장률 상향**키움증권2026.11.18.조회 2,010](https://m.stock.naver.com/investment/research/economy/14041)\n\n- [**2027 Outlook #3 (해설판) Asymmetry**메리츠증권2026.11.17.조회 2,089](https://m.stock.naver.com/investment/research/economy/14040)\n\n- [**10월 중국 실물지표: 첨단 산업만 버티고 있다**한화투자증권2026.11.17.조회 1,944](https://m.stock.naver.com/investment/research/economy/14039)\n\n- [**11/17, Kiwoom Morning Letter**키움증권2026.11.17.조회 1,728](https://m.stock.naver.com/investment/research/economy/14038)\n\n- [**AI 의존도와 Non-AI**한화투자증권2026.11.16.조회 2,425](https://m.stock.naver.com/investment/research/economy/14037)\n\n- [**경제의 판도를 움직이는 변수들: 공급 병목이 만든 가격에 보폭을 키울 필요는 없다**유안타증권2026.11.16.조회 1,927](https://m.stock.naver.com/investment/research/economy/14036)\n\n- [**11/16, Kiwoom Morning Letter**키움증권2026.11.16.조회 1,627](https://m.stock.naver.com/investment/research/economy/14035)\n\n- [**다시 강화된 달러와 미 국채 금리간 상관관계**iM증권2026.11.16.조회 1,994](https://m.stock.naver.com/investment/research/economy/14034)\n\n- [**불편한 두개의 차트 : 엔비디아 및 코스피**iM증권2026.11.16.조회 2,015](https://m.stock.naver.com/investment/research/economy/14033)\n\n- [**신한 Econ Check-up**신한투자증권2026.11.16.조회 1,502](https://m.stock.naver.com/investment/research/economy/14032)\n\n- [**신한 FX Check-up**신한투자증권2026.11.16.조회 1,478](https://m.stock.naver.com/investment/research/economy/14031)\n\n- [**Market Weekly Check ME up!**다올투자증권2026.11.13.조회 2,246](https://m.stock.naver.com/investment/research/economy/14030)\n\n- [**(매크로 따라잡기) 금융여건 변화, 연준의 긴축 속도를 결정**키움증권2026.11.13.조회 2,575](https://m.stock.naver.com/investment/research/economy/14029)"
   },
   "lists_via": {
    "daily": "playwright",
@@ -418,74 +406,74 @@
    {
     "category": "daily",
     "sector": "",
-    "title": "마켓레이더 - 非반도체 온기 확산, KQ 사이드카&20일선 회복(11월 27일)",
-    "url": "https://m.stock.naver.com/investment/research/daily/38330",
-    "pdf": "https://stock.pstatic.net/stock-research/market/21/20261127_market_21166000.pdf",
+    "title": "마켓레이더 - 유동성 온기 지속, KOSPI 5,000p 재돌파(11월 30일)",
+    "url": "https://m.stock.naver.com/investment/research/daily/38348",
+    "pdf": "https://stock.pstatic.net/stock-research/market/21/20261130_market_423489000.pdf",
     "via": "playwright",
-    "excerpt": "### 마켓레이더 - 非반도체 온기 확산, KQ 사이드카&20일선 회복(11월 27일)\n\n신한투자증권2026.11.27.조회 1,329\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Fmarket%2F21%2F20261127_market_21166000.pdf&documentType=research&documentId=38330)\n\n**KOSPI는 1.5% 상승한 4,781.4p. 美 휴장 사이 AI 매도세 진정과 저가 매수 지속에 상승폭 확대**\n\n:NVDA GPU 판매업체의 中 대상 임대 사업자 GPU 구매 불가 통보 보도 등 반도체 수출 노이즈는 지속\n\n→Jensen Huang 청문회(1일 하원 비공개, 3일 상원) 대기. 美 분점정부 구도 下 민주당 공세는 변동성 요인\n\n:美 시장 휴장(Thanksgiving Day) 가운데 금일도 조기 폐장(韓 23:30~28일 03:00)하며 AI 매도세 진정\n\n:원전(두산에너빌 +6.2%)·전력기기(효성重 +3.7%)·배터리(LGES +3.0%) 등 非반도체 온기→707종목 상승\n\n:Kioxia(+7.4%) 등 Nikkei225 강세(+0.8%)와 함께 반도체(삼전 +0.9%, 하닉 +0.5%) 양전→4,800p 근접\n\n:후티의 사우디 정유시설 타격 등 여전한 지정학 불안 속 방산(한화에어로 +4.9%, 한화시스템 +11.5%)↑\n\n:에이피알(+0.3%), Black Friday 앞두고 ‘브랜드501(Dr.Melaxin)’ 지분 3,900억원(87.3%) 확보, 사업 다각화\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Fmarket%2F21%2F20261127_market_21166000.pdf&documentType=research&documentId=38330)\n\n## 데일리 리서치\n\n- [**마켓레이더 - 非반도체 온기 확산, KQ 사이드카&20일선 회복(11월 27일)**신한투자증권2026.11.27.조회 1,329](https://m.stock.naver.com/investment/research/daily/38330)\n\n- [**[DS Defense Daily] 2026-11-27**DS투자증권2026.11.27.조회 950](https://m.stock.naver.com/investment/research/daily/38329)\n\n- [**유안타 AI 미국 주식시장 마감 시황 (26.11.27)**유안타증권2026.11.27.조회 5,174](https://m.stock.naver.com/investment/research/daily/38328)\n\n- [**[주식시황 위클리] 주간:知 - 이중 불확실성 속 숨을 곳 찾기 (12월 1주)**유안타증권2026.11.27.조회 852](https://m.stock.naver.com/investment/research/daily/38327)\n\n- [**국내주식 마감 시황 (26.11.26) - 추수감사절 앞두고 방향성 부재**유안타증권2026.11.27.조회 763](https://m.stock.naver.com/investment/research/daily/38326)\n\n## 많이 본 뉴스\n\n- [**30%나 떨어졌는데, 외국인들 몰려와 ‘줍줍’…케이뱅크 MSCI 편입, 반등할까** MSCI 발표 후 외국인 54억 순매수 주가 1.36%↑…편입 5종목 중 최소 “공모가 회복, 수익성 개선이 관건” 모건스탠리캐피털인터내셔널(MSCI) 한국 스몰캡 지수 편입을 앞둔 케이뱅크에 최근 외국인 매수세가 몰리고 있다. 공모가를 30%대 밑도는 상황에서 MSCI 편입이라는 새 수급 변수가 생긴 만큼 추종 자금의 매입이 주식 수급에 얼마나 힘을... 매일경제2026.11.29.](https://n.news.naver.com/article/009/0005770505)\n\n- [**'지금 담아야 돈 번다' 기관 싹쓸이…개미는 미련 없이 던졌다 [한경우의 돈 되는 데이터]** 지난주(23~27일) 널뛰기 장세 속에서 기관이 로봇·바이오주를 집중적으로 사들인 것으로 나타났다. 반면 개인은 로봇·바이오주가 강세를 보이자 내다 팔았다. 외국인은 화장품주를 매도한 것으로 집계됐다. 29일 한국거래소에 따르면 지난주 유가증권시장에서 기관 적극적인 매수에 나선 덕에 코스피가 급등락 끝에 주간 단위로는 상승했다. 코스피는 지난주 0.9... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359621)\n\n- [**금값 35% 폭락했는데…심상찮은 전망 또 나왔다** 올해 사상 최고치를 경신한 뒤 고점 대비 35%가량 급락한 국제 금 가격이 내년 장기 상승 사이클에 재진입할 것이라는 증권가 전망이 나왔다. 29일 금융정보업체 에프앤가이드에 따르면 황병진 NH투자증권 연구원은 '깊어진 낙폭에도 장기 금 가격 강세론 유효' 보고서에서 2027년 금 가격 예상 범위를 온스당 3500~5000달러로 제시하고 투자 의견 '... 한국경제TV2026.11.29.](https://n.news.naver.com/article/215/0001274304)\n\n- [**\"이자 내고 생활비 빼면 51만원 남아\"…月600 버는 부부 '한숨'** 세전 월소득이 600만원대인 맞벌이 부부가 주택담보대출 원리금과 생활비를 내고 나면 현금으로 저축할 수 있는 돈은 51만원에 그친다는 사례가 소개됐다. 김경필 머니트레이닝랩 대표는 대출 한도보다 실제 생활을 유지하면서 감당할 수 있는 상환액을 먼저 따져야 한다고 강조했다. 김 대표는 지난 28일 유튜브 채널 '부티플-부의 배수를 높여라'에 공개된 '... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359636)\n\n- [**\"돈 없으면 힘들 텐데\" 대형 기획사 틈에서 일어난 기적… 투자자 마음까지 훔쳤다[최애에 베팅]①** 편집자주“당신의 '최애(最愛)'는 누구인가요?” 중소돌 리센느·트리플에스부터 걸밴드 QWER, 버추얼 아이돌 플레이브까지, 팬들의 선택이 다양해지면서 K팝 시장에도 새로운 기회가 열리고 있다. 그간 시장이 주목하지 못한 수요를 간파한 제작사와 그 가능성에 투자한 벤처캐피털(VC)은 이 변화의 또 다른 주인공이다. 아시아경제는 5편에 걸쳐 투자 결정부터... 아시아경제2026.11.29.](https://n.news.naver.com/article/277/0005849265)"
+    "excerpt": "### 마켓레이더 - 유동성 온기 지속, KOSPI 5,000p 재돌파(11월 30일)\n\n신한투자증권2026.11.30.조회 711\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Fmarket%2F21%2F20261130_market_423489000.pdf&documentType=research&documentId=38348)\n\n**KOSPI는 3.3% 상승한 5,079.2p. 증안펀드 등 정책 기대와 함께 5천피 회복+외국인 수급 재차 유입**\n\n:OPEC+ 내년 생산 목표 결정 유보. 美 추수감사절 온라인 쇼핑 사상 최고치(71억$) 등 견조한 소비 확인\n\n:美 휴장 사이 아시아 반등 속 반도체 저가 매수세 유입(SOX +4.7%). 빅테크(META +3.1%) 등 기술주↑\n\n:中 DC에서 Blackwell 발견에 NVDA(+0.8%) 상승폭 축소. 젠슨황 청문회(1일 하원 비공개, 3일 상원) 대기\n\n:투자관리委, 증안펀드 출자금 캐피탈콜 결정(29일). 금일 긴급점검회의(비공개)서 약정액 증액 등 추가 논의\n\n:정책 기대 등 영향 韓 반등 이어가며 5,100p 접근. 외국인 2일째 현물 순매수+반도체(삼성전자 +3.1%)↑\n\n:SK하이닉스(+6.4%, 총 20조원 자사주 매입 일일 35→70만주로 가속화)는 상승폭 확대하며 20일선 등락\n\n:IT(삼성전기 +6.2%)·자동차(현대차 +3.2%) 등 대형주 동반 강세 가운데 헬스케어(삼성바이오 -0.1%)↓\n\n:삼성증권(+9.4%) 기업가치제고계획 발표. 증안펀드 가동시 거래대금 회복 기대에 증권↑(키움 +12.0%)\n\n:시총 미달 기준에 수익성 요건(KS 세전이익 30억원↑ 관리종목 제외) 추가 등 상폐 요건 완화(1/1 시행)\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Fmarket%2F21%2F20261130_market_423489000.pdf&documentType=research&documentId=38348)\n\n## 데일리 리서치\n\n- [**마켓레이더 - 유동성 온기 지속, KOSPI 5,000p 재돌파(11월 30일)**신한투자증권2026.11.30.조회 711](https://m.stock.naver.com/investment/research/daily/38348)\n\n- [**유안타 AI 미국 주식시장 주간 시황 (26.11.30)**유안타증권2026.11.30.조회 576](https://m.stock.naver.com/investment/research/daily/38347)\n\n- [**국내주식 마감 시황 (26.11.27) - 기쁘다 외국인 오셨네**유안타증권2026.11.30.조회 561](https://m.stock.naver.com/investment/research/daily/38346)\n\n- [**컨텐츠에 찾아온 봄**대신증권2026.11.30.조회 446](https://m.stock.naver.com/investment/research/daily/38345)\n\n- [**이번 주는 다같이 부진**대신증권2026.11.30.조회 437](https://m.stock.naver.com/investment/research/daily/38344)\n\n## 많이 본 뉴스\n\n- [**‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]** 삼성전자의 휴머노이드 공개를 앞두고 로봇주가 강세를 보이고 있다. 내년 1월 CES 2027에서 삼성전자가 자체 개발한 휴머노이드를 처음 선보일 것으로 알려지면서다. 완성 로봇 기업에 집중됐던 관심도 힌지와 로봇 핸드, 액추에이터 등 핵심 부품 분야로 확산하는 모습이다. 30일 한국거래소에 따르면 레인보우로보틱스의 시가총액은 10조3013억원(27일 ... 헤럴드경제2026.11.30.](https://n.news.naver.com/article/016/0002730594)\n\n- [**\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니** 증안펀드 가동 기대감과 미국발 AI(인공지능) 투자심리 회복 영향으로 코스피가 6% 넘게 상승 마감했다. 특히 장 마감 3분 전 외국인 순매수가 조단위로 크게 확대되면서 코스피 지수가 순식간에 5100대에서 5200대로 급등했다. 코스피가 5200대를 회복한 것은 8거래일 만이다. 30일 코스피는 전 거래일 대비 305.49포인트(6.21%) 오른 5... 머니투데이2026.11.30.](https://n.news.naver.com/article/008/0005448448)\n\n- [**코스피 3조 가까이 쓸어담았다…외국인 매수 집중된 종목은** 코스피가 증권시장안정펀드(증안펀드) 가동 기대감과 인공지능(AI) 관련 투자심리 회복에 힘입어 6% 넘게 급등했다. 외국인이 3조원에 육박하는 순매수에 나서며 지수 상승을 견인했다. 삼성전자와 SK하이닉스도 각각 7%, 11% 넘게 올랐다. 30일 코스피는 전 거래일보다 305.49포인트(6.21%) 오른 5221.17에 거래를 마쳤다. 4거래일 만에... 중앙일보2026.11.30.](https://n.news.naver.com/article/025/0003569034)\n\n- [**엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망** 한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다. “SK하이닉스는 강화학습(RL) 시대의 엔비디아로 불리게 될 기업이며 우리의 최대 투자 종목이다.” 오픈AI 연구원 출신 레오폴트 아셴브레너가 이끄는 ... 한국경제2026.11.30.](https://n.news.naver.com/article/015/0005360116)\n\n- [**모건스탠리, 내년 말 코스피 목표치 9000에서 7000으로 낮췄다 [이런국장 저런주식]** 글로벌 투자은행(IB) 모건스탠리가 내년 말 코스피 목표치를 기존 9000에서 7000으로 낮춰 잡았다. 대외 불확실성으로 단기 변동성 장세가 불가피하지만 역대 최저 수준의 밸류에이션 매력과 증권시장안정펀드(증안펀드) 등 정부 정책 지원에 힘입어 단계적인 회복세를 밟을 것이라는 진단이다. 30일 금융투자업계에 따르면 모건스탠리는 전날 발간한 ‘2027... 서울경제2026.11.30.](https://n.news.naver.com/article/011/0004687829)"
    },
    {
     "category": "daily",
     "sector": "",
-    "title": "유안타 AI 미국 주식시장 마감 시황 (26.11.27)",
-    "url": "https://m.stock.naver.com/investment/research/daily/38328",
-    "pdf": "https://stock.pstatic.net/stock-research/market/18/20261127_market_436490000.pdf",
+    "title": "국내주식 마감 시황 (26.11.27) - 기쁘다 외국인 오셨네",
+    "url": "https://m.stock.naver.com/investment/research/daily/38346",
+    "pdf": "https://stock.pstatic.net/stock-research/market/18/20261130_market_514322000.pdf",
     "via": "playwright",
-    "excerpt": "### 유안타 AI 미국 주식시장 마감 시황 (26.11.27)\n\n유안타증권2026.11.27.조회 5,174\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Fmarket%2F18%2F20261127_market_436490000.pdf&documentType=research&documentId=38328)\n\n**AI 한줄평**\n\nAI 대장주(엔비디아 -3.91%, 마이크론 -4.57%)에서 빠진 자금이 소재·산업재와 중소형주(러셀2000 +0.71%)로 옮겨간 하루였습니다. 추수감사절을 앞두고 전날 기술주 급락 충격을 딛고 전통 경기민감주가 지수를 떠받쳤습니다.\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Fmarket%2F18%2F20261127_market_436490000.pdf&documentType=research&documentId=38328)\n\n## 데일리 리서치\n\n- [**마켓레이더 - 非반도체 온기 확산, KQ 사이드카&20일선 회복(11월 27일)**신한투자증권2026.11.27.조회 1,330](https://m.stock.naver.com/investment/research/daily/38330)\n\n- [**[DS Defense Daily] 2026-11-27**DS투자증권2026.11.27.조회 950](https://m.stock.naver.com/investment/research/daily/38329)\n\n- [**유안타 AI 미국 주식시장 마감 시황 (26.11.27)**유안타증권2026.11.27.조회 5,174](https://m.stock.naver.com/investment/research/daily/38328)\n\n- [**[주식시황 위클리] 주간:知 - 이중 불확실성 속 숨을 곳 찾기 (12월 1주)**유안타증권2026.11.27.조회 852](https://m.stock.naver.com/investment/research/daily/38327)\n\n- [**국내주식 마감 시황 (26.11.26) - 추수감사절 앞두고 방향성 부재**유안타증권2026.11.27.조회 763](https://m.stock.naver.com/investment/research/daily/38326)\n\n## 많이 본 뉴스\n\n- [**30%나 떨어졌는데, 외국인들 몰려와 ‘줍줍’…케이뱅크 MSCI 편입, 반등할까** MSCI 발표 후 외국인 54억 순매수 주가 1.36%↑…편입 5종목 중 최소 “공모가 회복, 수익성 개선이 관건” 모건스탠리캐피털인터내셔널(MSCI) 한국 스몰캡 지수 편입을 앞둔 케이뱅크에 최근 외국인 매수세가 몰리고 있다. 공모가를 30%대 밑도는 상황에서 MSCI 편입이라는 새 수급 변수가 생긴 만큼 추종 자금의 매입이 주식 수급에 얼마나 힘을... 매일경제2026.11.29.](https://n.news.naver.com/article/009/0005770505)\n\n- [**'지금 담아야 돈 번다' 기관 싹쓸이…개미는 미련 없이 던졌다 [한경우의 돈 되는 데이터]** 지난주(23~27일) 널뛰기 장세 속에서 기관이 로봇·바이오주를 집중적으로 사들인 것으로 나타났다. 반면 개인은 로봇·바이오주가 강세를 보이자 내다 팔았다. 외국인은 화장품주를 매도한 것으로 집계됐다. 29일 한국거래소에 따르면 지난주 유가증권시장에서 기관 적극적인 매수에 나선 덕에 코스피가 급등락 끝에 주간 단위로는 상승했다. 코스피는 지난주 0.9... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359621)\n\n- [**금값 35% 폭락했는데…심상찮은 전망 또 나왔다** 올해 사상 최고치를 경신한 뒤 고점 대비 35%가량 급락한 국제 금 가격이 내년 장기 상승 사이클에 재진입할 것이라는 증권가 전망이 나왔다. 29일 금융정보업체 에프앤가이드에 따르면 황병진 NH투자증권 연구원은 '깊어진 낙폭에도 장기 금 가격 강세론 유효' 보고서에서 2027년 금 가격 예상 범위를 온스당 3500~5000달러로 제시하고 투자 의견 '... 한국경제TV2026.11.29.](https://n.news.naver.com/article/215/0001274304)\n\n- [**\"이자 내고 생활비 빼면 51만원 남아\"…月600 버는 부부 '한숨'** 세전 월소득이 600만원대인 맞벌이 부부가 주택담보대출 원리금과 생활비를 내고 나면 현금으로 저축할 수 있는 돈은 51만원에 그친다는 사례가 소개됐다. 김경필 머니트레이닝랩 대표는 대출 한도보다 실제 생활을 유지하면서 감당할 수 있는 상환액을 먼저 따져야 한다고 강조했다. 김 대표는 지난 28일 유튜브 채널 '부티플-부의 배수를 높여라'에 공개된 '... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359636)\n\n- [**\"돈 없으면 힘들 텐데\" 대형 기획사 틈에서 일어난 기적… 투자자 마음까지 훔쳤다[최애에 베팅]①** 편집자주“당신의 '최애(最愛)'는 누구인가요?” 중소돌 리센느·트리플에스부터 걸밴드 QWER, 버추얼 아이돌 플레이브까지, 팬들의 선택이 다양해지면서 K팝 시장에도 새로운 기회가 열리고 있다. 그간 시장이 주목하지 못한 수요를 간파한 제작사와 그 가능성에 투자한 벤처캐피털(VC)은 이 변화의 또 다른 주인공이다. 아시아경제는 5편에 걸쳐 투자 결정부터... 아시아경제2026.11.29.](https://n.news.naver.com/article/277/0005849265)"
+    "excerpt": "### 국내주식 마감 시황 (26.11.27) - 기쁘다 외국인 오셨네\n\n유안타증권2026.11.30.조회 561\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Fmarket%2F18%2F20261130_market_514322000.pdf&documentType=research&documentId=38346)\n\n**① 해외 시황 미국 주식시장 장중 급락 만회, AI 불확실성 지속**\n\n- 전일 미국 주식시장은 추수감사절로 휴장. 다만 엔비디아와 키옥시아의 SSD 활용 GPU 메모리 확장 기술 협력 소식에 반도체 투자심리가 개선되면서 나스닥100 선물은 2%대 상승. 최근 급락에 따른 과매도 인식과 저가 매수세 유입도 반등에 기여\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Fmarket%2F18%2F20261130_market_514322000.pdf&documentType=research&documentId=38346)\n\n## 데일리 리서치\n\n- [**마켓레이더 - 유동성 온기 지속, KOSPI 5,000p 재돌파(11월 30일)**신한투자증권2026.11.30.조회 712](https://m.stock.naver.com/investment/research/daily/38348)\n\n- [**유안타 AI 미국 주식시장 주간 시황 (26.11.30)**유안타증권2026.11.30.조회 576](https://m.stock.naver.com/investment/research/daily/38347)\n\n- [**국내주식 마감 시황 (26.11.27) - 기쁘다 외국인 오셨네**유안타증권2026.11.30.조회 561](https://m.stock.naver.com/investment/research/daily/38346)\n\n- [**컨텐츠에 찾아온 봄**대신증권2026.11.30.조회 446](https://m.stock.naver.com/investment/research/daily/38345)\n\n- [**이번 주는 다같이 부진**대신증권2026.11.30.조회 437](https://m.stock.naver.com/investment/research/daily/38344)\n\n## 많이 본 뉴스\n\n- [**‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]** 삼성전자의 휴머노이드 공개를 앞두고 로봇주가 강세를 보이고 있다. 내년 1월 CES 2027에서 삼성전자가 자체 개발한 휴머노이드를 처음 선보일 것으로 알려지면서다. 완성 로봇 기업에 집중됐던 관심도 힌지와 로봇 핸드, 액추에이터 등 핵심 부품 분야로 확산하는 모습이다. 30일 한국거래소에 따르면 레인보우로보틱스의 시가총액은 10조3013억원(27일 ... 헤럴드경제2026.11.30.](https://n.news.naver.com/article/016/0002730594)\n\n- [**\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니** 증안펀드 가동 기대감과 미국발 AI(인공지능) 투자심리 회복 영향으로 코스피가 6% 넘게 상승 마감했다. 특히 장 마감 3분 전 외국인 순매수가 조단위로 크게 확대되면서 코스피 지수가 순식간에 5100대에서 5200대로 급등했다. 코스피가 5200대를 회복한 것은 8거래일 만이다. 30일 코스피는 전 거래일 대비 305.49포인트(6.21%) 오른 5... 머니투데이2026.11.30.](https://n.news.naver.com/article/008/0005448448)\n\n- [**코스피 3조 가까이 쓸어담았다…외국인 매수 집중된 종목은** 코스피가 증권시장안정펀드(증안펀드) 가동 기대감과 인공지능(AI) 관련 투자심리 회복에 힘입어 6% 넘게 급등했다. 외국인이 3조원에 육박하는 순매수에 나서며 지수 상승을 견인했다. 삼성전자와 SK하이닉스도 각각 7%, 11% 넘게 올랐다. 30일 코스피는 전 거래일보다 305.49포인트(6.21%) 오른 5221.17에 거래를 마쳤다. 4거래일 만에... 중앙일보2026.11.30.](https://n.news.naver.com/article/025/0003569034)\n\n- [**엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망** 한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다. “SK하이닉스는 강화학습(RL) 시대의 엔비디아로 불리게 될 기업이며 우리의 최대 투자 종목이다.” 오픈AI 연구원 출신 레오폴트 아셴브레너가 이끄는 ... 한국경제2026.11.30.](https://n.news.naver.com/article/015/0005360116)\n\n- [**모건스탠리, 내년 말 코스피 목표치 9000에서 7000으로 낮췄다 [이런국장 저런주식]** 글로벌 투자은행(IB) 모건스탠리가 내년 말 코스피 목표치를 기존 9000에서 7000으로 낮춰 잡았다. 대외 불확실성으로 단기 변동성 장세가 불가피하지만 역대 최저 수준의 밸류에이션 매력과 증권시장안정펀드(증안펀드) 등 정부 정책 지원에 힘입어 단계적인 회복세를 밟을 것이라는 진단이다. 30일 금융투자업계에 따르면 모건스탠리는 전날 발간한 ‘2027... 서울경제2026.11.30.](https://n.news.naver.com/article/011/0004687829)"
    },
    {
     "category": "invest",
     "sector": "",
-    "title": "인도 증시, 대외여건 개선에 돌아온 외국인",
-    "url": "https://m.stock.naver.com/investment/research/invest/40978",
-    "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261127_invest_459523000.pdf",
+    "title": "[주황전략] 증안펀드보다 반가운 것, 돌아오기 시작한 컨센서스 신뢰",
+    "url": "https://m.stock.naver.com/investment/research/invest/41004",
+    "pdf": "https://stock.pstatic.net/stock-research/invest/16/20261130_invest_211559000.pdf",
     "via": "playwright",
-    "excerpt": "### 인도 증시, 대외여건 개선에 돌아온 외국인\n\n하나증권2026.11.27.조회 960\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Finvest%2F57%2F20261127_invest_459523000.pdf&documentType=research&documentId=40978)\n\n**대외여건 개선으로 인도 증시 큰 폭 반등, 이제는 펀더멘털 중요성도 높아진 시점**\n\n11월 들어 인도 증시는 외국인 투자자의 대규모 순매수에 힘입어 가파른 상승세를 나타내고 있다. 외국인은 16거래일 연속 순매수를 기록했으며, 25일 기준 11월에만 약 151억 달러의 자금이 유입됐다. 이는 1~10월 누적 순매도액(314억 달러)의 절반에 가까운 규모다. FY2027년 2/4분기 주요 기업들의 견조한 실적도 긍정적으로 작용했으나, 이번 반등의 주된 동력은 그간 인도 증시의 부진을 야기했던 대외여건의 개선인 것으로 판단된다.\n\n우선, 국제유가가 큰 폭으로 하락하면서 인도 경제의 부담이 완화됐다. 국제유가 상승은 원유 수입량의 큰 변화 없이도 수입액을 증가시키며 무역수지 악화와 루피화 약세 압력 확대로 이어졌다. 또한 물가 상승 압력을 높이고 기업의 비용 부담을 가중시키는 등 경제 전반에 부정적인 영향을 미쳤다. 그러나 미국·이란 간 긴장 완화와 원유 공급 정상화에 대한 기대감으로 국제유가가 급락하면서 인도 경제의 하방 위험이 축소됐고, 투자심리에 우호적인 여건이 조성됐다. 글로벌 투자자들의 투자처 다변화 움직임도 중요하게 작용했다. 올해 인도 증시는 AI·반도체 관련주 중심의 글로벌 증시 상승 흐름에서 상대적으로 소외돼 왔다. 그러나 최근 대규모 AI 투자의 수익성에 대한 회의론이 확산되면서, 관련 산업에 대한 익스포저가 낮은 인도가 오히려 대안 투자처로 주목받기 시작했다.\n\n한편, 대외여건 개선이 외국인 투자자들의 관심을 다시 인도로 돌리는 계기가 됐다면, 향후 증시 상승세의 지속 여부를 판단하는 데 있어서는 펀더멘털의 중요성이 한층 높아질 전망이다. 특히 인도 증시가 여전히 주요 신흥국 대비 높은 밸류에이션 프리미엄을 형성하고 있는 만큼, 이를 정당화할 수 있는 경제 성장세와 기업이익 개선이 뒷받침될 필요가 있다. 현재 인도 경제는 견조하지만, 향후 성장 경로에 대한 불확실성은 높아진 상황이다. 10월 CPI 상승률이 RBI의 물가안정목표 범위 상단인 6%를 넘어서면서 12월 기준금리 추가 인상 가능성이 높아졌으며, 이에 따른 내수 둔화 우려도 제기되고 있다. 국제유가 하락으로 인플레이션 압력이 일부 완화될 것으로 기대되나, 식품물가 상승세가 지속되고 있어 물가 안정 여부를 낙관하기는 어려운 상황이다. 이에 차주 예정된 FY2027년 2/4분기 GDP 성장률 발표와 RBI 통화정책회의는 인도 경제의 성장 모멘텀과 긴축 강도를 가늠하는 중요한 이벤트가 될 전망이다.\n\n결론적으로, 최근 대외 악재 완화에 힘입어 인도 증시의 투자 매력이 회복되고 있다. 누적된 외국인 자금 이탈 규모를 감안하면 수급 측면에서 추가 상승 여력도 상당한 것으로 판단된다. 다만, 그간 대외 불확실성에 가려져 있던 펀더멘털의 중요성이 다시금 높아진 가운데, 견조한 성장 모멘텀이 지속될 수 있을지는 좀 더 지켜볼 필요가 있다. 이에 인도 증시에 대한 긍정적인 시각을 유지하되, 주요 경제지표와 통화정책 방향, 기업이익 전망치 추이 등을 점검하며 점진적으로 비중을 확대하는 전략이 유효할 것으로 판단한다.\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Finvest%2F57%2F20261127_invest_459523000.pdf&documentType=research&documentId=40978)\n\n## 투자전략 리서치\n\n- [**인도 증시, 대외여건 개선에 돌아온 외국인**하나증권2026.11.27.조회 960](https://m.stock.naver.com/investment/research/invest/40978)\n\n- [**[주간 파생시황] 2026년 11월 23일~26일**한화투자증권2026.11.27.조회 750](https://m.stock.naver.com/investment/research/invest/40977)\n\n- [**[QWER] 11월 4주차 - 사이클 하락기 대응 스크리닝**유안타증권2026.11.27.조회 841](https://m.stock.naver.com/investment/research/invest/40976)\n\n- [**THE GLOBAL 주간 증시 전략**대신증권2026.11.27.조회 952](https://m.stock.naver.com/investment/research/invest/40975)\n\n- [**과잉생산 관세, 간판만 바뀐 15%. 남아있는 변수에 대한 판단**대신증권2026.11.27.조회 751](https://m.stock.naver.com/investment/research/invest/40973)\n\n## 많이 본 뉴스\n\n- [**30%나 떨어졌는데, 외국인들 몰려와 ‘줍줍’…케이뱅크 MSCI 편입, 반등할까** MSCI 발표 후 외국인 54억 순매수 주가 1.36%↑…편입 5종목 중 최소 “공모가 회복, 수익성 개선이 관건” 모건스탠리캐피털인터내셔널(MSCI) 한국 스몰캡 지수 편입을 앞둔 케이뱅크에 최근 외국인 매수세가 몰리고 있다. 공모가를 30%대 밑도는 상황에서 MSCI 편입이라는 새 수급 변수가 생긴 만큼 추종 자금의 매입이 주식 수급에 얼마나 힘을... 매일경제2026.11.29.](https://n.news.naver.com/article/009/0005770505)\n\n- [**'지금 담아야 돈 번다' 기관 싹쓸이…개미는 미련 없이 던졌다 [한경우의 돈 되는 데이터]** 지난주(23~27일) 널뛰기 장세 속에서 기관이 로봇·바이오주를 집중적으로 사들인 것으로 나타났다. 반면 개인은 로봇·바이오주가 강세를 보이자 내다 팔았다. 외국인은 화장품주를 매도한 것으로 집계됐다. 29일 한국거래소에 따르면 지난주 유가증권시장에서 기관 적극적인 매수에 나선 덕에 코스피가 급등락 끝에 주간 단위로는 상승했다. 코스피는 지난주 0.9... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359621)\n\n- [**금값 35% 폭락했는데…심상찮은 전망 또 나왔다** 올해 사상 최고치를 경신한 뒤 고점 대비 35%가량 급락한 국제 금 가격이 내년 장기 상승 사이클에 재진입할 것이라는 증권가 전망이 나왔다. 29일 금융정보업체 에프앤가이드에 따르면 황병진 NH투자증권 연구원은 '깊어진 낙폭에도 장기 금 가격 강세론 유효' 보고서에서 2027년 금 가격 예상 범위를 온스당 3500~5000달러로 제시하고 투자 의견 '... 한국경제TV2026.11.29.](https://n.news.naver.com/article/215/0001274304)\n\n- [**\"이자 내고 생활비 빼면 51만원 남아\"…月600 버는 부부 '한숨'** 세전 월소득이 600만원대인 맞벌이 부부가 주택담보대출 원리금과 생활비를 내고 나면 현금으로 저축할 수 있는 돈은 51만원에 그친다는 사례가 소개됐다. 김경필 머니트레이닝랩 대표는 대출 한도보다 실제 생활을 유지하면서 감당할 수 있는 상환액을 먼저 따져야 한다고 강조했다. 김 대표는 지난 28일 유튜브 채널 '부티플-부의 배수를 높여라'에 공개된 '... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359636)\n\n- [**\"돈 없으면 힘들 텐데\" 대형 기획사 틈에서 일어난 기적… 투자자 마음까지 훔쳤다[최애에 베팅]①** 편집자주“당신의 '최애(最愛)'는 누구인가요?” 중소돌 리센느·트리플에스부터 걸밴드 QWER, 버추얼 아이돌 플레이브까지, 팬들의 선택이 다양해지면서 K팝 시장에도 새로운 기회가 열리고 있다. 그간 시장이 주목하지 못한 수요를 간파한 제작사와 그 가능성에 투자한 벤처캐피털(VC)은 이 변화의 또 다른 주인공이다. 아시아경제는 5편에 걸쳐 투자 결정부터... 아시아경제2026.11.29.](https://n.news.naver.com/article/277/0005849265)"
+    "excerpt": "### [주황전략] 증안펀드보다 반가운 것, 돌아오기 시작한 컨센서스 신뢰\n\n한화투자증권2026.11.30.조회 588\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Finvest%2F16%2F20261130_invest_211559000.pdf&documentType=research&documentId=41004)\n\n금일(11/27) 코스피는 4.3% 오른 4,910pt, 코스닥은 8.1% 급등. 미국 휴장으로 외부 재료가 없었음에도 외국인이 1조원 넘게 순매수로 돌아서며 11/25 급락분의 상당 부분을 이틀 만에 만회. 상승 종목이 하락 종목의 7배를 웃돌 만큼 반등은 시장 전반으로 확산\n\n시장의 기대는 증안펀드에 쏠리는 중. 11/22 F4 회의에서 즉시 가동 준비에 착수했으나 실제 매입은 아직. 어제 장 마감 직후 29일 투자관리위원회, 30일 시장안정 긴급점검회의 일정이 알려지며 오늘 장에 처음 반영됐고, 산업은행도 출자 기관의 추가 출자 여력을 점검 중. 기존 약정이 코스피 시가총액의 0.3%로 2020년 당시 대비 1/3 강도에 지나지 않아 증액 논의도 부각. 증안 펀드는 바닥의 재료일 뿐, 반등의 지속성을 정하는 변수는 아니라는 판단\n\n지금 더 중요한 것은 컨센서스 신뢰도의 회복. 변동성을 키운 아젠다는 많았지만 공포의 강도는 2020년 코로나·2022년 바닥에 못 미침. 그럼에도 12MF P/B가 인정하는 ROE가 약 9%로 컨센서스(27%대)의 3분의 1까지 밀린 것은, 공포보다 컨센서스 자체를 믿지 못한 영향이 컸다는 방증. 실제로 코스피 12MF 매출액 추정치의 상·하단 격차는 올해 2018년 이후 최대로 벌어졌음. 다만, 그 격차가 빠르게 좁혀지는 중. 특히 컨센서스 하단과 평균의 차이(하방 괴리율)는 40%대 고점에서 10% 안팎으로 축소. 남은 격차는 눈높이를 올리는 상방 쪽(그림1~3). 컨센서스를 다시 믿기 시작하면, 다음은 가격이 이익을 따라갈 차례\n\n바닥은 지났다는 판단 유지. 남은 변수는 엔비디아 분기보고서 제출 기한(12/4)과 12월 초 의회 증언. 단기 급반등에 따른 변동성은 남아 있으나 조정은 비중 확대 기회로, SK하이닉스에서 삼성전자 순으로 반도체 중심 매수 대응 유지\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Finvest%2F16%2F20261130_invest_211559000.pdf&documentType=research&documentId=41004)\n\n## 투자전략 리서치\n\n- [**[펀드 플로우 Weekly] 주식형 액티브 순유출 - 패시브 순유입, 채권형 펀드 순유출 지속**유안타증권2026.11.30.조회 451](https://m.stock.naver.com/investment/research/invest/41006)\n\n- [**Quant Playbook 12월호 - 상처를 치료해 줄 사람 어디 없나**유안타증권2026.11.30.조회 516](https://m.stock.naver.com/investment/research/invest/41005)\n\n- [**[주황전략] 증안펀드보다 반가운 것, 돌아오기 시작한 컨센서스 신뢰**한화투자증권2026.11.30.조회 588](https://m.stock.naver.com/investment/research/invest/41004)\n\n- [**대외 악재 진정과 증안펀드 기대, KOSPI·KOSDAQ 되돌림 장세**대신증권2026.11.30.조회 1,690](https://m.stock.naver.com/investment/research/invest/41003)\n\n- [**조정의 끝자락! 젠슨 황, FOMC, 마이크론을 넘어 정상화로... 27년 KOSPI Band 4,300 ~ 7,500p로 하향, 상고하저 유지**대신증권2026.11.30.조회 509](https://m.stock.naver.com/investment/research/invest/41002)\n\n## 많이 본 뉴스\n\n- [**‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]** 삼성전자의 휴머노이드 공개를 앞두고 로봇주가 강세를 보이고 있다. 내년 1월 CES 2027에서 삼성전자가 자체 개발한 휴머노이드를 처음 선보일 것으로 알려지면서다. 완성 로봇 기업에 집중됐던 관심도 힌지와 로봇 핸드, 액추에이터 등 핵심 부품 분야로 확산하는 모습이다. 30일 한국거래소에 따르면 레인보우로보틱스의 시가총액은 10조3013억원(27일 ... 헤럴드경제2026.11.30.](https://n.news.naver.com/article/016/0002730594)\n\n- [**\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니** 증안펀드 가동 기대감과 미국발 AI(인공지능) 투자심리 회복 영향으로 코스피가 6% 넘게 상승 마감했다. 특히 장 마감 3분 전 외국인 순매수가 조단위로 크게 확대되면서 코스피 지수가 순식간에 5100대에서 5200대로 급등했다. 코스피가 5200대를 회복한 것은 8거래일 만이다. 30일 코스피는 전 거래일 대비 305.49포인트(6.21%) 오른 5... 머니투데이2026.11.30.](https://n.news.naver.com/article/008/0005448448)\n\n- [**코스피 3조 가까이 쓸어담았다…외국인 매수 집중된 종목은** 코스피가 증권시장안정펀드(증안펀드) 가동 기대감과 인공지능(AI) 관련 투자심리 회복에 힘입어 6% 넘게 급등했다. 외국인이 3조원에 육박하는 순매수에 나서며 지수 상승을 견인했다. 삼성전자와 SK하이닉스도 각각 7%, 11% 넘게 올랐다. 30일 코스피는 전 거래일보다 305.49포인트(6.21%) 오른 5221.17에 거래를 마쳤다. 4거래일 만에... 중앙일보2026.11.30.](https://n.news.naver.com/article/025/0003569034)\n\n- [**엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망** 한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다. “SK하이닉스는 강화학습(RL) 시대의 엔비디아로 불리게 될 기업이며 우리의 최대 투자 종목이다.” 오픈AI 연구원 출신 레오폴트 아셴브레너가 이끄는 ... 한국경제2026.11.30.](https://n.news.naver.com/article/015/0005360116)\n\n- [**모건스탠리, 내년 말 코스피 목표치 9000에서 7000으로 낮췄다 [이런국장 저런주식]** 글로벌 투자은행(IB) 모건스탠리가 내년 말 코스피 목표치를 기존 9000에서 7000으로 낮춰 잡았다. 대외 불확실성으로 단기 변동성 장세가 불가피하지만 역대 최저 수준의 밸류에이션 매력과 증권시장안정펀드(증안펀드) 등 정부 정책 지원에 힘입어 단계적인 회복세를 밟을 것이라는 진단이다. 30일 금융투자업계에 따르면 모건스탠리는 전날 발간한 ‘2027... 서울경제2026.11.30.](https://n.news.naver.com/article/011/0004687829)"
    },
    {
     "category": "invest",
     "sector": "",
-    "title": "[주간 파생시황] 2026년 11월 23일~26일",
-    "url": "https://m.stock.naver.com/investment/research/invest/40977",
-    "pdf": "https://stock.pstatic.net/stock-research/invest/16/20261127_invest_539069000.pdf",
+    "title": "대외 악재 진정과 증안펀드 기대, KOSPI·KOSDAQ 되돌림 장세",
+    "url": "https://m.stock.naver.com/investment/research/invest/41003",
+    "pdf": "https://stock.pstatic.net/stock-research/invest/15/20261130_invest_41522000.pdf",
     "via": "playwright",
-    "excerpt": "### [주간 파생시황] 2026년 11월 23일~26일\n\n한화투자증권2026.11.27.조회 750\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Finvest%2F16%2F20261127_invest_539069000.pdf&documentType=research&documentId=40977)\n\n**이번 주 시황 요약**\n\n이번 주 KOSPI200 최근월물은 미국 AI 투자 수익성 논란과 엔비디아 주가 변동성 확대, 미국 행정부의 과잉생산 관세 예고, 한국은행 기준금리 인상(3.00%→3.25%) 등 악재가 겹치며 지난주 말 대비 3.45% 하락한 726.75pt 기록. 월요일에는 지난주 말 뉴욕증시 급락 충격에 726.65pt로 밀려난 뒤 화요일 저가 매수세 유입으로 778.10pt까지 반등했으나, 수요일 반도체주 투매 속에 724.75pt로 상승분을 전량 반납. 목요일도 금통위 금리 인상 부담에 추가 반등 폭 제한\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Finvest%2F16%2F20261127_invest_539069000.pdf&documentType=research&documentId=40977)\n\n## 투자전략 리서치\n\n- [**인도 증시, 대외여건 개선에 돌아온 외국인**하나증권2026.11.27.조회 961](https://m.stock.naver.com/investment/research/invest/40978)\n\n- [**[주간 파생시황] 2026년 11월 23일~26일**한화투자증권2026.11.27.조회 750](https://m.stock.naver.com/investment/research/invest/40977)\n\n- [**[QWER] 11월 4주차 - 사이클 하락기 대응 스크리닝**유안타증권2026.11.27.조회 841](https://m.stock.naver.com/investment/research/invest/40976)\n\n- [**THE GLOBAL 주간 증시 전략**대신증권2026.11.27.조회 952](https://m.stock.naver.com/investment/research/invest/40975)\n\n- [**과잉생산 관세, 간판만 바뀐 15%. 남아있는 변수에 대한 판단**대신증권2026.11.27.조회 751](https://m.stock.naver.com/investment/research/invest/40973)\n\n## 많이 본 뉴스\n\n- [**30%나 떨어졌는데, 외국인들 몰려와 ‘줍줍’…케이뱅크 MSCI 편입, 반등할까** MSCI 발표 후 외국인 54억 순매수 주가 1.36%↑…편입 5종목 중 최소 “공모가 회복, 수익성 개선이 관건” 모건스탠리캐피털인터내셔널(MSCI) 한국 스몰캡 지수 편입을 앞둔 케이뱅크에 최근 외국인 매수세가 몰리고 있다. 공모가를 30%대 밑도는 상황에서 MSCI 편입이라는 새 수급 변수가 생긴 만큼 추종 자금의 매입이 주식 수급에 얼마나 힘을... 매일경제2026.11.29.](https://n.news.naver.com/article/009/0005770505)\n\n- [**'지금 담아야 돈 번다' 기관 싹쓸이…개미는 미련 없이 던졌다 [한경우의 돈 되는 데이터]** 지난주(23~27일) 널뛰기 장세 속에서 기관이 로봇·바이오주를 집중적으로 사들인 것으로 나타났다. 반면 개인은 로봇·바이오주가 강세를 보이자 내다 팔았다. 외국인은 화장품주를 매도한 것으로 집계됐다. 29일 한국거래소에 따르면 지난주 유가증권시장에서 기관 적극적인 매수에 나선 덕에 코스피가 급등락 끝에 주간 단위로는 상승했다. 코스피는 지난주 0.9... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359621)\n\n- [**금값 35% 폭락했는데…심상찮은 전망 또 나왔다** 올해 사상 최고치를 경신한 뒤 고점 대비 35%가량 급락한 국제 금 가격이 내년 장기 상승 사이클에 재진입할 것이라는 증권가 전망이 나왔다. 29일 금융정보업체 에프앤가이드에 따르면 황병진 NH투자증권 연구원은 '깊어진 낙폭에도 장기 금 가격 강세론 유효' 보고서에서 2027년 금 가격 예상 범위를 온스당 3500~5000달러로 제시하고 투자 의견 '... 한국경제TV2026.11.29.](https://n.news.naver.com/article/215/0001274304)\n\n- [**\"이자 내고 생활비 빼면 51만원 남아\"…月600 버는 부부 '한숨'** 세전 월소득이 600만원대인 맞벌이 부부가 주택담보대출 원리금과 생활비를 내고 나면 현금으로 저축할 수 있는 돈은 51만원에 그친다는 사례가 소개됐다. 김경필 머니트레이닝랩 대표는 대출 한도보다 실제 생활을 유지하면서 감당할 수 있는 상환액을 먼저 따져야 한다고 강조했다. 김 대표는 지난 28일 유튜브 채널 '부티플-부의 배수를 높여라'에 공개된 '... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359636)\n\n- [**\"돈 없으면 힘들 텐데\" 대형 기획사 틈에서 일어난 기적… 투자자 마음까지 훔쳤다[최애에 베팅]①** 편집자주“당신의 '최애(最愛)'는 누구인가요?” 중소돌 리센느·트리플에스부터 걸밴드 QWER, 버추얼 아이돌 플레이브까지, 팬들의 선택이 다양해지면서 K팝 시장에도 새로운 기회가 열리고 있다. 그간 시장이 주목하지 못한 수요를 간파한 제작사와 그 가능성에 투자한 벤처캐피털(VC)은 이 변화의 또 다른 주인공이다. 아시아경제는 5편에 걸쳐 투자 결정부터... 아시아경제2026.11.29.](https://n.news.naver.com/article/277/0005849265)"
-   },
-   {
-    "category": "industry",
-    "sector": "전기전자",
-    "title": "선별적 접근, 진짜를 골라낼 시간",
-    "url": "https://m.stock.naver.com/investment/research/industry/47249",
-    "pdf": "https://stock.pstatic.net/stock-research/industry/-/20261127_industry_243324000.pdf",
-    "via": "playwright",
-    "excerpt": "전기전자\n\n### 선별적 접근, 진짜를 골라낼 시간\n\n키움증권2026.11.27.조회 1,642\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Findustry%2F-%2F20261127_industry_243324000.pdf&documentType=research&documentId=47249)\n\n**▶ ’27년 세트 전반적인 출하량 추가 감소 예상. 폴더블 스마트폰만 성장 전망**\n\n- 스마트폰: ASP 추가 인상, 중저가 스마트폰 수요 감소, Reuse 시장 확대에 따른 출하량 추가 감소 예상\n\n- 폴더블 스마트폰: 삼성 신규 모델 추가, 아이폰 듀오 출하 본격화로 출하량 증가 예상\n\n- PC/노트북: ASP 추가 인상, 메모리 뿐 아니라 CPU 및 GPU 가격 상승세, 선제구매 수요로 추가 감소 예상\n\n- TV: 스포츠이벤트 종료 및 선제구매 수요로 추가 감소 예상\n\n- 태블릿: 판가 인상, 고객들의 소비 둔화로 인한 수요 감소 예상\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Findustry%2F-%2F20261127_industry_243324000.pdf&documentType=research&documentId=47249)\n\n## 산업분석 리서치\n\n- [유통**4분기 매출 전망 하향 조정 불가피**키움증권2026.11.27.조회 1,365](https://m.stock.naver.com/investment/research/industry/47251)\n\n- [게임**[IBKS Daily] 인터넷/게임**IBK투자증권2026.11.27.조회 5,500](https://m.stock.naver.com/investment/research/industry/47250)\n\n- [전기전자**선별적 접근, 진짜를 골라낼 시간**키움증권2026.11.27.조회 1,642](https://m.stock.naver.com/investment/research/industry/47249)\n\n- [보험**배당지원금 신청하세요**키움증권2026.11.27.조회 1,375](https://m.stock.naver.com/investment/research/industry/47248)\n\n- [유통**[유통업체 매출 동향] 10월: 시점 차이일까?**IBK투자증권2026.11.27.조회 5,613](https://m.stock.naver.com/investment/research/industry/47247)\n\n## 많이 본 뉴스\n\n- [**30%나 떨어졌는데, 외국인들 몰려와 ‘줍줍’…케이뱅크 MSCI 편입, 반등할까** MSCI 발표 후 외국인 54억 순매수 주가 1.36%↑…편입 5종목 중 최소 “공모가 회복, 수익성 개선이 관건” 모건스탠리캐피털인터내셔널(MSCI) 한국 스몰캡 지수 편입을 앞둔 케이뱅크에 최근 외국인 매수세가 몰리고 있다. 공모가를 30%대 밑도는 상황에서 MSCI 편입이라는 새 수급 변수가 생긴 만큼 추종 자금의 매입이 주식 수급에 얼마나 힘을... 매일경제2026.11.29.](https://n.news.naver.com/article/009/0005770505)\n\n- [**'지금 담아야 돈 번다' 기관 싹쓸이…개미는 미련 없이 던졌다 [한경우의 돈 되는 데이터]** 지난주(23~27일) 널뛰기 장세 속에서 기관이 로봇·바이오주를 집중적으로 사들인 것으로 나타났다. 반면 개인은 로봇·바이오주가 강세를 보이자 내다 팔았다. 외국인은 화장품주를 매도한 것으로 집계됐다. 29일 한국거래소에 따르면 지난주 유가증권시장에서 기관 적극적인 매수에 나선 덕에 코스피가 급등락 끝에 주간 단위로는 상승했다. 코스피는 지난주 0.9... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359621)\n\n- [**금값 35% 폭락했는데…심상찮은 전망 또 나왔다** 올해 사상 최고치를 경신한 뒤 고점 대비 35%가량 급락한 국제 금 가격이 내년 장기 상승 사이클에 재진입할 것이라는 증권가 전망이 나왔다. 29일 금융정보업체 에프앤가이드에 따르면 황병진 NH투자증권 연구원은 '깊어진 낙폭에도 장기 금 가격 강세론 유효' 보고서에서 2027년 금 가격 예상 범위를 온스당 3500~5000달러로 제시하고 투자 의견 '... 한국경제TV2026.11.29.](https://n.news.naver.com/article/215/0001274304)\n\n- [**\"이자 내고 생활비 빼면 51만원 남아\"…月600 버는 부부 '한숨'** 세전 월소득이 600만원대인 맞벌이 부부가 주택담보대출 원리금과 생활비를 내고 나면 현금으로 저축할 수 있는 돈은 51만원에 그친다는 사례가 소개됐다. 김경필 머니트레이닝랩 대표는 대출 한도보다 실제 생활을 유지하면서 감당할 수 있는 상환액을 먼저 따져야 한다고 강조했다. 김 대표는 지난 28일 유튜브 채널 '부티플-부의 배수를 높여라'에 공개된 '... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359636)\n\n- [**\"돈 없으면 힘들 텐데\" 대형 기획사 틈에서 일어난 기적… 투자자 마음까지 훔쳤다[최애에 베팅]①** 편집자주“당신의 '최애(最愛)'는 누구인가요?” 중소돌 리센느·트리플에스부터 걸밴드 QWER, 버추얼 아이돌 플레이브까지, 팬들의 선택이 다양해지면서 K팝 시장에도 새로운 기회가 열리고 있다. 그간 시장이 주목하지 못한 수요를 간파한 제작사와 그 가능성에 투자한 벤처캐피털(VC)은 이 변화의 또 다른 주인공이다. 아시아경제는 5편에 걸쳐 투자 결정부터... 아시아경제2026.11.29.](https://n.news.naver.com/article/277/0005849265)"
+    "excerpt": "### 대외 악재 진정과 증안펀드 기대, KOSPI·KOSDAQ 되돌림 장세\n\n대신증권2026.11.30.조회 1,690\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Finvest%2F15%2F20261130_invest_41522000.pdf&documentType=research&documentId=41003)\n\n**[Key Point] AI 악재 진정 속 과매도 되돌림, 증안펀드 기대감까지 가세**\n\n- 국내 증시는 외국인 순매수 속 미국 지수선물 강세와 증안펀드 가동 기대감이 맞물리며 상승폭 확대. KOSPI는 4,900선을 회복했고, KOSDAQ은 매수 사이드카가 발동되며 700선 돌파\n\n- 미국 지수선물은 AI 관련 악재 진정과 과매도 되돌림에 강세 전개. 중국 메모리 반도체 업체의 HBM 기술 추격에 대한 우려가 과도하다는 인식과 함께 엔비디아와 키옥시아가 SSD를 활용해 GPU 메모리 용량을 페타바이트급으로 확장하는 기술을 시연하며 반도체 투자심리 개선\n\n- 최근 미국 증시 급락에 따른 과매도 인식도 반등 요인으로 작용. 나스닥100은 25일 장중 고점 대비 하락률이 20%에 근접했던 상황. 추수감사절 휴장으로 유동성이 제한된 가운데 숏커버링이 유입되며 미국 지수선물의 상승폭이 확대된 것으로 판단\n\n- 금융당국의 증안펀드 가동 및 증액 기대감도 증시 상방 압력으로 작용. 기존 10조 7,600억원 규모의 증안펀드를 20조원 이상으로 확대하는 방안을 검토 중이라는 소식. 29일 증안펀드 출자기관 투자관리위원회에 이어 30일 금융위원장 주재 시장안정 긴급 점검회의 개최 예정. 실제 가동 시점과 증액 규모는 미확정이나, 위축됐던 투자심리 개선에 기여했다는 점에서 긍정적\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Finvest%2F15%2F20261130_invest_41522000.pdf&documentType=research&documentId=41003)\n\n## 투자전략 리서치\n\n- [**Quant Playbook 12월호 - 상처를 치료해 줄 사람 어디 없나**유안타증권2026.11.30.조회 516](https://m.stock.naver.com/investment/research/invest/41005)\n\n- [**[주황전략] 증안펀드보다 반가운 것, 돌아오기 시작한 컨센서스 신뢰**한화투자증권2026.11.30.조회 589](https://m.stock.naver.com/investment/research/invest/41004)\n\n- [**대외 악재 진정과 증안펀드 기대, KOSPI·KOSDAQ 되돌림 장세**대신증권2026.11.30.조회 1,690](https://m.stock.naver.com/investment/research/invest/41003)\n\n- [**조정의 끝자락! 젠슨 황, FOMC, 마이크론을 넘어 정상화로... 27년 KOSPI Band 4,300 ~ 7,500p로 하향, 상고하저 유지**대신증권2026.11.30.조회 509](https://m.stock.naver.com/investment/research/invest/41002)\n\n- [**대외 악재 진정과 증안펀드 기대, KOSPI·KOSDAQ 되돌림 장세**대신증권2026.11.30.조회 370](https://m.stock.naver.com/investment/research/invest/41001)\n\n## 많이 본 뉴스\n\n- [**‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]** 삼성전자의 휴머노이드 공개를 앞두고 로봇주가 강세를 보이고 있다. 내년 1월 CES 2027에서 삼성전자가 자체 개발한 휴머노이드를 처음 선보일 것으로 알려지면서다. 완성 로봇 기업에 집중됐던 관심도 힌지와 로봇 핸드, 액추에이터 등 핵심 부품 분야로 확산하는 모습이다. 30일 한국거래소에 따르면 레인보우로보틱스의 시가총액은 10조3013억원(27일 ... 헤럴드경제2026.11.30.](https://n.news.naver.com/article/016/0002730594)\n\n- [**\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니** 증안펀드 가동 기대감과 미국발 AI(인공지능) 투자심리 회복 영향으로 코스피가 6% 넘게 상승 마감했다. 특히 장 마감 3분 전 외국인 순매수가 조단위로 크게 확대되면서 코스피 지수가 순식간에 5100대에서 5200대로 급등했다. 코스피가 5200대를 회복한 것은 8거래일 만이다. 30일 코스피는 전 거래일 대비 305.49포인트(6.21%) 오른 5... 머니투데이2026.11.30.](https://n.news.naver.com/article/008/0005448448)\n\n- [**코스피 3조 가까이 쓸어담았다…외국인 매수 집중된 종목은** 코스피가 증권시장안정펀드(증안펀드) 가동 기대감과 인공지능(AI) 관련 투자심리 회복에 힘입어 6% 넘게 급등했다. 외국인이 3조원에 육박하는 순매수에 나서며 지수 상승을 견인했다. 삼성전자와 SK하이닉스도 각각 7%, 11% 넘게 올랐다. 30일 코스피는 전 거래일보다 305.49포인트(6.21%) 오른 5221.17에 거래를 마쳤다. 4거래일 만에... 중앙일보2026.11.30.](https://n.news.naver.com/article/025/0003569034)\n\n- [**엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망** 한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다. “SK하이닉스는 강화학습(RL) 시대의 엔비디아로 불리게 될 기업이며 우리의 최대 투자 종목이다.” 오픈AI 연구원 출신 레오폴트 아셴브레너가 이끄는 ... 한국경제2026.11.30.](https://n.news.naver.com/article/015/0005360116)\n\n- [**모건스탠리, 내년 말 코스피 목표치 9000에서 7000으로 낮췄다 [이런국장 저런주식]** 글로벌 투자은행(IB) 모건스탠리가 내년 말 코스피 목표치를 기존 9000에서 7000으로 낮춰 잡았다. 대외 불확실성으로 단기 변동성 장세가 불가피하지만 역대 최저 수준의 밸류에이션 매력과 증권시장안정펀드(증안펀드) 등 정부 정책 지원에 힘입어 단계적인 회복세를 밟을 것이라는 진단이다. 30일 금융투자업계에 따르면 모건스탠리는 전날 발간한 ‘2027... 서울경제2026.11.30.](https://n.news.naver.com/article/011/0004687829)"
    },
    {
     "category": "industry",
     "sector": "반도체",
-    "title": "중국 리스크 소화 기간",
-    "url": "https://m.stock.naver.com/investment/research/industry/47238",
-    "pdf": "https://stock.pstatic.net/stock-research/industry/63/20261126_industry_142125000.pdf",
+    "title": "악재를 적극 반영한 주가",
+    "url": "https://m.stock.naver.com/investment/research/industry/47304",
+    "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261130_industry_51012000.pdf",
     "via": "playwright",
-    "excerpt": "반도체\n\n### 중국 리스크 소화 기간\n\n유진투자증권2026.11.26.조회 7,609\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Findustry%2F63%2F20261126_industry_142125000.pdf&documentType=research&documentId=47238)\n\n\" 젠슨 황 스캔들, 더 강력한 대중국 컴퓨팅 수출 통제 가능성: 사생활 논란과 국가안보 우려로 사임했던 젠슨 황이 NVIDIA CEO로 복귀하면서 경영 공백 관련 불확실성은 완화되었으나, 미 의회에서는 이번 사안을 계기로 중국의 AI 연산 자원 확보를 제한하는 입법에 속도를 내야 한다는 목소리가 커졌다. 대중국 수출 통제 확대가 글로벌 컴퓨팅 수요에 어느 정도 영향을 미칠지 불분명하다는 점은 반도체 업종 주가에 지속적인 부담이 될 전망이다.\n\n\" 중국 메모리 수요 둔화: 채널 체크 결과, 일부 중화권 하이퍼스케일러가 메모리 주문을 줄이면서 북미 고객과의 온도 차이가 뚜렷해지고 있다. 중국 메모리 수요가 약해진 배경으로는 ① GPU·HBM 공급 부족, ② 북미 대비 낮은 데이터센터 투자수익률, ③ 제한적인 투자 여력, ④ CXMT의 서버용 DRAM 공급 확대, ⑤ 중화권 안드로이드 스마트폰 판매 부진 등을 꼽을 수 있다. 이 중 주목할 변수는 GPU·HBM 조달 여건이다. 공급망 병목으로 서버 구축이 지연됨에 따라 메모리 주문 역시 밀리는 상황이다.\n\n\" 미국의 수출 통제, 해외 AI 클러스터 원격 접근까지 확대: 미국은 중국 컴퓨팅 확보 능력을 억제하기 위한 광범위한 수출 통제 법안을 준비하고 있다. 미 싱크탱크 IFP는 중국 기업이 이용할 수 있는 AI 연산능력이 H100 환산 기준 2026년 말 460만 개에서 2027년 말 880만 개로 늘어날 것으로 추정한다. 증가분인 약 420만 개를 확보 경로별로 보면 해외 클러스터 원격 이용이 43%로 가장 큰 비중을 차지하고, 국내 생산 칩(31%), 밀수 칩(14%), 합법 수입 칩(12%)이 뒤를 잇는다. 최근 미 상무부 산업안보국(BIS)은 해외 데이터센터를 통한 첨단 반도체 원격 접근을 제한하는 규정을 발표했다. 미 의회에서는 원격 접근을 수출통제 대상으로 명시하는 ‘Remote Access Security Act(RASA)’가 하원을 통과해 상원에 계류 중이다. 그 외 칩 수출 허가 절차를 강화하는 ‘AI OVERWATCH Act’, 칩 밀수 통제를 강화하는 ‘Chip Security Act’, 반도체 장비 수출통제를 강화하는 ‘MATCH Act’도 2027회계연도 국방수권법(NDAA) 최종안에 반영되기 위한 협상 예정이다. 법안들의 최종 포함 여부는 12월에 결정될 전망이다.\n\n\" 리스크 소화 기간: 북미 클라우드 업체들은 여전히 연산 자원 부족을 겪고 있다. 중국이 2027년 직간접적으로 추가 확보할 연산 자원은 AI 가속기 수량 기준으로, 같은 해 글로벌 출하량 대비 미미한 수준으로 추정된다. 따라서 중국향 공급이 제한되더라도, 북미 고객사가 해당 물량의 상당 부분을 흡수할 수 있다고 판단한다. 여기에 더해 증류 관련 규제도 강화되며, 미·중간 AI 리더십 격차가 확대될 전망이다. 다만 정확한 중국의 수요 감소 폭과 북미 고객사의 물량 흡수 속도는 아직 가늠하기 어렵다. 중국 노출도가 높은 네오클라우드 업체의 사업 불확실성과 미·중 무역 분쟁 확대 우려는 당분간 반도체 업종 주가에 부담으로 작용할 전망이다. 시장이 이러한 리스크를 소화하고 북미 고객사의 물량 흡수가 가시화되면, 수요 공백에 대한 우려가 잦아들면서 반도체 업종 주가도 반등할 수 있을 것으로 판단한다.\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Findustry%2F63%2F20261126_industry_142125000.pdf&documentType=research&documentId=47238)\n\n## 산업분석 리서치\n\n- [기타**[ESG] 저PBR 이사회, 달랐던 것은 독립이사가 아니라 의장석**한화투자증권2026.11.26.조회 6,765](https://m.stock.naver.com/investment/research/industry/47240)\n\n- [기타**디지털 자산 Daily**유안타증권2026.11.26.조회 6,694](https://m.stock.naver.com/investment/research/industry/47239)\n\n- [반도체**중국 리스크 소화 기간**유진투자증권2026.11.26.조회 7,609](https://m.stock.naver.com/investment/research/industry/47238)\n\n- [기타**소형 로켓, 다시 오는 기회**유진투자증권2026.11.26.조회 7,257](https://m.stock.naver.com/investment/research/industry/47237)\n\n- [기타**2027년 증시 및 산업 전망**iM증권2026.11.26.조회 1,834](https://m.stock.naver.com/investment/research/industry/47236)\n\n## 많이 본 뉴스\n\n- [**30%나 떨어졌는데, 외국인들 몰려와 ‘줍줍’…케이뱅크 MSCI 편입, 반등할까** MSCI 발표 후 외국인 54억 순매수 주가 1.36%↑…편입 5종목 중 최소 “공모가 회복, 수익성 개선이 관건” 모건스탠리캐피털인터내셔널(MSCI) 한국 스몰캡 지수 편입을 앞둔 케이뱅크에 최근 외국인 매수세가 몰리고 있다. 공모가를 30%대 밑도는 상황에서 MSCI 편입이라는 새 수급 변수가 생긴 만큼 추종 자금의 매입이 주식 수급에 얼마나 힘을... 매일경제2026.11.29.](https://n.news.naver.com/article/009/0005770505)\n\n- [**'지금 담아야 돈 번다' 기관 싹쓸이…개미는 미련 없이 던졌다 [한경우의 돈 되는 데이터]** 지난주(23~27일) 널뛰기 장세 속에서 기관이 로봇·바이오주를 집중적으로 사들인 것으로 나타났다. 반면 개인은 로봇·바이오주가 강세를 보이자 내다 팔았다. 외국인은 화장품주를 매도한 것으로 집계됐다. 29일 한국거래소에 따르면 지난주 유가증권시장에서 기관 적극적인 매수에 나선 덕에 코스피가 급등락 끝에 주간 단위로는 상승했다. 코스피는 지난주 0.9... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359621)\n\n- [**금값 35% 폭락했는데…심상찮은 전망 또 나왔다** 올해 사상 최고치를 경신한 뒤 고점 대비 35%가량 급락한 국제 금 가격이 내년 장기 상승 사이클에 재진입할 것이라는 증권가 전망이 나왔다. 29일 금융정보업체 에프앤가이드에 따르면 황병진 NH투자증권 연구원은 '깊어진 낙폭에도 장기 금 가격 강세론 유효' 보고서에서 2027년 금 가격 예상 범위를 온스당 3500~5000달러로 제시하고 투자 의견 '... 한국경제TV2026.11.29.](https://n.news.naver.com/article/215/0001274304)\n\n- [**\"이자 내고 생활비 빼면 51만원 남아\"…月600 버는 부부 '한숨'** 세전 월소득이 600만원대인 맞벌이 부부가 주택담보대출 원리금과 생활비를 내고 나면 현금으로 저축할 수 있는 돈은 51만원에 그친다는 사례가 소개됐다. 김경필 머니트레이닝랩 대표는 대출 한도보다 실제 생활을 유지하면서 감당할 수 있는 상환액을 먼저 따져야 한다고 강조했다. 김 대표는 지난 28일 유튜브 채널 '부티플-부의 배수를 높여라'에 공개된 '... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359636)\n\n- [**\"돈 없으면 힘들 텐데\" 대형 기획사 틈에서 일어난 기적… 투자자 마음까지 훔쳤다[최애에 베팅]①** 편집자주“당신의 '최애(最愛)'는 누구인가요?” 중소돌 리센느·트리플에스부터 걸밴드 QWER, 버추얼 아이돌 플레이브까지, 팬들의 선택이 다양해지면서 K팝 시장에도 새로운 기회가 열리고 있다. 그간 시장이 주목하지 못한 수요를 간파한 제작사와 그 가능성에 투자한 벤처캐피털(VC)은 이 변화의 또 다른 주인공이다. 아시아경제는 5편에 걸쳐 투자 결정부터... 아시아경제2026.11.29.](https://n.news.naver.com/article/277/0005849265)"
+    "excerpt": "반도체\n\n### 악재를 적극 반영한 주가\n\n하나증권2026.11.30.조회 1,169\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Findustry%2F57%2F20261130_industry_51012000.pdf&documentType=research&documentId=47304)\n\n**데이터 포인트 및 주간 리뷰: 과락 구간에서 회복**\n\n- 일부 조사 기관에서 NAND 관련 불확실성을 부각시키고 있다. 실제로 27년 상반기 중에 가격 하락을 전망하는 케이스가 늘어나는 모양새다. 가격 민감도가 높은 NAND가 DRAM보다 수급 환경이 불확실한 것은 사실이다. 다만, 중국 업체를 제외하면 CAPA를 늘린 업체가 없기 때문에 공급 관련 리스크는 제한적이다. B2C 제품의 수요 불확실성이 상존하지만, 하나증권은 2027년 스마트폰 및 PC가 전년 대비 각각 7%, 8% 감소할 것으로 전망한 바 있다. 추가 다운사이드 폭이 7~8%p를 초과하지 않는다면, 공급 부족은 지속될 것으로 전망한다.\n\n- 코스피 지수는 0.9% 상승했다. 지난주 과락 이후에 반등을 하긴 했지만, 그 폭은 작았다. 젠슨 황의 Nvidia 복귀로 인해 주간 변동성이 두드러진 한 주였다. 삼성전자는 2.2%, SK하이닉스는 0.3% 하락하며 지수 대비 부진이 지속되었다. 금요일 장외 주가가 추가적으로 상승하긴 했지만, 정규장 기준 하락 마감했다. 글로벌 주식시장은 2028년 이후 AI 투자 관련 자금 부족에 대한 우려 및 대중국 수출 규제 강화 관련 불확실성을 주가에 반영하는 중이라 판단된다. 메모리만의 문제가 아닌 글로벌 수요에 대한 우려가 주가를 좌우하고 있다. 금요일 미국 필라델피아 반도체 지수는 4.7% 상승했다.\n\n- 코스닥 지수는 9.8% 상승하며 한 주 만에 반등에 성공했다. 코스피와 달리 지난주 과락분을 상당 부분 만회했다. 증안펀드 등의 기대감도 반영된 것으로 추정된다. 하나증권이 커버하는 업체들의 주가 역시 대부분 반등하는 모습을 보였다. 4분기 실적이 다소 부진한 브이엠은 하락 마감했고, 상대적으로 낙폭이 작았던 원익머트리얼즈의 반등폭은 미미했다. 소부장 업체들의 주가 퍼포먼스가 상대적으로 양호했지만, AI 투자 관련 불확실성에서 독립적으로 움직이긴 어려운 것이 사실이다. AI 투자가 실제로 위축될 경우에는 반도체 업체들의 투자 역시 하향 조정될 가능성이 상존하기 때문이다.\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Findustry%2F57%2F20261130_industry_51012000.pdf&documentType=research&documentId=47304)\n\n## 산업분석 리서치\n\n- [화장품**Weekly Retail-Cos.Letter: 4분기 실적 기대감 높이는 블랙프라이데이 성과**하나증권2026.11.30.조회 2,149](https://m.stock.naver.com/investment/research/industry/47306)\n\n- [에너지**미국의 다음 타겟은 OPEC이다**하나증권2026.11.30.조회 956](https://m.stock.naver.com/investment/research/industry/47305)\n\n- [반도체**악재를 적극 반영한 주가**하나증권2026.11.30.조회 1,169](https://m.stock.naver.com/investment/research/industry/47304)\n\n- [철강금속**수입 규제, 내수 호조로 미국과 유럽 철강가격 강세 지속**하나증권2026.11.30.조회 773](https://m.stock.naver.com/investment/research/industry/47303)\n\n- [은행**불확실성 불가피하지만 과도한 우려도 경계할 필요**하나증권2026.11.30.조회 785](https://m.stock.naver.com/investment/research/industry/47302)\n\n## 많이 본 뉴스\n\n- [**‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]** 삼성전자의 휴머노이드 공개를 앞두고 로봇주가 강세를 보이고 있다. 내년 1월 CES 2027에서 삼성전자가 자체 개발한 휴머노이드를 처음 선보일 것으로 알려지면서다. 완성 로봇 기업에 집중됐던 관심도 힌지와 로봇 핸드, 액추에이터 등 핵심 부품 분야로 확산하는 모습이다. 30일 한국거래소에 따르면 레인보우로보틱스의 시가총액은 10조3013억원(27일 ... 헤럴드경제2026.11.30.](https://n.news.naver.com/article/016/0002730594)\n\n- [**\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니** 증안펀드 가동 기대감과 미국발 AI(인공지능) 투자심리 회복 영향으로 코스피가 6% 넘게 상승 마감했다. 특히 장 마감 3분 전 외국인 순매수가 조단위로 크게 확대되면서 코스피 지수가 순식간에 5100대에서 5200대로 급등했다. 코스피가 5200대를 회복한 것은 8거래일 만이다. 30일 코스피는 전 거래일 대비 305.49포인트(6.21%) 오른 5... 머니투데이2026.11.30.](https://n.news.naver.com/article/008/0005448448)\n\n- [**코스피 3조 가까이 쓸어담았다…외국인 매수 집중된 종목은** 코스피가 증권시장안정펀드(증안펀드) 가동 기대감과 인공지능(AI) 관련 투자심리 회복에 힘입어 6% 넘게 급등했다. 외국인이 3조원에 육박하는 순매수에 나서며 지수 상승을 견인했다. 삼성전자와 SK하이닉스도 각각 7%, 11% 넘게 올랐다. 30일 코스피는 전 거래일보다 305.49포인트(6.21%) 오른 5221.17에 거래를 마쳤다. 4거래일 만에... 중앙일보2026.11.30.](https://n.news.naver.com/article/025/0003569034)\n\n- [**엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망** 한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다. “SK하이닉스는 강화학습(RL) 시대의 엔비디아로 불리게 될 기업이며 우리의 최대 투자 종목이다.” 오픈AI 연구원 출신 레오폴트 아셴브레너가 이끄는 ... 한국경제2026.11.30.](https://n.news.naver.com/article/015/0005360116)\n\n- [**모건스탠리, 내년 말 코스피 목표치 9000에서 7000으로 낮췄다 [이런국장 저런주식]** 글로벌 투자은행(IB) 모건스탠리가 내년 말 코스피 목표치를 기존 9000에서 7000으로 낮춰 잡았다. 대외 불확실성으로 단기 변동성 장세가 불가피하지만 역대 최저 수준의 밸류에이션 매력과 증권시장안정펀드(증안펀드) 등 정부 정책 지원에 힘입어 단계적인 회복세를 밟을 것이라는 진단이다. 30일 금융투자업계에 따르면 모건스탠리는 전날 발간한 ‘2027... 서울경제2026.11.30.](https://n.news.naver.com/article/011/0004687829)"
    },
    {
     "category": "industry",
-    "sector": "반도체",
-    "title": "반도체 소부장: 첫번째 메가팹, Y1",
-    "url": "https://m.stock.naver.com/investment/research/industry/47225",
-    "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261125_industry_668693000.pdf",
+    "sector": "IT",
+    "title": "불안의 벽을 타고 오르는 시장, FOMC가 반등의 속도를 가를 전망",
+    "url": "https://m.stock.naver.com/investment/research/industry/47295",
+    "pdf": "https://stock.pstatic.net/stock-research/industry/62/20261130_industry_806654000.pdf",
     "via": "playwright",
-    "excerpt": "반도체\n\n### 반도체 소부장: 첫번째 메가팹, Y1\n\n한화투자증권2026.11.25.조회 5,211\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Findustry%2F16%2F20261125_industry_668693000.pdf&documentType=research&documentId=47225)\n\n**Executive Summary**\n\n- Y1의 장비 발주는 이미 시작됐다. 2027년 2월 첫 번째 클린룸 개방을 앞두고 있으며 2027년 말까지 월 10만 장 규모의 CAPA 구축을 예상한다. 전공정 장비 업체들에 대한 고강도 발주가 기대된다.\n\n- Y1의 핵심은 1c DRAM이다. 글로벌 장비사 TEL이 제시한 차세대 DRAM 핵심 기술에 주목할 필요가 있다. 초임계 건조와 커패시터 고종횡비 식각 및 배치식 High-k 증착이 대표적이다. 신규 생산능력 확보와 공정 변화에 따른 신규 장비 채택 확대가 동시에 발생할 것으로 기대한다.\n\n- 기존 생산시설의 공정 전환과 달리 신규 팹 증설은 전공정 장비 전반의 발주 증가를 수반한다. Y1의 후속 클린룸 투자와 삼성전자 P5 증설까지 고려하면 국내 전공정 장비 업체들의 중장기 실적 가시성이 높아질 전망이다.\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Findustry%2F16%2F20261125_industry_668693000.pdf&documentType=research&documentId=47225)\n\n## 산업분석 리서치\n\n- [자동차**EU 하이브리드 쿼터 관련 코멘트**한화투자증권2026.11.25.조회 4,631](https://m.stock.naver.com/investment/research/industry/47227)\n\n- [기타**디지털 자산 Daily**유안타증권2026.11.25.조회 4,095](https://m.stock.naver.com/investment/research/industry/47226)\n\n- [반도체**반도체 소부장: 첫번째 메가팹, Y1**한화투자증권2026.11.25.조회 5,211](https://m.stock.naver.com/investment/research/industry/47225)\n\n- [기타**[ESG] 증안펀드가 나오면 바닥일까**한화투자증권2026.11.25.조회 4,135](https://m.stock.naver.com/investment/research/industry/47224)\n\n- [통신**통신 Weekly - 앤트로픽 지분가치 반영 필요성 부각**유안타증권2026.11.25.조회 3,984](https://m.stock.naver.com/investment/research/industry/47223)\n\n## 많이 본 뉴스\n\n- [**30%나 떨어졌는데, 외국인들 몰려와 ‘줍줍’…케이뱅크 MSCI 편입, 반등할까** MSCI 발표 후 외국인 54억 순매수 주가 1.36%↑…편입 5종목 중 최소 “공모가 회복, 수익성 개선이 관건” 모건스탠리캐피털인터내셔널(MSCI) 한국 스몰캡 지수 편입을 앞둔 케이뱅크에 최근 외국인 매수세가 몰리고 있다. 공모가를 30%대 밑도는 상황에서 MSCI 편입이라는 새 수급 변수가 생긴 만큼 추종 자금의 매입이 주식 수급에 얼마나 힘을... 매일경제2026.11.29.](https://n.news.naver.com/article/009/0005770505)\n\n- [**'지금 담아야 돈 번다' 기관 싹쓸이…개미는 미련 없이 던졌다 [한경우의 돈 되는 데이터]** 지난주(23~27일) 널뛰기 장세 속에서 기관이 로봇·바이오주를 집중적으로 사들인 것으로 나타났다. 반면 개인은 로봇·바이오주가 강세를 보이자 내다 팔았다. 외국인은 화장품주를 매도한 것으로 집계됐다. 29일 한국거래소에 따르면 지난주 유가증권시장에서 기관 적극적인 매수에 나선 덕에 코스피가 급등락 끝에 주간 단위로는 상승했다. 코스피는 지난주 0.9... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359621)\n\n- [**금값 35% 폭락했는데…심상찮은 전망 또 나왔다** 올해 사상 최고치를 경신한 뒤 고점 대비 35%가량 급락한 국제 금 가격이 내년 장기 상승 사이클에 재진입할 것이라는 증권가 전망이 나왔다. 29일 금융정보업체 에프앤가이드에 따르면 황병진 NH투자증권 연구원은 '깊어진 낙폭에도 장기 금 가격 강세론 유효' 보고서에서 2027년 금 가격 예상 범위를 온스당 3500~5000달러로 제시하고 투자 의견 '... 한국경제TV2026.11.29.](https://n.news.naver.com/article/215/0001274304)\n\n- [**\"이자 내고 생활비 빼면 51만원 남아\"…月600 버는 부부 '한숨'** 세전 월소득이 600만원대인 맞벌이 부부가 주택담보대출 원리금과 생활비를 내고 나면 현금으로 저축할 수 있는 돈은 51만원에 그친다는 사례가 소개됐다. 김경필 머니트레이닝랩 대표는 대출 한도보다 실제 생활을 유지하면서 감당할 수 있는 상환액을 먼저 따져야 한다고 강조했다. 김 대표는 지난 28일 유튜브 채널 '부티플-부의 배수를 높여라'에 공개된 '... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359636)\n\n- [**\"돈 없으면 힘들 텐데\" 대형 기획사 틈에서 일어난 기적… 투자자 마음까지 훔쳤다[최애에 베팅]①** 편집자주“당신의 '최애(最愛)'는 누구인가요?” 중소돌 리센느·트리플에스부터 걸밴드 QWER, 버추얼 아이돌 플레이브까지, 팬들의 선택이 다양해지면서 K팝 시장에도 새로운 기회가 열리고 있다. 그간 시장이 주목하지 못한 수요를 간파한 제작사와 그 가능성에 투자한 벤처캐피털(VC)은 이 변화의 또 다른 주인공이다. 아시아경제는 5편에 걸쳐 투자 결정부터... 아시아경제2026.11.29.](https://n.news.naver.com/article/277/0005849265)"
+    "excerpt": "IT\n\n### 불안의 벽을 타고 오르는 시장, FOMC가 반등의 속도를 가를 전망\n\n교보증권2026.11.30.조회 913\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Findustry%2F62%2F20261130_industry_806654000.pdf&documentType=research&documentId=47295)\n\n**0의시선 : 불안의 벽을 타고 오르는 시장, FOMC가 반등의 속도를 가를 전망**\n\n반도체 섹터는 변동성을 동반하며 ‘불안의 벽을 타고 오르는’ 상승 흐름을 보일 것으로 전망한다. 대규모 AI 투자의 자금조달 부담과 투자금 회수에 대한 우려는 여전히 남아 있다. 메모리 가격 전망 하향과 대중국 수출통제와 동남아 서버 출하 중단 불확실성도 고객사의 투자 집행과 반도체 수요 전망에 영향을 줄 수 있어, 반등 과정에서는 부정적 뉴스에 따른 조정이 나타날 수 있다. 은행권의 완충력이 유지되고 신용위험의 전이가 제한되는 가운데 실제 주문이 이어진다면, 시장은 악재를 소화하며 ‘불안의 벽을 타고 오르는’ 회복 흐름을 이어갈 수 있다.\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Findustry%2F62%2F20261130_industry_806654000.pdf&documentType=research&documentId=47295)\n\n## 산업분석 리서치\n\n- [항공운송**신한 운송 Weekly T.M.I; EU 하이브리드차 쿼터 설정, 중국차 수출은 비EU 시장이 변수**신한투자증권2026.11.30.조회 732](https://m.stock.naver.com/investment/research/industry/47297)\n\n- [에너지**Re-NEWable Weekly [12월 1주차]**교보증권2026.11.30.조회 786](https://m.stock.naver.com/investment/research/industry/47296)\n\n- [IT**불안의 벽을 타고 오르는 시장, FOMC가 반등의 속도를 가를 전망**교보증권2026.11.30.조회 913](https://m.stock.naver.com/investment/research/industry/47295)\n\n- [자동차**10월 Auto Sales DataBook**유진투자증권2026.11.30.조회 705](https://m.stock.naver.com/investment/research/industry/47294)\n\n- [기타**러우전쟁 전장 확대, 가볍게 넘길 일 아닙니다**DS투자증권2026.11.30.조회 2,213](https://m.stock.naver.com/investment/research/industry/47293)\n\n## 많이 본 뉴스\n\n- [**‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]** 삼성전자의 휴머노이드 공개를 앞두고 로봇주가 강세를 보이고 있다. 내년 1월 CES 2027에서 삼성전자가 자체 개발한 휴머노이드를 처음 선보일 것으로 알려지면서다. 완성 로봇 기업에 집중됐던 관심도 힌지와 로봇 핸드, 액추에이터 등 핵심 부품 분야로 확산하는 모습이다. 30일 한국거래소에 따르면 레인보우로보틱스의 시가총액은 10조3013억원(27일 ... 헤럴드경제2026.11.30.](https://n.news.naver.com/article/016/0002730594)\n\n- [**\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니** 증안펀드 가동 기대감과 미국발 AI(인공지능) 투자심리 회복 영향으로 코스피가 6% 넘게 상승 마감했다. 특히 장 마감 3분 전 외국인 순매수가 조단위로 크게 확대되면서 코스피 지수가 순식간에 5100대에서 5200대로 급등했다. 코스피가 5200대를 회복한 것은 8거래일 만이다. 30일 코스피는 전 거래일 대비 305.49포인트(6.21%) 오른 5... 머니투데이2026.11.30.](https://n.news.naver.com/article/008/0005448448)\n\n- [**코스피 3조 가까이 쓸어담았다…외국인 매수 집중된 종목은** 코스피가 증권시장안정펀드(증안펀드) 가동 기대감과 인공지능(AI) 관련 투자심리 회복에 힘입어 6% 넘게 급등했다. 외국인이 3조원에 육박하는 순매수에 나서며 지수 상승을 견인했다. 삼성전자와 SK하이닉스도 각각 7%, 11% 넘게 올랐다. 30일 코스피는 전 거래일보다 305.49포인트(6.21%) 오른 5221.17에 거래를 마쳤다. 4거래일 만에... 중앙일보2026.11.30.](https://n.news.naver.com/article/025/0003569034)\n\n- [**엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망** 한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다. “SK하이닉스는 강화학습(RL) 시대의 엔비디아로 불리게 될 기업이며 우리의 최대 투자 종목이다.” 오픈AI 연구원 출신 레오폴트 아셴브레너가 이끄는 ... 한국경제2026.11.30.](https://n.news.naver.com/article/015/0005360116)\n\n- [**모건스탠리, 내년 말 코스피 목표치 9000에서 7000으로 낮췄다 [이런국장 저런주식]** 글로벌 투자은행(IB) 모건스탠리가 내년 말 코스피 목표치를 기존 9000에서 7000으로 낮춰 잡았다. 대외 불확실성으로 단기 변동성 장세가 불가피하지만 역대 최저 수준의 밸류에이션 매력과 증권시장안정펀드(증안펀드) 등 정부 정책 지원에 힘입어 단계적인 회복세를 밟을 것이라는 진단이다. 30일 금융투자업계에 따르면 모건스탠리는 전날 발간한 ‘2027... 서울경제2026.11.30.](https://n.news.naver.com/article/011/0004687829)"
+   },
+   {
+    "category": "industry",
+    "sector": "IT",
+    "title": "27년 확신과 28년 불확실성 사이",
+    "url": "https://m.stock.naver.com/investment/research/industry/47289",
+    "pdf": "https://stock.pstatic.net/stock-research/industry/64/20261130_industry_865577000.pdf",
+    "via": "playwright",
+    "excerpt": "IT\n\n### 27년 확신과 28년 불확실성 사이\n\nSK증권2026.11.30.조회 919\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Findustry%2F64%2F20261130_industry_865577000.pdf&documentType=research&documentId=47289)\n\n**2027 년, Still on the track**\n\nSK 하이닉스 주요 장비 공급사에서 메가 신규 팹 Y1 의 장비 수주가 10 월부터 확인되고 있다. 수주부터 반입까지의 리드타임 고려시, 27 년 2 월 클린룸 오픈과 반입은 고객사의 기존 계획대로 진행 중이다. 초도 물량은 30K 내외로 PH1의 절반 수준으로 파악된다. 27 년 PH2 까지 장비를 최대한 채울 것으로 전망한다. 삼성전자의 메가 팹 P5 도 1Q27 중 장비 수주, 27 년 6-7 월 공정 장비 입고 계획이라는 기존 전망을 유지한다. 마이크론의 아이다호 팹 1 기 역시 27 년 상반기 중 장비 발주가 시작될 예정이다. 장비용 파츠 관련 공급 부족은 여전하나, 장비사들 역시 내년 포케스트를 기반으로 선제적으로 확보 중에 있으며, 부품사들의 증설로 심화보단 완화되는 흐름이다. 원재료 파츠 가격 상승분도 판가에 전가가 용인되는 분위기가 형성되어 수익성도 우호적일 것으로 전망한다.\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Findustry%2F64%2F20261130_industry_865577000.pdf&documentType=research&documentId=47289)\n\n## 산업분석 리서치\n\n- [기타**로봇 인뎁스 해설 ⑤ – 상용화의 조건, 그리고 SI**유진투자증권2026.11.30.조회 967](https://m.stock.naver.com/investment/research/industry/47291)\n\n- [기타**안녕하세요 위클리에요(로봇/방산/조선/항공/해운) - 2026/11/23~2026/11/29**유진투자증권2026.11.30.조회 2,069](https://m.stock.naver.com/investment/research/industry/47290)\n\n- [IT**27년 확신과 28년 불확실성 사이**SK증권2026.11.30.조회 919](https://m.stock.naver.com/investment/research/industry/47289)\n\n- [기타**삼성 휴머노이드 CES 데뷔 선포**유진투자증권2026.11.30.조회 928](https://m.stock.naver.com/investment/research/industry/47288)\n\n- [기타**SpaceX, 재생에너지+BESS로 AIDC 건설 계획**유진투자증권2026.11.30.조회 2,240](https://m.stock.naver.com/investment/research/industry/47287)\n\n## 많이 본 뉴스\n\n- [**‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]** 삼성전자의 휴머노이드 공개를 앞두고 로봇주가 강세를 보이고 있다. 내년 1월 CES 2027에서 삼성전자가 자체 개발한 휴머노이드를 처음 선보일 것으로 알려지면서다. 완성 로봇 기업에 집중됐던 관심도 힌지와 로봇 핸드, 액추에이터 등 핵심 부품 분야로 확산하는 모습이다. 30일 한국거래소에 따르면 레인보우로보틱스의 시가총액은 10조3013억원(27일 ... 헤럴드경제2026.11.30.](https://n.news.naver.com/article/016/0002730594)\n\n- [**\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니** 증안펀드 가동 기대감과 미국발 AI(인공지능) 투자심리 회복 영향으로 코스피가 6% 넘게 상승 마감했다. 특히 장 마감 3분 전 외국인 순매수가 조단위로 크게 확대되면서 코스피 지수가 순식간에 5100대에서 5200대로 급등했다. 코스피가 5200대를 회복한 것은 8거래일 만이다. 30일 코스피는 전 거래일 대비 305.49포인트(6.21%) 오른 5... 머니투데이2026.11.30.](https://n.news.naver.com/article/008/0005448448)\n\n- [**코스피 3조 가까이 쓸어담았다…외국인 매수 집중된 종목은** 코스피가 증권시장안정펀드(증안펀드) 가동 기대감과 인공지능(AI) 관련 투자심리 회복에 힘입어 6% 넘게 급등했다. 외국인이 3조원에 육박하는 순매수에 나서며 지수 상승을 견인했다. 삼성전자와 SK하이닉스도 각각 7%, 11% 넘게 올랐다. 30일 코스피는 전 거래일보다 305.49포인트(6.21%) 오른 5221.17에 거래를 마쳤다. 4거래일 만에... 중앙일보2026.11.30.](https://n.news.naver.com/article/025/0003569034)\n\n- [**엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망** 한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다. “SK하이닉스는 강화학습(RL) 시대의 엔비디아로 불리게 될 기업이며 우리의 최대 투자 종목이다.” 오픈AI 연구원 출신 레오폴트 아셴브레너가 이끄는 ... 한국경제2026.11.30.](https://n.news.naver.com/article/015/0005360116)\n\n- [**모건스탠리, 내년 말 코스피 목표치 9000에서 7000으로 낮췄다 [이런국장 저런주식]** 글로벌 투자은행(IB) 모건스탠리가 내년 말 코스피 목표치를 기존 9000에서 7000으로 낮춰 잡았다. 대외 불확실성으로 단기 변동성 장세가 불가피하지만 역대 최저 수준의 밸류에이션 매력과 증권시장안정펀드(증안펀드) 등 정부 정책 지원에 힘입어 단계적인 회복세를 밟을 것이라는 진단이다. 30일 금융투자업계에 따르면 모건스탠리는 전날 발간한 ‘2027... 서울경제2026.11.30.](https://n.news.naver.com/article/011/0004687829)"
    },
    {
     "category": "economy",
     "sector": "",
-    "title": "11/27, Kiwoom Morning Letter",
-    "url": "https://m.stock.naver.com/investment/research/economy/14067",
-    "pdf": "https://stock.pstatic.net/stock-research/economy/39/20261127_economy_358656000.pdf",
+    "title": "11/30, Kiwoom Morning Letter",
+    "url": "https://m.stock.naver.com/investment/research/economy/14075",
+    "pdf": "https://stock.pstatic.net/stock-research/economy/39/20261130_economy_265892000.pdf",
     "via": "playwright",
-    "excerpt": "### 11/27, Kiwoom Morning Letter\n\n키움증권2026.11.27.조회 1,358\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Feconomy%2F39%2F20261127_economy_358656000.pdf&documentType=research&documentId=14067)\n\n**Comment**\n\n- 26일(목) 코스피는 전날 급락에 따른 저가 매수세가 유입되며 반등을 시도했으나 장 막판 상승폭을 크게 줄이며 강보합 마감. 장 초반 4,800선을 넘어서기도 했으나 한은 금통위의 기준금리 인상과 수정 경제전망 발표를 소화하며 상승 탄력 둔화. 기관이 순매수한 반면 외국인과 개인은 순매도. 삼성전자와 SK하이닉스는 장중 오름폭을 상당 부분 내줬으나 상승 마감했고, 오락·문화와 증권 업종이 강세.\n\n- 코스닥도 기관 순매수에 상승했으나 장 막판 오름폭을 줄이며 장중 저점 부근에서 마감.\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Feconomy%2F39%2F20261127_economy_358656000.pdf&documentType=research&documentId=14067)\n\n## 경제분석 리서치\n\n- [**Market Weekly Check ME up!**다올투자증권2026.11.27.조회 1,512](https://m.stock.naver.com/investment/research/economy/14068)\n\n- [**11/27, Kiwoom Morning Letter**키움증권2026.11.27.조회 1,358](https://m.stock.naver.com/investment/research/economy/14067)\n\n- [**11/27 Weekly Macro : 양호한 경기 흐름과 금융시장 간 괴리**키움증권2026.11.27.조회 1,477](https://m.stock.naver.com/investment/research/economy/14066)\n\n- [**[Global Markets Monitor] VIX로 살펴본 매수 타이밍**IBK투자증권2026.11.26.조회 2,401](https://m.stock.naver.com/investment/research/economy/14065)\n\n- [**11/26, Kiwoom Morning Letter**키움증권2026.11.26.조회 1,824](https://m.stock.naver.com/investment/research/economy/14064)\n\n## 많이 본 뉴스\n\n- [**30%나 떨어졌는데, 외국인들 몰려와 ‘줍줍’…케이뱅크 MSCI 편입, 반등할까** MSCI 발표 후 외국인 54억 순매수 주가 1.36%↑…편입 5종목 중 최소 “공모가 회복, 수익성 개선이 관건” 모건스탠리캐피털인터내셔널(MSCI) 한국 스몰캡 지수 편입을 앞둔 케이뱅크에 최근 외국인 매수세가 몰리고 있다. 공모가를 30%대 밑도는 상황에서 MSCI 편입이라는 새 수급 변수가 생긴 만큼 추종 자금의 매입이 주식 수급에 얼마나 힘을... 매일경제2026.11.29.](https://n.news.naver.com/article/009/0005770505)\n\n- [**'지금 담아야 돈 번다' 기관 싹쓸이…개미는 미련 없이 던졌다 [한경우의 돈 되는 데이터]** 지난주(23~27일) 널뛰기 장세 속에서 기관이 로봇·바이오주를 집중적으로 사들인 것으로 나타났다. 반면 개인은 로봇·바이오주가 강세를 보이자 내다 팔았다. 외국인은 화장품주를 매도한 것으로 집계됐다. 29일 한국거래소에 따르면 지난주 유가증권시장에서 기관 적극적인 매수에 나선 덕에 코스피가 급등락 끝에 주간 단위로는 상승했다. 코스피는 지난주 0.9... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359621)\n\n- [**금값 35% 폭락했는데…심상찮은 전망 또 나왔다** 올해 사상 최고치를 경신한 뒤 고점 대비 35%가량 급락한 국제 금 가격이 내년 장기 상승 사이클에 재진입할 것이라는 증권가 전망이 나왔다. 29일 금융정보업체 에프앤가이드에 따르면 황병진 NH투자증권 연구원은 '깊어진 낙폭에도 장기 금 가격 강세론 유효' 보고서에서 2027년 금 가격 예상 범위를 온스당 3500~5000달러로 제시하고 투자 의견 '... 한국경제TV2026.11.29.](https://n.news.naver.com/article/215/0001274304)\n\n- [**\"이자 내고 생활비 빼면 51만원 남아\"…月600 버는 부부 '한숨'** 세전 월소득이 600만원대인 맞벌이 부부가 주택담보대출 원리금과 생활비를 내고 나면 현금으로 저축할 수 있는 돈은 51만원에 그친다는 사례가 소개됐다. 김경필 머니트레이닝랩 대표는 대출 한도보다 실제 생활을 유지하면서 감당할 수 있는 상환액을 먼저 따져야 한다고 강조했다. 김 대표는 지난 28일 유튜브 채널 '부티플-부의 배수를 높여라'에 공개된 '... 한국경제2026.11.29.](https://n.news.naver.com/article/015/0005359636)\n\n- [**\"돈 없으면 힘들 텐데\" 대형 기획사 틈에서 일어난 기적… 투자자 마음까지 훔쳤다[최애에 베팅]①** 편집자주“당신의 '최애(最愛)'는 누구인가요?” 중소돌 리센느·트리플에스부터 걸밴드 QWER, 버추얼 아이돌 플레이브까지, 팬들의 선택이 다양해지면서 K팝 시장에도 새로운 기회가 열리고 있다. 그간 시장이 주목하지 못한 수요를 간파한 제작사와 그 가능성에 투자한 벤처캐피털(VC)은 이 변화의 또 다른 주인공이다. 아시아경제는 5편에 걸쳐 투자 결정부터... 아시아경제2026.11.29.](https://n.news.naver.com/article/277/0005849265)"
+    "excerpt": "### 11/30, Kiwoom Morning Letter\n\n키움증권2026.11.30.조회 646\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Feconomy%2F39%2F20261130_economy_265892000.pdf&documentType=research&documentId=14075)\n\n**Comment**\n\n- 27일(금) 코스피는 증안펀드 가동 기대와 삼성전자 배당금 재투자 기대 속 급등하며 3거래일 만에 4,900선 회복. 장 초반 보합권에 머물다 오름폭을 키우며 장 후반 고점 부근에서 마감. 외국인이 대규모 순매수에 나서고 기관도 연기금 중심으로 매수에 가세한 반면 개인은 순매도. 삼성전자와 SK하이닉스가 큰 폭으로 올랐고, 주요 증권주가 급등.\n\n- 코스닥은 외국인과 기관의 동반 순매수에 매수 사이드카가 발동되며 급등, 12거래일 만에 700선 탈환.\n\n[원문 보기](https://m.stock.naver.com/pdf?url=https%3A%2F%2Fstock.pstatic.net%2Fstock-research%2Feconomy%2F39%2F20261130_economy_265892000.pdf&documentType=research&documentId=14075)\n\n## 경제분석 리서치\n\n- [**정점을 향해가는 강한 경제의 역설**대신증권2026.11.30.조회 880](https://m.stock.naver.com/investment/research/economy/14077)\n\n- [**2027년 AI, 선순환을 완성할까**DS투자증권2026.11.30.조회 845](https://m.stock.naver.com/investment/research/economy/14076)\n\n- [**11/30, Kiwoom Morning Letter**키움증권2026.11.30.조회 646](https://m.stock.naver.com/investment/research/economy/14075)\n\n- [**안전자산 선호 현상 완화**iM증권2026.11.30.조회 735](https://m.stock.naver.com/investment/research/economy/14074)\n\n- [**두개의 이벤트가 연말 랠리를 좌우**iM증권2026.11.30.조회 773](https://m.stock.naver.com/investment/research/economy/14073)\n\n## 많이 본 뉴스\n\n- [**‘1월까지 더 올라?’ 사흘 만에 30% 넘게 급등, 시총 2위까지…대장주부터 ‘훨훨’ 로봇주 주목 [투자360]** 삼성전자의 휴머노이드 공개를 앞두고 로봇주가 강세를 보이고 있다. 내년 1월 CES 2027에서 삼성전자가 자체 개발한 휴머노이드를 처음 선보일 것으로 알려지면서다. 완성 로봇 기업에 집중됐던 관심도 힌지와 로봇 핸드, 액추에이터 등 핵심 부품 분야로 확산하는 모습이다. 30일 한국거래소에 따르면 레인보우로보틱스의 시가총액은 10조3013억원(27일 ... 헤럴드경제2026.11.30.](https://n.news.naver.com/article/016/0002730594)\n\n- [**\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니** 증안펀드 가동 기대감과 미국발 AI(인공지능) 투자심리 회복 영향으로 코스피가 6% 넘게 상승 마감했다. 특히 장 마감 3분 전 외국인 순매수가 조단위로 크게 확대되면서 코스피 지수가 순식간에 5100대에서 5200대로 급등했다. 코스피가 5200대를 회복한 것은 8거래일 만이다. 30일 코스피는 전 거래일 대비 305.49포인트(6.21%) 오른 5... 머니투데이2026.11.30.](https://n.news.naver.com/article/008/0005448448)\n\n- [**코스피 3조 가까이 쓸어담았다…외국인 매수 집중된 종목은** 코스피가 증권시장안정펀드(증안펀드) 가동 기대감과 인공지능(AI) 관련 투자심리 회복에 힘입어 6% 넘게 급등했다. 외국인이 3조원에 육박하는 순매수에 나서며 지수 상승을 견인했다. 삼성전자와 SK하이닉스도 각각 7%, 11% 넘게 올랐다. 30일 코스피는 전 거래일보다 305.49포인트(6.21%) 오른 5221.17에 거래를 마쳤다. 4거래일 만에... 중앙일보2026.11.30.](https://n.news.naver.com/article/025/0003569034)\n\n- [**엔비디아 다음은 SK하이닉스?…월가서 나온 뜻밖의 전망** 한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다. “SK하이닉스는 강화학습(RL) 시대의 엔비디아로 불리게 될 기업이며 우리의 최대 투자 종목이다.” 오픈AI 연구원 출신 레오폴트 아셴브레너가 이끄는 ... 한국경제2026.11.30.](https://n.news.naver.com/article/015/0005360116)\n\n- [**모건스탠리, 내년 말 코스피 목표치 9000에서 7000으로 낮췄다 [이런국장 저런주식]** 글로벌 투자은행(IB) 모건스탠리가 내년 말 코스피 목표치를 기존 9000에서 7000으로 낮춰 잡았다. 대외 불확실성으로 단기 변동성 장세가 불가피하지만 역대 최저 수준의 밸류에이션 매력과 증권시장안정펀드(증안펀드) 등 정부 정책 지원에 힘입어 단계적인 회복세를 밟을 것이라는 진단이다. 30일 금융투자업계에 따르면 모건스탠리는 전날 발간한 ‘2027... 서울경제2026.11.30.](https://n.news.naver.com/article/011/0004687829)"
    }
   ],
   "details_skipped": []
@@ -494,73 +482,73 @@
   "status": "ok",
   "source": "한경 코리아마켓(Playwright — 로그인 전용 PDF 원문은 미수집)",
   "page_errors": [],
-  "consensus_text": "본문 바로가기\n전체메뉴\n통합검색\n신문 구독\n한경 프리미엄9 구독\n로그인\n한경 프리미엄9 구독하기\n한경코리아마켓\n시황·전망\n기업·종목\n펀드·ETF\n채권·선물\n시장지표\nKEDI\n마켓\nMAP\n한경 종목+\n컨센서스\n한경증권\n코리아마켓TV\n주간 목표 상향 TOP10\nTOP\n9\n\n동아제약\n\n000640\n\n작성자\n이선경\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n10\n\n보령\n\n003850\n\n작성자\n이선경\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n1\n기업\n\n한미약품\n\n128940\n\n작성자\n이선경\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n2\n기업\n\n현대모비스\n\n012330\n\n작성자\n권순우\n발행기관\nSK증권\n발표일\n2026.11.25\nTOP\n3\n기업\n\n스튜디오드래곤\n\n253450\n\n작성자\n김회재\n발행기관\n대신증권\n발표일\n2026.11.26\nTOP\n4\n기업\n\n현대차\n\n005380\n\n작성자\n권순우\n발행기관\nSK증권\n발표일\n2026.11.25\nTOP\n5\n기업\n\n기아\n\n000270\n\n작성자\n권순우\n발행기관\nSK증권\n발표일\n2026.11.25\nTOP\n6\n기업\n\nLG씨엔에스\n\n064400\n\n작성자\n남효지\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n7\n기업\n\n해성디에스\n\n195870\n\n작성자\n양승수\n발행기관\n메리츠증권\n발표일\n2026.11.27\nTOP\n8\n기업\n\nCJ ENM\n\n035760\n\n작성자\n김회재\n발행기관\n대신증권\n발표일\n2026.11.26\nTOP\n9\n기업\n\n동아제약\n\n000640\n\n작성자\n이선경\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n10\n기업\n\n보령\n\n003850\n\n작성자\n이선경\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n1\n\n한미약품\n\n128940\n\n작성자\n이선경\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n2\n\n현대모비스\n\n012330\n\n작성자\n권순우\n발행기관\nSK증권\n발표일\n2026.11.25\n이전 슬라이드\n다음 슬라이드\n애널리스트\n최근 3개월\n박준형\n\nSK증권\n\n스코어\n별점 1.5\n평가 정확도\n69%\n이승은\n\n유안타증권\n\n스코어\n별점 1.5\n평가 정확도\n67%\n이현지\n\n유진투자증권\n\n스코어\n별점 1.5\n평가 정확도\n62%\n리포트 조회\n전체\n기업\n산업\n시장\n경제\n파생\n날짜\n최근 7일\n1개월\n6개월\n1년\n1개월\n투자의견\n전체\n강력매수\n매수\n단기매수\n보유\n매도\n투자의견 없음\n전체\n목표주가 상/하향\n전체\n상향\n유지\n하향\n전체\n종목검색\n코드: 종목명\n검색\n전체\n제목\n작성자\n발행기관\n전체\n검색\n50개 단위\n100개 단위\n200개 단위\n50개 단위\n제목\t목표주가\t작성자\t발행기관\t발표일\n\n기업\n현대모비스(012330) 업종 내에서 가장 좋은 이익 모멘텀\n\t580,000\t리서치센터\tiM증권\t2026.11.27\n\n기업\n두산로보틱스(454910) 수주를 통한 증명이 필요할 27년\n\t70,000\t이상수\tiM증권\t2026.11.27\n\n기업\n현대차(005380) 내수가 반등하고 HMGMA 가동률도 올라와준다면\n\t600,000\t리서치센터\tiM증권\t2026.11.27\n\n기업\nHD현대중공업(329180) 마지막까지 가져갈 조선사\n\t460,000\t리서치센터\tiM증권\t2026.11.27\n\n기업\n한화오션(042660) 높은산 깊은 골\n\t70,000\t리서치센터\tiM증권\t2026.11.27\n\n기업\n삼성중공업(010140) 변동성이 커질 수록 빛나는 조선사\n\t24,000\t리서치센터\tiM증권\t2026.11.27\n\n산업\n쉽지 않음에도, 다시 한번\n\t-\t이상수\tiM증권\t2026.11.27\n\n산업\n[조선 전망] 녹록지 않은 업황, 만만치 않은 경쟁\n\t-\t변용진, 이주원\tiM증권\t2026.11.27\n\n시장\nstart with ibks\n\t-\t투자분석부\tIBK투자증권\t2026.11.27\n\n시장\nibks morning brief\n\t-\t기간산업분석부·혁신기업분석부\tIBK투자증권\t2026.11.27\n\n산업\n[인터넷/게임] IBKS Daily\n\t-\t이승훈, 박상준\tIBK투자증권\t2026.11.27\n\n시장\nwake up! 아침에 슼\n\t-\tsk증권 리서치센터\tSK증권\t2026.11.27\n\n시장\n[에이피알] 에이피알의 브랜드501 인수 관련 코멘트\n\t-\t형권훈\tSK증권\t2026.11.27\n\n산업\n[ESG snapshot] 공시대상 기업집단 내부현황 분석 보고서 발간\n\t-\t최관순\tSK증권\t2026.11.27\n\n산업\nGlobal Carbon Daily\n\t-\t최관순\tSK증권\t2026.11.27\n\n기업\n보령(003850) 수출 확대와 국내 영업망 확장에 주목\n\t14,000\t이선경\tSK증권\t2026.11.27\n\n기업\n동아제약(000640) 본업 성장에 지배구조 개편 효과까지\n\t150,000\t이선경\tSK증권\t2026.11.27\n\n기업\n종근당(185750) 실적 공백기, R&D 모멘텀에 주목\n\t73,000\t이선경\tSK증권\t2026.11.27\n\n기업\n한미약품(128940) 기술이전으로 증명한 R&D 경쟁력\n\t630,000\t이선경\tSK증권\t2026.11.27\n\n기업\n대원제약(003220) 4분기 회복, R&D 모멘텀 주목\n\t11,000\t이선경\tSK증권\t2026.11.27\n\n기업\n영원무역(111770) 좋지 않은 여건, 그럼에도 실적 방어력은 우수\n\t90,000\t형권훈\tSK증권\t2026.11.27\n\n기업\nLG씨엔에스(064400) 본업의 안정성 + AI의 확장성\n\t91,000\t남효지\tSK증권\t2026.11.27\n\n기업\n티씨케이(064760) 쌓이는 수주, 비어가는 재고\n\t310,000\t백길현, 임석민\t유안타증권\t2026.11.27\n\n시장\nYUANTA DAILY MARKET VIEW\n\t-\t리서치센터\tLS증권\t2026.11.27\n\n산업\n금리인상에도 둔감해진 주가, NIM의 추세적 반락은 2H27\n\t-\t전배승\tLS증권\t2026.11.27\n\n시장\nLS증권 주간 Global ESG News\n\t-\tLS증권 리서치센터\tLS증권\t2026.11.27\n\n시장\n[마켓 BEAT] 2차 젠슨 황 위크, 시장을 잠식하는 불확실성\n\t-\t리서치센터 투자전략실\tLS증권\t2026.11.27\n\n파생\nDaily Forex Live\n\t-\t민경원, 임환열\t우리은행\t2026.11.27\n\n시장\nmorning meeting brief\n\t-\t리서치센터\t대신증권\t2026.11.27\n\n기업\n에이피알(278470) 브랜드501 인수, 적기에 더해진 성장동력\n\t480,000\t박신애, 김건우\t메리츠증권\t2026.11.27\n\n산업\n[타이거일렉] NDR 후기: 수요 둔화는 없고, 성장만 있다\n\t-\t양승수\t메리츠증권\t2026.11.27\n\n산업\n10월 여수신 동향: 조달부담 지속\n\t-\t조아해, 공건희\t메리츠증권\t2026.11.27\n\n기업\n해성디에스(195870) CEO IR Day 후기: 걱정말아요 기판\n\t70,000\t양승수\t메리츠증권\t2026.11.27\n\n시장\n상상인 Macro Daily\n\t-\t투자전략팀\t상상인증권\t2026.11.27\n\n시장\n[Global Markets Monitor]: VIX로 살펴본 매수 타이밍\n\t-\t김예슬\tIBK투자증권\t2026.11.26\n\n시장\nstart with ibks\n\t-\t투자분석부\tIBK투자증권\t2026.11.26\n\n시장\nibks morning brief\n\t-\t기간산업분석부·혁신기업분석부\tIBK투자증권\t2026.11.26\n\n산업\n[인터넷/게임] IBKS Daily\n\t-\t이승훈, 박상준\tIBK투자증권\t2026.11.26\n\n기업\n원익QnC(074600) 부족한 CAPA, PER 6배\n\t40,000\t백길현, 임석민\t유안타증권\t2026.11.26\n\n기업\n디어유(376300) 하방은 닫히고, 옵션은 열렸다\n\t30,000\t이환욱\t유안타증권\t2026.11.26\n\n기업\n한화솔루션(009830) 2027년 실적 소폭 개선 vs 현금흐름 부족\n\t21,000\t황규원, 서석준\t유안타증권\t2026.11.26\n\n기업\nSKC(011790) 2027년 영업 흑전 vs 2가지 숙제!\n\t71,000\t황규원, 서석준\t유안타증권\t2026.11.26\n\n시장\nYUANTA DAILY MARKET VIEW\n\t-\t리서치센터\t유안타증권\t2026.11.26\n\n시장\nwake up! 아침에 슼\n\t-\tSK증권 리서치센터\tSK증권\t2026.11.26\n\n시장\n약세장인지 조정인지, 신용잔고가 뒤늦게 답한다\n\t-\t강대승\tSK증권\t2026.11.26\n\n산업\nGlobal Carbon Daily\n\t-\t최관순\tSK증권\t2026.11.26\n\n시장\n상상인 Macro Daily\n\t-\t투자전략팀\t상상인증권\t2026.11.26\n\n파생\n미국 증시, 연말까지 회복될까?\n\t-\t신승윤\t한화투자증권\t2026.11.26\n\n산업\n과도했던 디레이팅을 되돌릴 시점\n\t-\t박신애,김건우\t메리츠증권\t2026.11.26\n\n산업\n모빌리티: 허니문이 끝나고, 현실이 왔다\n\t-\t김준성\t메리츠증권\t2026.11.26\n처음\n 12345678910 \n다음\n \n끝\n\n코리아마켓 금융 정보는 각 콘텐츠 제공업체로부터 받는 투자 참고사항이며, 오류가 발생하거나 지연될 수 있습니다.\n한경닷컴과 콘텐츠 제공업체는 제공된 정보에 의한 투자 결과에 법적인 책임을 지지 않습니다. 게시된 정보는 무단으로 배포할 수 없습니다.\n\n트레이딩뷰는 트레이더와 투자자를 위한 차트 플랫폼으로 최첨단 차트와 마켓에 관심이 있는 전 세계 사람들이 채팅, 차팅, 트레이딩을 할 수 있는 공간입니다.\n핵심 마켓 리서치 데이터를 다양한 형태로 제공하며, 이코노믹 캘린더에서 중요한 이벤트를 추적하거나 스크리너에서 포트폴리오에 넣을 종목을 검색할 수도 있습니다.\n트레이딩뷰에 오시면 트레이딩에 관한 모든 것을 찾으실 수 있습니다.\n\n한국경제신문\n회사소개 구독신청 고충처리 광고안내 블루애드 대표번호: 02-3604-114\n사업자등록번호: 110-81-07390 통신판매업신고번호: 중구 02559\n한경닷컴\n회사소개 제휴 / 콘텐츠구입 광고안내 사이트맵 고객센터 RSS 이용약관 개인정보처리방침 청소년보호정책(책임자: 이지연)\n서울시 중구 청파로 463 한국경제신문사  대표번호: 02-3277-9900\n사업자등록번호: 104-81-47984 통신판매업신고번호: 중구 00606 인터넷신문등록번호: 서울 아01035 등록(발행)일자: 2009.11.23 발행·편집인: 박수진\n본지는 한국신문윤리위원회의 서약사로서 신문윤리강령을 준수합니다.\n\nCopyright 1999-2026. 한경닷컴 All rights reserved.\n\n상단 바로가기",
+  "consensus_text": "본문 바로가기\n전체메뉴\n통합검색\n신문 구독\n한경 프리미엄9 구독\n로그인\n한경 프리미엄9 구독하기\n한경코리아마켓\n시황·전망\n기업·종목\n펀드·ETF\n채권·선물\n시장지표\nKEDI\n마켓\nMAP\n한경 종목+\n컨센서스\n한경증권\n코리아마켓TV\n주간 목표 상향 TOP10\nTOP\n9\n\n보령\n\n003850\n\n작성자\n이선경\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n10\n\n아모레퍼시픽\n\n090430\n\n작성자\n한유정\n발행기관\n한화투자증권\n발표일\n2026.11.30\nTOP\n1\n기업\n\n한미약품\n\n128940\n\n작성자\n이선경\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n2\n기업\n\n한국콜마\n\n161890\n\n작성자\n한유정\n발행기관\n한화투자증권\n발표일\n2026.11.30\nTOP\n3\n기업\n\n스튜디오드래곤\n\n253450\n\n작성자\n김회재\n발행기관\n대신증권\n발표일\n2026.11.26\nTOP\n4\n기업\n\n코스메카코리아\n\n241710\n\n작성자\n한유정\n발행기관\n한화투자증권\n발표일\n2026.11.30\nTOP\n5\n기업\n\nS-Oil\n\n010950\n\n작성자\n노우호,황현식\n발행기관\n메리츠증권\n발표일\n2026.11.30\nTOP\n6\n기업\n\nLG씨엔에스\n\n064400\n\n작성자\n남효지\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n7\n기업\n\n코스맥스\n\n192820\n\n작성자\n한유정\n발행기관\n한화투자증권\n발표일\n2026.11.30\nTOP\n8\n기업\n\n동아제약\n\n000640\n\n작성자\n이선경\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n9\n기업\n\n보령\n\n003850\n\n작성자\n이선경\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n10\n기업\n\n아모레퍼시픽\n\n090430\n\n작성자\n한유정\n발행기관\n한화투자증권\n발표일\n2026.11.30\nTOP\n1\n\n한미약품\n\n128940\n\n작성자\n이선경\n발행기관\nSK증권\n발표일\n2026.11.27\nTOP\n2\n\n한국콜마\n\n161890\n\n작성자\n한유정\n발행기관\n한화투자증권\n발표일\n2026.11.30\n이전 슬라이드\n다음 슬라이드\n애널리스트\n최근 3개월\n박준형\n\nSK증권\n\n스코어\n별점 1.5\n평가 정확도\n69%\n이승은\n\n유안타증권\n\n스코어\n별점 1.5\n평가 정확도\n67%\n이현지\n\n유진투자증권\n\n스코어\n별점 1.5\n평가 정확도\n62%\n리포트 조회\n전체\n기업\n산업\n시장\n경제\n파생\n날짜\n최근 7일\n1개월\n6개월\n1년\n1개월\n투자의견\n전체\n강력매수\n매수\n단기매수\n보유\n매도\n투자의견 없음\n전체\n목표주가 상/하향\n전체\n상향\n유지\n하향\n전체\n종목검색\n코드: 종목명\n검색\n전체\n제목\n작성자\n발행기관\n전체\n검색\n50개 단위\n100개 단위\n200개 단위\n50개 단위\n제목\t목표주가\t작성자\t발행기관\t발표일\n\n시장\nstart with ibks\n\t-\t투자분석부\tIBK투자증권\t2026.11.30\n\n시장\nibks morning brief\n\t-\t기간산업분석부·혁신기업분석부\tIBK투자증권\t2026.11.30\n\n산업\n[인터넷/게임] IBKS Daily\n\t-\t이승훈, 박상준\tIBK투자증권\t2026.11.30\n\n기업\n삼현(437730) 휴머노이드 K-Actuator 나도 한다\n\t75,000\t김혜빈\tIBK투자증권\t2026.11.30\n\n시장\nwake up! 아침에 슼\n\t-\tsk증권 리서치센터\tSK증권\t2026.11.30\n\n시장\nMarket NOWCAST : 반등의 지속성\n\t-\t조준기\tSK증권\t2026.11.30\n\n산업\n27년 확신과 28년 불확실성 사이\n\t-\t이동주\tSK증권\t2026.11.30\n\n시장\n바닥 낮아진 코스닥 거래대금\n\t-\t나승두\tSK증권\t2026.11.30\n\n산업\nGlobal Carbon Daily\n\t-\t최관순\tSK증권\t2026.11.30\n\n기업\n롯데지주(004990) 롯데바이오로직스 방문 후기\n\t33,000\t최관순\tSK증권\t2026.11.30\n\n시장\nYUANTA Research | Daily Digital Asset\n\t-\t이환욱\t유안타증권\t2026.11.30\n\n시장\n유안타 클라스: Weekly Hot Stocks\n\t-\t리서치센터\t유안타증권\t2026.11.30\n\n시장\nYUANTA DAILY MARKET VIEW\n\t-\t리서치센터\t유안타증권\t2026.11.30\n\n기업\nLG화학(051910) 업데이트: 2차 PRS와 기업가치 제고 계획\n\t239,000\t정경희\tLS증권\t2026.11.30\n\n기업\n제주항공(089590) 재도약의 시간\n\t8,000\t이재혁\tLS증권\t2026.11.30\n\n기업\n아모텍(052710) 광네트워크용 MLCC 중심의 성장\n\t20,000\t고의영, 박정하\tiM증권\t2026.11.30\n\n산업\n[iM Telecom Weekly] 국내 3사, 5G SA 전국망 서비스 제공 본격화\n\t-\t신희철\tiM증권\t2026.11.30\n\n산업\n[Auto With Robot] 자동차/로보틱스Weekly\n\t-\t이상수\tiM증권\t2026.11.30\n\n산업\nPCB Tracker #3 수주가 공급을 앞서는 국면\n\t-\t고의영, 박정하\tiM증권\t2026.11.30\n\n산업\niM Steel Weekly\n\t-\t김윤상\tiM증권\t2026.11.30\n\n기업\n누보(332290) 완효성 코팅비료와 말차 수출로 주목받는 K-농업 기업\n\t-\t이나연,권지승\t한국IR협의회\t2026.11.30\n\n기업\n폴레드(487580) 유아용품의 영역을 넓혀가는 기업\n\t-\t채윤석,정수현\t한국IR협의회\t2026.11.30\n\n시장\n얼어붙은 투심에도 시선은 위로\n\t-\t강혜성\t상상인증권\t2026.11.30\n\n산업\n블랙프라이데이? K-뷰티 프라이데이!\n\t-\t송지연\t상상인증권\t2026.11.30\n\n시장\n상상인 Macro Daily\n\t-\t투자전략팀\t상상인증권\t2026.11.30\n\n산업\n10월 은행 금리: 4분기 소폭의 마진 상승을 전망\n\t-\t김도하\t한화투자증권\t2026.11.30\n\n산업\n라인메탈 Capital Market Day 리뷰: 실적 목표 현실화, 추가 디레이팅 제한\n\t-\t채운샘\t한화투자증권\t2026.11.30\n\n산업\n라인메탈 Capital Market Day 리뷰: 실적 목표 현실화, 추가 디레이팅 제한\n\t-\t채운샘\t한화투자증권\t2026.11.30\n\n기업\n아모레퍼시픽(090430) 화장품 Corporate Day 후기\n\t200,000\t한유정\t한화투자증권\t2026.11.30\n\n기업\n한국콜마(161890) 화장품 Corporate Day 후기\n\t160,000\t한유정\t한화투자증권\t2026.11.30\n\n기업\n코스메카코리아(241710) 화장품 Corporate Day 후기\n\t140,000\t한유정\t한화투자증권\t2026.11.30\n\n기업\n달바글로벌(483650) 화장품 Corporate Day 후기\n\t200,000\t한유정\t한화투자증권\t2026.11.30\n\n기업\n브이티(018290) 화장품 Corporate Day 후기\n\t-\t한유정\t한화투자증권\t2026.11.30\n\n기업\n코스맥스(192820) 화장품 Corporate Day 후기\n\t370,000\t한유정\t한화투자증권\t2026.11.30\n\n기업\n아로마티카(0015N0) 화장품 Corporate Day 후기\n\t-\t한유정\t한화투자증권\t2026.11.30\n\n파생\n앤트로픽, 나스닥100 편입 카운트다운\n\t-\t이상현\t메리츠증권\t2026.11.30\n\n파생\n중국 증시, 바닥을 통과하나?\n\t-\t최설화\t메리츠증권\t2026.11.30\n\n산업\n통신서비스 weekly\n\t-\t정지수,박건영\t메리츠증권\t2026.11.30\n\n산업\nRetail Weekly Talk\n\t-\t김정욱,황홍진\t메리츠증권\t2026.11.30\n\n산업\nF&B Weekly Talk\n\t-\t김정욱,황홍진\t메리츠증권\t2026.11.30\n\n기업\nS-Oil(010950) 여전한 공급병목\n\t130,000\t노우호,황현식\t메리츠증권\t2026.11.30\n\n기업\n솔브레인(357780) 반등 기회는 남아있다\n\t400,000\t류형근\t대신증권\t2026.11.30\n\n기업\nNHN(181710) 네오클라우드 기업으로 사업구조 개편 중\n\t85,000\t정해창\t대신증권\t2026.11.30\n\n시장\nmorning meeting brief\n\t-\t리서치센터\t대신증권\t2026.11.30\n\n산업\nSpaceX, 재생에너지+BESS로 AIDC 건설 계획\n\t-\t한병화\t유진투자증권\t2026.11.30\n\n산업\n다시 주목할 저탄소 플랜트 발주시장\n\t-\t류태환,조유진\t유진투자증권\t2026.11.30\n\n산업\nRPS 일몰과 국내 전력시장의 구조적 변화\n\t-\t황성현\t유진투자증권\t2026.11.30\n\n파생\nDaily Forex Live\n\t-\t민경원,임환열\t우리은행\t2026.11.30\n\n기업\n현대모비스(012330) 업종 내에서 가장 좋은 이익 모멘텀\n\t580,000\t리서치센터\tiM증권\t2026.11.27\n\n기업\n두산로보틱스(454910) 수주를 통한 증명이 필요할 27년\n\t70,000\t이상수\tiM증권\t2026.11.27\n처음\n 12345678910 \n다음\n \n끝\n\n코리아마켓 금융 정보는 각 콘텐츠 제공업체로부터 받는 투자 참고사항이며, 오류가 발생하거나 지연될 수 있습니다.\n한경닷컴과 콘텐츠 제공업체는 제공된 정보에 의한 투자 결과에 법적인 책임을 지지 않습니다. 게시된 정보는 무단으로 배포할 수 없습니다.\n\n트레이딩뷰는 트레이더와 투자자를 위한 차트 플랫폼으로 최첨단 차트와 마켓에 관심이 있는 전 세계 사람들이 채팅, 차팅, 트레이딩을 할 수 있는 공간입니다.\n핵심 마켓 리서치 데이터를 다양한 형태로 제공하며, 이코노믹 캘린더에서 중요한 이벤트를 추적하거나 스크리너에서 포트폴리오에 넣을 종목을 검색할 수도 있습니다.\n트레이딩뷰에 오시면 트레이딩에 관한 모든 것을 찾으실 수 있습니다.\n\n한국경제신문\n회사소개 구독신청 고충처리 광고안내 블루애드 대표번호: 02-3604-114\n사업자등록번호: 110-81-07390 통신판매업신고번호: 중구 02559\n한경닷컴\n회사소개 제휴 / 콘텐츠구입 광고안내 사이트맵 고객센터 RSS 이용약관 개인정보처리방침 청소년보호정책(책임자: 이지연)\n서울시 중구 청파로 463 한국경제신문사  대표번호: 02-3277-9900\n사업자등록번호: 104-81-47984 통신판매업신고번호: 중구 00606 인터넷신문등록번호: 서울 아01035 등록(발행)일자: 2009.11.23 발행·편집인: 박수진\n본지는 한국신문윤리위원회의 서약사로서 신문윤리강령을 준수합니다.\n\nCopyright 1999-2026. 한경닷컴 All rights reserved.\n\n상단 바로가기",
   "consensus_links": [
-   "/consensus/view/654603 | TOP 9 동아제약 000640 작성자 이선경 발행기관 SK증권 발표일 2026.11.27",
-   "/consensus/view/654604 | TOP 10 보령 003850 작성자 이선경 발행기관 SK증권 발표일 2026.11.27",
+   "/consensus/view/654604 | TOP 9 보령 003850 작성자 이선경 발행기관 SK증권 발표일 2026.11.27",
+   "/consensus/view/654639 | TOP 10 아모레퍼시픽 090430 작성자 한유정 발행기관 한화투자증권 발표일 2026.11.30",
    "/consensus/view/654601 | TOP 1 기업 한미약품 128940 작성자 이선경 발행기관 SK증권 발표일 2026.11.27",
-   "/consensus/view/654545 | TOP 2 기업 현대모비스 012330 작성자 권순우 발행기관 SK증권 발표일 2026.11.25",
+   "/consensus/view/654638 | TOP 2 기업 한국콜마 161890 작성자 한유정 발행기관 한화투자증권 발표일 2026.11.30",
    "/consensus/view/654565 | TOP 3 기업 스튜디오드래곤 253450 작성자 김회재 발행기관 대신증권 발표일 2026.11.26",
-   "/consensus/view/654543 | TOP 4 기업 현대차 005380 작성자 권순우 발행기관 SK증권 발표일 2026.11.25",
-   "/consensus/view/654544 | TOP 5 기업 기아 000270 작성자 권순우 발행기관 SK증권 발표일 2026.11.25",
+   "/consensus/view/654637 | TOP 4 기업 코스메카코리아 241710 작성자 한유정 발행기관 한화투자증권 발표일 2026.11.30",
+   "/consensus/view/654627 | TOP 5 기업 S-Oil 010950 작성자 노우호,황현식 발행기관 메리츠증권 발표일 2026.11.30",
    "/consensus/view/654598 | TOP 6 기업 LG씨엔에스 064400 작성자 남효지 발행기관 SK증권 발표일 2026.11.27",
-   "/consensus/view/654587 | TOP 7 기업 해성디에스 195870 작성자 양승수 발행기관 메리츠증권 발표일 2026.11.27",
-   "/consensus/view/654564 | TOP 8 기업 CJ ENM 035760 작성자 김회재 발행기관 대신증권 발표일 2026.11.26",
-   "/consensus/view/654603 | TOP 9 기업 동아제약 000640 작성자 이선경 발행기관 SK증권 발표일 2026.11.27",
-   "/consensus/view/654604 | TOP 10 기업 보령 003850 작성자 이선경 발행기관 SK증권 발표일 2026.11.27",
+   "/consensus/view/654634 | TOP 7 기업 코스맥스 192820 작성자 한유정 발행기관 한화투자증권 발표일 2026.11.30",
+   "/consensus/view/654603 | TOP 8 기업 동아제약 000640 작성자 이선경 발행기관 SK증권 발표일 2026.11.27",
+   "/consensus/view/654604 | TOP 9 기업 보령 003850 작성자 이선경 발행기관 SK증권 발표일 2026.11.27",
+   "/consensus/view/654639 | TOP 10 기업 아모레퍼시픽 090430 작성자 한유정 발행기관 한화투자증권 발표일 2026.11.30",
    "/consensus/view/654601 | TOP 1 한미약품 128940 작성자 이선경 발행기관 SK증권 발표일 2026.11.27",
-   "/consensus/view/654545 | TOP 2 현대모비스 012330 작성자 권순우 발행기관 SK증권 발표일 2026.11.25",
-   "/consensus/view/654619 | 현대모비스(012330) 업종 내에서 가장 좋은 이익 모멘텀",
-   "/consensus/view/654618 | 두산로보틱스(454910) 수주를 통한 증명이 필요할 27년",
-   "/consensus/view/654617 | 현대차(005380) 내수가 반등하고 HMGMA 가동률도 올라와준다면",
-   "/consensus/view/654616 | HD현대중공업(329180) 마지막까지 가져갈 조선사",
-   "/consensus/view/654615 | 한화오션(042660) 높은산 깊은 골",
-   "/consensus/view/654614 | 삼성중공업(010140) 변동성이 커질 수록 빛나는 조선사",
-   "/consensus/view/654613 | 쉽지 않음에도, 다시 한번",
-   "/consensus/view/654612 | [조선 전망] 녹록지 않은 업황, 만만치 않은 경쟁",
-   "/consensus/view/654611 | start with ibks",
-   "/consensus/view/654610 | ibks morning brief",
-   "/consensus/view/654609 | [인터넷/게임] IBKS Daily",
-   "/consensus/view/654608 | wake up! 아침에 슼",
-   "/consensus/view/654607 | [에이피알] 에이피알의 브랜드501 인수 관련 코멘트",
-   "/consensus/view/654606 | [ESG snapshot] 공시대상 기업집단 내부현황 분석 보고서 발간",
-   "/consensus/view/654605 | Global Carbon Daily",
-   "/consensus/view/654604 | 보령(003850) 수출 확대와 국내 영업망 확장에 주목",
-   "/consensus/view/654603 | 동아제약(000640) 본업 성장에 지배구조 개편 효과까지",
-   "/consensus/view/654602 | 종근당(185750) 실적 공백기, R&D 모멘텀에 주목",
-   "/consensus/view/654601 | 한미약품(128940) 기술이전으로 증명한 R&D 경쟁력",
-   "/consensus/view/654600 | 대원제약(003220) 4분기 회복, R&D 모멘텀 주목",
-   "/consensus/view/654599 | 영원무역(111770) 좋지 않은 여건, 그럼에도 실적 방어력은 우수",
-   "/consensus/view/654598 | LG씨엔에스(064400) 본업의 안정성 + AI의 확장성",
-   "/consensus/view/654597 | 티씨케이(064760) 쌓이는 수주, 비어가는 재고",
-   "/consensus/view/654596 | YUANTA DAILY MARKET VIEW",
-   "/consensus/view/654595 | 금리인상에도 둔감해진 주가, NIM의 추세적 반락은 2H27",
-   "/consensus/view/654594 | LS증권 주간 Global ESG News",
-   "/consensus/view/654593 | [마켓 BEAT] 2차 젠슨 황 위크, 시장을 잠식하는 불확실성",
-   "/consensus/view/654592 | Daily Forex Live",
-   "/consensus/view/654591 | morning meeting brief",
-   "/consensus/view/654590 | 에이피알(278470) 브랜드501 인수, 적기에 더해진 성장동력",
-   "/consensus/view/654589 | [타이거일렉] NDR 후기: 수요 둔화는 없고, 성장만 있다",
-   "/consensus/view/654588 | 10월 여수신 동향: 조달부담 지속",
-   "/consensus/view/654587 | 해성디에스(195870) CEO IR Day 후기: 걱정말아요 기판",
-   "/consensus/view/654586 | 상상인 Macro Daily",
-   "/consensus/view/654585 | [Global Markets Monitor]: VIX로 살펴본 매수 타이밍",
-   "/consensus/view/654584 | start with ibks",
-   "/consensus/view/654583 | ibks morning brief",
-   "/consensus/view/654582 | [인터넷/게임] IBKS Daily",
-   "/consensus/view/654581 | 원익QnC(074600) 부족한 CAPA, PER 6배",
-   "/consensus/view/654580 | 디어유(376300) 하방은 닫히고, 옵션은 열렸다",
-   "/consensus/view/654579 | 한화솔루션(009830) 2027년 실적 소폭 개선 vs 현금흐름 부족",
-   "/consensus/view/654578 | SKC(011790) 2027년 영업 흑전 vs 2가지 숙제!",
-   "/consensus/view/654577 | YUANTA DAILY MARKET VIEW",
-   "/consensus/view/654576 | wake up! 아침에 슼",
-   "/consensus/view/654575 | 약세장인지 조정인지, 신용잔고가 뒤늦게 답한다",
-   "/consensus/view/654574 | Global Carbon Daily"
+   "/consensus/view/654638 | TOP 2 한국콜마 161890 작성자 한유정 발행기관 한화투자증권 발표일 2026.11.30",
+   "/consensus/view/654667 | start with ibks",
+   "/consensus/view/654666 | ibks morning brief",
+   "/consensus/view/654665 | [인터넷/게임] IBKS Daily",
+   "/consensus/view/654664 | 삼현(437730) 휴머노이드 K-Actuator 나도 한다",
+   "/consensus/view/654663 | wake up! 아침에 슼",
+   "/consensus/view/654662 | Market NOWCAST : 반등의 지속성",
+   "/consensus/view/654661 | 27년 확신과 28년 불확실성 사이",
+   "/consensus/view/654660 | 바닥 낮아진 코스닥 거래대금",
+   "/consensus/view/654659 | Global Carbon Daily",
+   "/consensus/view/654658 | 롯데지주(004990) 롯데바이오로직스 방문 후기",
+   "/consensus/view/654657 | YUANTA Research | Daily Digital Asset",
+   "/consensus/view/654656 | 유안타 클라스: Weekly Hot Stocks",
+   "/consensus/view/654655 | YUANTA DAILY MARKET VIEW",
+   "/consensus/view/654654 | LG화학(051910) 업데이트: 2차 PRS와 기업가치 제고 계획",
+   "/consensus/view/654653 | 제주항공(089590) 재도약의 시간",
+   "/consensus/view/654652 | 아모텍(052710) 광네트워크용 MLCC 중심의 성장",
+   "/consensus/view/654651 | [iM Telecom Weekly] 국내 3사, 5G SA 전국망 서비스 제공 본격화",
+   "/consensus/view/654650 | [Auto With Robot] 자동차/로보틱스Weekly",
+   "/consensus/view/654649 | PCB Tracker #3 수주가 공급을 앞서는 국면",
+   "/consensus/view/654648 | iM Steel Weekly",
+   "/consensus/view/654647 | 누보(332290) 완효성 코팅비료와 말차 수출로 주목받는 K-농업 기업",
+   "/consensus/view/654646 | 폴레드(487580) 유아용품의 영역을 넓혀가는 기업",
+   "/consensus/view/654645 | 얼어붙은 투심에도 시선은 위로",
+   "/consensus/view/654644 | 블랙프라이데이? K-뷰티 프라이데이!",
+   "/consensus/view/654643 | 상상인 Macro Daily",
+   "/consensus/view/654642 | 10월 은행 금리: 4분기 소폭의 마진 상승을 전망",
+   "/consensus/view/654641 | 라인메탈 Capital Market Day 리뷰: 실적 목표 현실화, 추가 디레이팅 제한",
+   "/consensus/view/654640 | 라인메탈 Capital Market Day 리뷰: 실적 목표 현실화, 추가 디레이팅 제한",
+   "/consensus/view/654639 | 아모레퍼시픽(090430) 화장품 Corporate Day 후기",
+   "/consensus/view/654638 | 한국콜마(161890) 화장품 Corporate Day 후기",
+   "/consensus/view/654637 | 코스메카코리아(241710) 화장품 Corporate Day 후기",
+   "/consensus/view/654636 | 달바글로벌(483650) 화장품 Corporate Day 후기",
+   "/consensus/view/654635 | 브이티(018290) 화장품 Corporate Day 후기",
+   "/consensus/view/654634 | 코스맥스(192820) 화장품 Corporate Day 후기",
+   "/consensus/view/654633 | 아로마티카(0015N0) 화장품 Corporate Day 후기",
+   "/consensus/view/654632 | 앤트로픽, 나스닥100 편입 카운트다운",
+   "/consensus/view/654631 | 중국 증시, 바닥을 통과하나?",
+   "/consensus/view/654630 | 통신서비스 weekly",
+   "/consensus/view/654629 | Retail Weekly Talk",
+   "/consensus/view/654628 | F&B Weekly Talk",
+   "/consensus/view/654627 | S-Oil(010950) 여전한 공급병목",
+   "/consensus/view/654626 | 솔브레인(357780) 반등 기회는 남아있다",
+   "/consensus/view/654625 | NHN(181710) 네오클라우드 기업으로 사업구조 개편 중",
+   "/consensus/view/654624 | morning meeting brief",
+   "/consensus/view/654623 | SpaceX, 재생에너지+BESS로 AIDC 건설 계획",
+   "/consensus/view/654622 | 다시 주목할 저탄소 플랜트 발주시장"
   ],
   "stock_pages": {
-   "삼성전자(005930)": "본문 바로가기\n전체메뉴\n통합검색\n신문 구독\n한경 프리미엄9 구독\n로그인\n한경 프리미엄9 구독하기\n한경코리아마켓\n시황·전망\n기업·종목\n펀드·ETF\n채권·선물\n시장지표\nKEDI\n마켓\nMAP\n한경 종목+\n컨센서스\n한경증권\n코리아마켓TV\n 관심종목\n관심종목\n삼성전자\n005930\n코스피\n\n2026.11.27 장마감\n\n179,100\n\n7,800 +4.55%\n\n거래량\n13,595,863\n거래대금(백만)\n2,393,292\n고가\n179,900\n저가\n169,000\n52주 최고\n374,500\n52주 최저\n99,900\n종합\n차트\n컨센서스\n기업·재무\n전자공시\n공매도\n\nTradingView 제공 삼성전자 차트\n\n뉴스\n\"이미 떨어졌는데 이제 와서?\"…증권사 목표주가의 민낯 [한경우의 돈 되는 데이터]\n\n3분기 실적 시즌 내내 증권사들이 상장사 목표주가를 줄줄이 낮췄다. 하지만 대부분 주가가 이미 크게 빠진 뒤였다. 지난주엔 목표주가 컨센서스(증권사 전망치 평균)가 내려간 종목 상당수의 실제 주가는 오히려 반등했다.30일 한국거래소와 금융정보업체 에프앤가이드에 따르면 삼성전자가 3분기 잠정실적을 공시한 10월8일부터 지난 27일까지 목표주가를 내린 기업 리포트는 1878건으로 올린 리포트(405건)의 4.6배였다. 하향 리포트가 나오기 직전 20거래일의 주가를 따져보니 10건 중 9건(88.8%)은 이미 주가가 내린 상태였다. 잠정실적 발표 다음 주(10월12~16일) 하향 리포트가 상향의 3.2배로 늘었고, 지난주(11월23~27일)까지 7주 연속 3배를 넘었다.   목표가 하향, 주가 떨어진 후에 이뤄졌다지난주 목표주가 컨센서스가 내려간 79개 종목 가운데 68개는 직전 4주(10월 23일~11월 20일)간 주가가 떨어진 종목이다. 79개 중 56개 종목의 주가는 지난주에 상승했다. 같은주 코스닥지수는 9.8% 올랐다.목표주가 상향 종목들도 주가가 먼저 움직였다. 지난 20~27일에 발행된 목표주가 상향 리포트 405건이 나오기 직전 20거래일 동안 해당 종목의 주가 상승률 중간값은 6.1%였다. 주가가 오르면 목표가를 올리고, 내리면 따라 내린 셈이다.  삼성전자·SK하이닉스 눈높이도 낮아져…증권·조선 목표가 '뚝'지난주(20일 대비 27일) 추정기관이 3곳 이상인 307개 종목 가운데 목표주가 평균이 내려간 종목은 79개, 올라간 종목은 33개였다. 12개월 선행 지배순이익 추정치는 78개 종목이 낮아지고 58개 종목이 높아졌다.삼성전자와 SK하이닉스의 눈높이도 낮아졌다. 삼성전자의 선행 지배순이익 추\n\n2026.11.30 06:30\n\n'지금 담아야 돈 번다' 기관 싹쓸이…개미는 미련 없이 던졌다 [한경우의 돈 되는 데이터]\n\n지난주(23~27일) 널뛰기 장세 속에서 기관이 로봇·바이오주를 집중적으로 사들인 것으로 나타났다. 반면 개인은 로봇·바이오주가 강세를 보이자 내다 팔았다. 외국인은 화장품주를 매도한 것으로 집계됐다.29일 한국거래소에 따르면 지난주 유가증권시장에서 기관 적극적인 매수에 나선 덕에 코스피가 급등락 끝에 주간 단위로는 상승했다. 코스피는 지난주 0.94% 오른 4915.68로 거래를 마쳤다. 지난 24일 젠슨 황 엔비디아 최고경영자(CEO)의 경영 복귀 소식에 6.32% 뛰었다가 25일 미국 인공지능(AI)·메모리 반도체주 급락 여파로 6.16% 떨어지는 등 크게 출렁였고, 27일엔 4.34% 올랐다. 코스닥지수는 한 주 동안 9.81% 뛰었다.기관은 유가증권시장에서 주식 2조8109억원어치를 순매수했다. 금융투자(1조7066억원)와 연기금(4528억원)이 매수를 이끌었다. 외국인의 순매수 규모는 4062억원어치였다. 반면 개인은 주식 4조8873억원어치를 팔아치",
-   "SK하이닉스(000660)": "본문 바로가기\n전체메뉴\n통합검색\n신문 구독\n한경 프리미엄9 구독\n로그인\n한경 프리미엄9 구독하기\n한경코리아마켓\n시황·전망\n기업·종목\n펀드·ETF\n채권·선물\n시장지표\nKEDI\n마켓\nMAP\n한경 종목+\n컨센서스\n한경증권\n코리아마켓TV\n 관심종목\n관심종목\nSK하이닉스\n000660\n코스피\n\n2026.11.27 장마감\n\n1,110,000\n\n57,000 +5.41%\n\n거래량\n2,872,424\n거래대금(백만)\n3,098,996\n고가\n1,110,000\n저가\n1,022,000\n52주 최고\n2,987,000\n52주 최저\n525,000\n종합\n차트\n컨센서스\n기업·재무\n전자공시\n공매도\n\nTradingView 제공 SK하이닉스 차트\n\n뉴스\n\"이미 떨어졌는데 이제 와서?\"…증권사 목표주가의 민낯 [한경우의 돈 되는 데이터]\n\n3분기 실적 시즌 내내 증권사들이 상장사 목표주가를 줄줄이 낮췄다. 하지만 대부분 주가가 이미 크게 빠진 뒤였다. 지난주엔 목표주가 컨센서스(증권사 전망치 평균)가 내려간 종목 상당수의 실제 주가는 오히려 반등했다.30일 한국거래소와 금융정보업체 에프앤가이드에 따르면 삼성전자가 3분기 잠정실적을 공시한 10월8일부터 지난 27일까지 목표주가를 내린 기업 리포트는 1878건으로 올린 리포트(405건)의 4.6배였다. 하향 리포트가 나오기 직전 20거래일의 주가를 따져보니 10건 중 9건(88.8%)은 이미 주가가 내린 상태였다. 잠정실적 발표 다음 주(10월12~16일) 하향 리포트가 상향의 3.2배로 늘었고, 지난주(11월23~27일)까지 7주 연속 3배를 넘었다.   목표가 하향, 주가 떨어진 후에 이뤄졌다지난주 목표주가 컨센서스가 내려간 79개 종목 가운데 68개는 직전 4주(10월 23일~11월 20일)간 주가가 떨어진 종목이다. 79개 중 56개 종목의 주가는 지난주에 상승했다. 같은주 코스닥지수는 9.8% 올랐다.목표주가 상향 종목들도 주가가 먼저 움직였다. 지난 20~27일에 발행된 목표주가 상향 리포트 405건이 나오기 직전 20거래일 동안 해당 종목의 주가 상승률 중간값은 6.1%였다. 주가가 오르면 목표가를 올리고, 내리면 따라 내린 셈이다.  삼성전자·SK하이닉스 눈높이도 낮아져…증권·조선 목표가 '뚝'지난주(20일 대비 27일) 추정기관이 3곳 이상인 307개 종목 가운데 목표주가 평균이 내려간 종목은 79개, 올라간 종목은 33개였다. 12개월 선행 지배순이익 추정치는 78개 종목이 낮아지고 58개 종목이 높아졌다.삼성전자와 SK하이닉스의 눈높이도 낮아졌다. 삼성전자의 선행 지배순이익 추\n\n2026.11.30 06:30\n\n'지금 담아야 돈 번다' 기관 싹쓸이…개미는 미련 없이 던졌다 [한경우의 돈 되는 데이터]\n\n지난주(23~27일) 널뛰기 장세 속에서 기관이 로봇·바이오주를 집중적으로 사들인 것으로 나타났다. 반면 개인은 로봇·바이오주가 강세를 보이자 내다 팔았다. 외국인은 화장품주를 매도한 것으로 집계됐다.29일 한국거래소에 따르면 지난주 유가증권시장에서 기관 적극적인 매수에 나선 덕에 코스피가 급등락 끝에 주간 단위로는 상승했다. 코스피는 지난주 0.94% 오른 4915.68로 거래를 마쳤다. 지난 24일 젠슨 황 엔비디아 최고경영자(CEO)의 경영 복귀 소식에 6.32% 뛰었다가 25일 미국 인공지능(AI)·메모리 반도체주 급락 여파로 6.16% 떨어지는 등 크게 출렁였고, 27일엔 4.34% 올랐다. 코스닥지수는 한 주 동안 9.81% 뛰었다.기관은 유가증권시장에서 주식 2조8109억원어치를 순매수했다. 금융투자(1조7066억원)와 연기금(4528억원)이 매수를 이끌었다. 외국인의 순매수 규모는 4062억원어치였다. 반면 개인은 주식 4조",
-   "한미반도체(042700)": "본문 바로가기\n전체메뉴\n통합검색\n신문 구독\n한경 프리미엄9 구독\n로그인\n한경 프리미엄9 구독하기\n한경코리아마켓\n시황·전망\n기업·종목\n펀드·ETF\n채권·선물\n시장지표\nKEDI\n마켓\nMAP\n한경 종목+\n컨센서스\n한경증권\n코리아마켓TV\n 관심종목\n관심종목\n한미반도체\n042700\n코스피\n\n2026.11.27 장마감\n\n161,200\n\n13,500 +9.14%\n\n거래량\n634,234\n거래대금(백만)\n99,194\n고가\n161,500\n저가\n145,900\n52주 최고\n426,000\n52주 최저\n114,700\n종합\n차트\n컨센서스\n기업·재무\n전자공시\n공매도\n\nTradingView 제공 한미반도체 차트\n\n뉴스\n외국인 매도 폭탄에…코스피 3%대 급락해 5100선 '턱걸이'\n\n코스피가 3% 넘게 급락하며 5100선까지 밀렸다. 외국인이 1조원 넘게 팔아치우는 가운데, 인공지능(AI)·반도체주가 일제히 무너졌다. 코스닥의 낙폭도 4%대에 달했다.16일 코스피는 전일 대비 190.03포인트(3.59%) 내린 5100.50에 거래를 마쳤다. 지수는 5305.40으로 출발해 장 초반 5327.99까지 올랐으나 이후 밀리면서 오후 2시57분께 5069.83까지 떨어졌다.유가증권시장에서 외국인은 1조6998억원어치, 기관은 4440억원어치 주식을 순매도했다. 기관 가운데 사모펀드는 2051억원어치를 팔았다. 반면 개인은 1조6630억원어치, 기타법인은 4746억원어치를 순매수했다.시가총액 상위 종목들은 KB금융을 제외하고 모두 하락했다.삼성전자는 전일 대비 9200원(4.47%) 내린 19만6800원에 거래를 마쳤다. SK하이닉스는 9만6000원(7.89%) 급락한 112만원에 마감했다.강진혁 신한투자증권 연구원은 한국 반도체주 약세에 대해 “미국 법원이 D램 3사에 대한 담합 소송 기각 신청을 거부했다”며 “장기적 이슈이지만, 한국 반도체주의 주가가 하락하고 있다”고 설명했다.SK하이닉스 지분을 보유한 SK스퀘어는 9.71% 급락한 68만8000원에 마쳤다. 삼성전기는 8.19% 내린 78만5000원을 기록했다.반면 KB금융은 1.64% 오른 16만1600원에 거래를 마쳤다.업종별로는 음식료·담배(2.73%), 보험(1.78%), 운송·창고(1.67%)가 올랐고, 기계·장비(4.02%), 의료·정밀기기(3.94%), 건설(2.44%)은 내렸다.반면 음식료·담배에서는 삼양식품이 6.20%, KT&G가 2.78% 상승했다.보험에서는 DB손해보험이 7.33%, 삼성화재가 2.46% 올랐다. 운송·창고 업종에서는 3분기 영업이익 1조3947억원을 기록한 HMM이 해상운임 상승 효과 속에 3.26% 상승했다.기계·장\n\n2026.11.16 03:46\n\n젠슨 황 해임 위기에 K반도체도 긴장…삼전닉스에 악재일까\n\n젠슨 황 엔비디아 최고경영자(CEO)의 해임 가능성이 불거지면서 국내 반도체 업계에 긴장감이 커지고 있다. 미국 정부와 의회가 중국에 대한 첨단 반도체 수출통제를 강화할 움직임까지 보이면서 삼성전자와 SK하이닉스에 미칠 파장에 관심이 쏠리고 있다. 단기적으로는 엔비디아에 고대역폭메모리(HBM)를 공급하는 국내 기업들의 주가 변동성이 커질 수 있다. 중장기적으로는 엔비디아 중심의 인공지능(AI) 반도체 시장이 재편되면서 국내 반도체 기업들의 사업 전략에도 변화가 불가피할 것이란 전망이 나온다.12일 금융투자업계에 따르면 엔비디아 주가는 11일(현지시간) 뉴욕증시 정규장에서 2.87% 오른 173.73달러에 마감했으나 장 마감 후 시간외거래에서 8~9% 급락했다. 월스트리트저널(WSJ)이 엔비디아 이사회가 황 CEO의 해임을 준비하고 있다고 보도한 영향이다. 이사회는 후임 CEO를 물색하는 한편 임시 경영"
+   "삼성전자(005930)": "본문 바로가기\n전체메뉴\n통합검색\n신문 구독\n한경 프리미엄9 구독\n로그인\n한경 프리미엄9 구독하기\n한경코리아마켓\n시황·전망\n기업·종목\n펀드·ETF\n채권·선물\n시장지표\nKEDI\n마켓\nMAP\n한경 종목+\n컨센서스\n한경증권\n코리아마켓TV\n 관심종목\n관심종목\n삼성전자\n005930\n코스피\n\n2026.11.30 장마감\n\n191,700\n\n12,600 +7.04%\n\n거래량\n21,974,954\n거래대금(백만)\n4,132,556\n고가\n191,700\n저가\n181,200\n52주 최고\n374,500\n52주 최저\n99,900\n종합\n차트\n컨센서스\n기업·재무\n전자공시\n공매도\n\nTradingView 제공 삼성전자 차트\n\n뉴스\n삼성전자가 로봇 내놓는다더니…반토막 난 코스닥에 무슨 일이 [분석+]\n\n고점 대비 반토막 가까이 떨어진 코스닥시장에서 바닥론이 고개를 들고 있다. 삼성전자의 휴머노이드 공개 기대에 로봇주에 매수세가 몰리고, 상장 유지 기준 완화에 관리종목까지 무더기 급등해서다.산업과 정책 양쪽에서 반등 동력이 나타나면서 위축된 투자심리가 살아날 수 있다는 기대가 나온다. 기관자금 유입과 금리 안정까지 더해지면 실적을 갖춘 중·소형주로 매수세가 확산할 수 있다는 전망이다.레인보우로보틱스 시총 11조원…코스닥 730선 회복1일 한국거래소에 따르면 전날 코스닥지수는 직전 거래일 대비 27.56포인트(3.89%) 오른 736.55에 거래를 마쳤다. 지난달 27일 8.13% 급등한 데 이어 상승세를 이어갔다.코스닥지수는 종가 기준 지난 4월27일 1226.18에서 지난달 23일 635.45로 48.2% 떨어졌다. 코로나19 팬데믹 당시인 2020년 2~3월 낙폭(38.2%)보다 깊은 조정이었다.이 같은 상황에서 로봇주의 약진은 코스닥 시가총액 판도를 바꿨다. 레인보우로보틱스는 이날 7.91% 급등한 57만3000원에 마감하며 시총 11조1161억원으로 2차전지주 에코프로비엠과 에코프로를 제치고 2위에 올랐다. 선두 알테오젠과의 격차도 2조3860억원으로 좁히며 바이오·2차전지 중심의 시총 상위권에서 존재감을 키웠다.다른 주요 종목도 동반 상승했다. 주성엔지니어링(6.25%), 이오테크닉스(6.51%) 등 반도체 장비주가 강세를 보였고 에코프로비엠(3.26%), 에코프로(3.29%)도 올랐다. 알테오젠은 4.03%, 심텍은 4.30% 상승했다.로봇주에는 삼성전자의 사업 확대 기대가 반영됐다. 삼성전자는 내년 1월 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 'CES 2027'에서 자체 개발한 휴머노이드를 처음 공개할 예정이다. 제\n\n2026.12.01 06:30\n\n1주일 새 30% 급등…中 때린 초강수에 기대감 폭발한 종목\n\n한국경제신문의 투자 전문 유료 플랫폼 '한경 프리미엄9'에 실린 기사입니다. 한경 프리미엄9(www.hankyung.com/premium9)을 구독하시면 더 많은 주식 투자 기사를 찾아볼 수 있습니다.주요 로봇주가 1주일 새 30% 가까이 급등한 가운데 증권가는 30일 ‘비중 확대’ 의견을 유지했다. 로봇주의 계절적 강세 구간이 돌아온 데다 내년 삼성전자와 현대자동차그룹이 휴머노이드를 생산라인에 투입하면 부품 수요 및 로봇의 경제성을 가늠할 근거가 생긴다는 판단에서다. ◇연말·연초에 강한 로봇주30일 유가증권시장과 코스닥시장에서 삼현은 13.72%, 원익홀딩스는 15.16%, 하이젠알앤엠은 12.39%, 레인보우로보틱스는 7.91% 상승했다. 지난 1주일간 26.8% 오른 에스피지도 5.59% 추가 상승했다. 다만 지난주 29.6% 뛴 로보티즈는 0.66% 상승하는 데 그쳤다.연말·연초는 통상 로봇 관련주가 강세를 보이는 시기다. 한국투자증권에 따르면 최근 6년간 레",
+   "SK하이닉스(000660)": "본문 바로가기\n전체메뉴\n통합검색\n신문 구독\n한경 프리미엄9 구독\n로그인\n한경 프리미엄9 구독하기\n한경코리아마켓\n시황·전망\n기업·종목\n펀드·ETF\n채권·선물\n시장지표\nKEDI\n마켓\nMAP\n한경 종목+\n컨센서스\n한경증권\n코리아마켓TV\n 관심종목\n관심종목\nSK하이닉스\n000660\n코스피\n\n2026.11.30 장마감\n\n1,237,000\n\n127,000 +11.44%\n\n거래량\n6,069,621\n거래대금(백만)\n7,339,608\n고가\n1,237,000\n저가\n1,153,000\n52주 최고\n2,987,000\n52주 최저\n525,000\n종합\n차트\n컨센서스\n기업·재무\n전자공시\n공매도\n\nTradingView 제공 SK하이닉스 차트\n\n뉴스\n코스피 5200선 탈환…SK하이닉스 8% 뛰어 120만원\n\n코스피가 6% 넘게 급등하며 5200선을 회복했다. 지난 마지막 거래일 미국 기술주와 반도체주가 강하게 반등한 데다 10조7600억원 규모의 증권시장안정펀드(증안펀드) 가동 기대가 더해지면서 투자심리가 살아났다. 장중에는 유가증권시장에 매수 사이드카가 발동됐다.30일 코스피지수는 전 거래일보다 305.49포인트(6.21%) 오른 5221.17에 거래를 마쳤다.장중 상승폭이 가팔라지면서 이날 낮 12시16분37초 유가증권시장에서는 프로그램매수호가 일시효력정지(매수 사이드카)가 발동됐다. 발동 당시 코스피200 선물지수는 전일 종가보다 38.24포인트(5.05%) 오른 795.40을 기록했다.유가증권시장에서는 외국인이 2조8700억원어치를 순매수하며 지수 상승을 이끌었다. 개인과 기관은 각각 2조6990억원, 1조250억원어치를 순매도했다.시가총액 상위 종목은 대체로 강세를 보였다. 삼성전자는 4.86% 오른 18만7800원에 마감했고 SK하이닉스는 8.20% 급등한 120만1000원을 기록했다. 삼성전자우(7.52%), SK스퀘어(12.08%), LG에너지솔루션(1.42%)도 올랐다. 삼성전기는 11.45% 뛰었다. 금융당국이 증안펀드 가동 절차에 들어간 점도 투자심리를 끌어올렸다. 금융위원회는 이날 금융권 시장안정 긴급 점검회의를 열고 10조7600억원 규모의 기존 증안펀드 가동 현황과 추가 확대 방안을 논의했다. 증안펀드 투자관리위원회는 전날 캐피탈콜을 의결했고 출자기관들은 이날부터 약정 자금 납입에 착수했다.코스닥지수는 전 거래일보다 27.56포인트(3.89%) 오른 736.55에 장을 마감했다.코스닥시장에서는 기관이 2810억원어치를 순매수했다. 외국인과 개인은 각각 690억원, 2020억원어치를 순매도했다.코스닥 시가총액 상위주 가운데 알테오젠은 4.03%, 레인보우로\n\n2026.11.30 03:34\n\n\"10조 풀린다\" 증안펀드 가동에 증시 들썩…개미들 '환호'\n\n코스피가 장중 5% 가까이 급등하며 5150선을 넘어섰다. 지난 마지막 거래일 미국 증시에서 기술주와 반도체주가 강세를 보인 데 이어 10조7600억원 규모의 증권시장안정펀드(증안펀드) 가동 절차가 본격화하면서 투자심리를 끌어올리고 있다. 코스피 급등세에 유가증권시장에서는 매수 사이드카도 발동됐다.30일 오후 1시 현재 코스피지수는 전 거래일보다 237.72포인트(4.84%) 오른 5153.40을 기록하고 있다. 코스닥지수도 16.83포인트(2.37%) 상승한 725.82를 나타내고 있다.코스피 상승폭이 확대되면서 이날 낮 12시16분37초 유가증권시장에서는 프로그램매수호가 일시효력정지(매수 사이드카)가 발동됐다. 발동 당시 코스피200 선물지수는 전일 종가보다 38.24포인트(5.05%) 오른 795.40을 기록했다. 코스피 매수 사이드카는 코스피200 선물 가격이 기준 가격 대비 5% 이상 상승한 상태가 1분간 지속될 경",
+   "한미반도체(042700)": "본문 바로가기\n전체메뉴\n통합검색\n신문 구독\n한경 프리미엄9 구독\n로그인\n한경 프리미엄9 구독하기\n한경코리아마켓\n시황·전망\n기업·종목\n펀드·ETF\n채권·선물\n시장지표\nKEDI\n마켓\nMAP\n한경 종목+\n컨센서스\n한경증권\n코리아마켓TV\n 관심종목\n관심종목\n한미반도체\n042700\n코스피\n\n2026.11.30 장마감\n\n167,900\n\n6,700 +4.16%\n\n거래량\n846,107\n거래대금(백만)\n139,371\n고가\n167,900\n저가\n160,700\n52주 최고\n426,000\n52주 최저\n114,700\n종합\n차트\n컨센서스\n기업·재무\n전자공시\n공매도\n\nTradingView 제공 한미반도체 차트\n\n뉴스\n외국인 매도 폭탄에…코스피 3%대 급락해 5100선 '턱걸이'\n\n코스피가 3% 넘게 급락하며 5100선까지 밀렸다. 외국인이 1조원 넘게 팔아치우는 가운데, 인공지능(AI)·반도체주가 일제히 무너졌다. 코스닥의 낙폭도 4%대에 달했다.16일 코스피는 전일 대비 190.03포인트(3.59%) 내린 5100.50에 거래를 마쳤다. 지수는 5305.40으로 출발해 장 초반 5327.99까지 올랐으나 이후 밀리면서 오후 2시57분께 5069.83까지 떨어졌다.유가증권시장에서 외국인은 1조6998억원어치, 기관은 4440억원어치 주식을 순매도했다. 기관 가운데 사모펀드는 2051억원어치를 팔았다. 반면 개인은 1조6630억원어치, 기타법인은 4746억원어치를 순매수했다.시가총액 상위 종목들은 KB금융을 제외하고 모두 하락했다.삼성전자는 전일 대비 9200원(4.47%) 내린 19만6800원에 거래를 마쳤다. SK하이닉스는 9만6000원(7.89%) 급락한 112만원에 마감했다.강진혁 신한투자증권 연구원은 한국 반도체주 약세에 대해 “미국 법원이 D램 3사에 대한 담합 소송 기각 신청을 거부했다”며 “장기적 이슈이지만, 한국 반도체주의 주가가 하락하고 있다”고 설명했다.SK하이닉스 지분을 보유한 SK스퀘어는 9.71% 급락한 68만8000원에 마쳤다. 삼성전기는 8.19% 내린 78만5000원을 기록했다.반면 KB금융은 1.64% 오른 16만1600원에 거래를 마쳤다.업종별로는 음식료·담배(2.73%), 보험(1.78%), 운송·창고(1.67%)가 올랐고, 기계·장비(4.02%), 의료·정밀기기(3.94%), 건설(2.44%)은 내렸다.반면 음식료·담배에서는 삼양식품이 6.20%, KT&G가 2.78% 상승했다.보험에서는 DB손해보험이 7.33%, 삼성화재가 2.46% 올랐다. 운송·창고 업종에서는 3분기 영업이익 1조3947억원을 기록한 HMM이 해상운임 상승 효과 속에 3.26% 상승했다.기계·장\n\n2026.11.16 03:46\n\n젠슨 황 해임 위기에 K반도체도 긴장…삼전닉스에 악재일까\n\n젠슨 황 엔비디아 최고경영자(CEO)의 해임 가능성이 불거지면서 국내 반도체 업계에 긴장감이 커지고 있다. 미국 정부와 의회가 중국에 대한 첨단 반도체 수출통제를 강화할 움직임까지 보이면서 삼성전자와 SK하이닉스에 미칠 파장에 관심이 쏠리고 있다. 단기적으로는 엔비디아에 고대역폭메모리(HBM)를 공급하는 국내 기업들의 주가 변동성이 커질 수 있다. 중장기적으로는 엔비디아 중심의 인공지능(AI) 반도체 시장이 재편되면서 국내 반도체 기업들의 사업 전략에도 변화가 불가피할 것이란 전망이 나온다.12일 금융투자업계에 따르면 엔비디아 주가는 11일(현지시간) 뉴욕증시 정규장에서 2.87% 오른 173.73달러에 마감했으나 장 마감 후 시간외거래에서 8~9% 급락했다. 월스트리트저널(WSJ)이 엔비디아 이사회가 황 CEO의 해임을 준비하고 있다고 보도한 영향이다. 이사회는 후임 CEO를 물색하는 한편 임시 경영"
   }
  }
 }
